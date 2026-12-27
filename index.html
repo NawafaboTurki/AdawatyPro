@@ -11,6 +11,8 @@
 <style>
 *{box-sizing:border-box;font-family:system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 input,textarea{user-select:text;-webkit-user-select:text}
+html{scroll-behavior:smooth}
+::-webkit-scrollbar{width:0}
 body{margin:0;color:#fff;padding-bottom:95px;min-height:100vh;background:linear-gradient(135deg,#020617,#0f172a,#172554,#042f2e);background-size:300% 300%;animation:bg 14s ease infinite}
 @keyframes bg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 body.light{background:linear-gradient(135deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
@@ -20,7 +22,10 @@ body.light nav{background:rgba(255,255,255,.88)}body.light nav button{color:#334
 body.light input,body.light select,body.light textarea{background:rgba(255,255,255,.9);color:#0f172a}
 body.light #chat div{background:rgba(255,255,255,.85)}
 header{padding:16px 16px 4px;text-align:center;max-width:650px;margin:auto}
-.logo{width:92px;height:92px;margin:0 auto 8px;border-radius:28px;position:relative;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:#fff;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);background-size:200% 200%;animation:bg 6s ease infinite,float 3s ease-in-out infinite;box-shadow:0 16px 38px rgba(37,99,235,.55),inset 0 2px 0 rgba(255,255,255,.35);border:1px solid rgba(255,255,255,.3)}
+.logo{width:92px;height:92px;margin:0 auto 8px;border-radius:32px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:#fff;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);background-size:200% 200%;animation:bg 6s ease infinite,float 3s ease-in-out infinite;box-shadow:0 20px 45px rgba(124,58,237,.6),inset 0 2px 0 rgba(255,255,255,.5),inset 0 -12px 24px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.3)}
+.logo i{position:absolute;top:6px;left:8px;font-style:normal;font-size:20px;filter:drop-shadow(0 0 6px gold)}
+.logo::after{content:'';position:absolute;top:-60%;left:-30%;width:45%;height:220%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:rotate(25deg);animation:shine 3.5s ease infinite}
+@keyframes shine{0%{left:-40%}55%,100%{left:130%}}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 h1{margin:0;font-size:42px;font-weight:900;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
 .sub{opacity:.8;margin:6px 0 14px}
@@ -31,7 +36,7 @@ h1{margin:0;font-size:42px;font-weight:900;background:linear-gradient(90deg,#38b
 @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .card,.tool{background:rgba(30,41,59,.72);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);padding:18px;border-radius:22px;margin:10px 0;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.28)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tool{cursor:pointer;position:relative;font-size:17px;font-weight:700;min-height:95px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;margin:0;transition:.18s;animation:rise .45s ease both}
+.tool{cursor:pointer;position:relative;font-size:17px;font-weight:700;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;margin:0;transition:.18s;animation:rise .45s ease both}
 @keyframes rise{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
 .tool:hover{border-color:rgba(56,189,248,.65);box-shadow:0 16px 38px rgba(37,99,235,.4)}
 .tool:active{transform:scale(.96)}
@@ -52,6 +57,7 @@ nav button.on{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;box-
 .board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;direction:ltr}.board button{height:85px;font-size:38px;background:#334155}
 .mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem button{height:70px;font-size:30px;background:#334155}
 canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-action:none}
+#dinoScore{min-height:30px;unicode-bidi:plaintext}
 #chat div{background:rgba(30,41,59,.8);padding:13px;border-radius:16px;margin:8px 0;white-space:pre-wrap;text-align:right;line-height:1.8}
 .row{display:flex;gap:8px}.row button{flex:1}
 .zikr{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px;margin:12px 0;white-space:pre-wrap}
@@ -70,7 +76,7 @@ canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-ac
 #toast.show{opacity:1;transform:translateX(50%) translateY(0)}
 ::selection{background:#7c3aed;color:#fff}
 </style></head><body>
-<header><div class="logo">🛠️</div><h1>أدواتي</h1><div class="sub" id="greet">كل أدواتك وألعابك في مكان واحد</div>
+<header><div class="logo">🛠️<i>✨</i></div><h1>أدواتي</h1><div class="sub" id="greet">كل أدواتك وألعابك في مكان واحد</div>
 <div class="badge">⭐ المستوى <b id="lvl"></b> • <b id="pts"></b> نقطة</div><div class="lvlBar"><div id="lvlFill"></div></div>
 <div class="row" style="margin-top:12px"><button onclick="shareApp()">📤 مشاركة</button><button onclick="toggleTheme()">☀️ نهاري/ليلي</button></div>
 <input id="search" placeholder="🔍 ابحث عن أداة أو لعبة" oninput="filterCards()"></header>
@@ -96,23 +102,7 @@ canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-ac
 <div class="card" id="hijri"></div>
 <div class="grid"><button onclick="showAzkar(true)">🌅 أذكار الصباح</button><button onclick="showAzkar(false)">🌙 أذكار المساء</button><button style="grid-column:1/-1" onclick="showText('dua')">🤲 أدعية</button></div>
 <div class="card panel" id="deenBox" style="text-align:right;line-height:2;white-space:pre-wrap"></div>
-<div class="card"><h3>📿 المسبحة</h3><div id="tasbihName" style="font-size:24px;font-weight:900;margin:8px">سبحان الله</div><div class="tasbih" id="tasbihCircle" onclick="tasbihTap()"><div class="tasbihInner"><div class="big" id="cnt">0</div><div>من 100</div></div></div><button onclick="tasbihReset()" style="background:#475569">تصفير</button><button onclick="otherBox.style.display=otherBox.style.display=='block'?'none':'block'">📿 أذكار أخرى</button><div id="otherBox" style="display:none">
-<button onclick="setDhikr('سبحان الله')">سبحان الله</button>
-<button onclick="setDhikr('الحمد لله')">الحمد لله</button>
-<button onclick="setDhikr('الله أكبر')">الله أكبر</button>
-<button onclick="setDhikr('لا إله إلا الله')">لا إله إلا الله</button>
-<button onclick="setDhikr('سبحان الله وبحمده')">سبحان الله وبحمده</button>
-<button onclick="setDhikr('سبحان الله العظيم')">سبحان الله العظيم</button>
-<button onclick="setDhikr('أستغفر الله')">أستغفر الله</button>
-<button onclick="setDhikr('لا حول ولا قوة إلا بالله')">لا حول ولا قوة إلا بالله</button>
-<button onclick="setDhikr('اللهم صل على محمد')">اللهم صل على محمد</button>
-<button onclick="setDhikr('حسبي الله ونعم الوكيل')">حسبي الله ونعم الوكيل</button>
-<button onclick="setDhikr('لا إله إلا أنت سبحانك إني كنت من الظالمين')">لا إله إلا أنت سبحانك إني كنت من الظالمين</button>
-<button onclick="setDhikr('رضيت بالله ربا')">رضيت بالله ربا</button>
-<button onclick="setDhikr('يا حي يا قيوم')">يا حي يا قيوم</button>
-<button onclick="setDhikr('اللهم اغفر لي')">اللهم اغفر لي</button>
-<button onclick="setDhikr('ما شاء الله لا قوة إلا بالله')">ما شاء الله لا قوة إلا بالله</button>
-</div></div>
+<div class="card"><h3>📿 المسبحة</h3><div id="tasbihName" style="font-size:24px;font-weight:900;margin:8px">سبحان الله</div><div class="tasbih" id="tasbihCircle" onclick="tasbihTap()"><div class="tasbihInner"><div class="big" id="cnt">0</div><div>من 100</div></div></div><button onclick="tasbihReset()" style="background:#475569">تصفير</button><button id="dhikrBtn" onclick="nextDhikr()">🔄 غيّر الذكر (1 من 15)</button></div>
 </section>
 
 <section id="ai" class="page">
@@ -188,10 +178,10 @@ function xoEnd(){if(xoWin(xoB,'❌')){xoMsg.textContent='فزت 🎉';xoOver=tru
 let rState=0,rTime,rTimer;
 function reactClick(){if(rState==0){rState=1;reactBtn.style.background='#dc2626';reactBtn.textContent='انتظر الأخضر...';reactMsg.textContent='';rTimer=setTimeout(()=>{rState=2;rTime=Date.now();reactBtn.style.background='#16a34a';reactBtn.textContent='اضغط!'},1000+Math.random()*3000)}else if(rState==1){clearTimeout(rTimer);rState=0;reactBtn.style.background='#334155';reactBtn.textContent='بدري! اضغط للبدء'}else{let ms=Date.now()-rTime;rState=0;reactBtn.style.background='#334155';reactBtn.textContent='اضغط للبدء';reactMsg.textContent='سرعتك: '+ms+' مللي ثانية ⚡';addPts(ms<300?20:10)}}
 let duck=false,dY=0,dV=0,dObs=[],dClouds=[],dRun=false,dScore=0,dSpeed=6,dGround=0,dLast=0,dSpawn=0,dToken=0,dBest=+localStorage.dinoBest||0;
-function dinoStart(){dToken++;let token=dToken;dY=0;dV=0;dObs=[];dScore=0;dSpeed=6;dSpawn=70;dRun=true;dLast=performance.now();dClouds=[{x:80,y:35},{x:300,y:55},{x:480,y:30}];requestAnimationFrame(now=>dinoTick(now,token))}
+function dinoStart(){dToken++;let token=dToken;dY=0;dV=0;dObs=[];dScore=0;dSpeed=6;dSpawn=70;dRun=true;window.dShown=-1;dLast=performance.now();dClouds=[{x:80,y:35},{x:300,y:55},{x:480,y:30}];requestAnimationFrame(now=>dinoTick(now,token))}
 function dinoJump(){if(!dRun){dinoStart();return}if(dY==0)dV=14}
 function duckDown(){duck=true;setTimeout(()=>duck=false,700)}
-function dinoTick(now,token){if(!dRun||token!=dToken)return;let dt=Math.min((now-dLast)/16.7,3);dLast=now;let c=dinoCv.getContext('2d');let sky=c.createLinearGradient(0,0,0,220);sky.addColorStop(0,'#bae6fd');sky.addColorStop(1,'#fef9c3');c.fillStyle=sky;c.fillRect(0,0,560,220);c.font='34px serif';c.fillText('☀️',500,45);c.font='30px serif';dClouds.forEach(cl=>{cl.x-=dSpeed*.25*dt;if(cl.x<-50){cl.x=580;cl.y=25+Math.random()*45}c.fillText('☁️',cl.x,cl.y)});dSpeed=Math.min(6+dScore/250,13);dGround=(dGround+dSpeed*dt)%40;c.fillStyle='#a16207';c.fillRect(0,185,560,35);c.fillStyle='#854d0e';for(let x=-dGround;x<560;x+=40)c.fillRect(x,192,22,4);dV-=.75*dt;dY+=dV*dt;if(dY<=0){dY=0;dV=0}c.fillStyle='rgba(0,0,0,.22)';c.beginPath();c.ellipse(92,190,Math.max(26-dY*.12,10),5,0,0,7);c.fill();c.save();c.translate(118,0);c.scale(-1,1);c.font=duck&&dY==0?'36px serif':'46px serif';c.fillText('🦖',0,duck&&dY==0?188:185-dY);c.restore();dSpawn-=dt;if(dSpawn<=0){dObs.push({x:570,bird:Math.random()<.3});dSpawn=55+Math.random()*45}let hit=false;dObs.forEach(o=>{o.x-=dSpeed*dt;c.font='36px serif';c.fillText(o.bird?'🐦':'🌵',o.x,o.bird?138:185);if(o.x>62&&o.x<112&&((o.bird&&!duck&&dY<28)||(!o.bird&&dY<38)))hit=true});dObs=dObs.filter(o=>o.x>-50);dScore+=dt;dinoScore.textContent='النقاط: '+Math.floor(dScore)+' • الأفضل: '+dBest;if(hit){dRun=false;let s=Math.floor(dScore);if(s>dBest){dBest=s;localStorage.dinoBest=s}dinoScore.textContent='💥 خسرت! نقاطك '+s+' • الأفضل: '+dBest;addPts(Math.floor(s/10));return}requestAnimationFrame(next=>dinoTick(next,token))}
+function dinoTick(now,token){if(!dRun||token!=dToken)return;let dt=Math.min((now-dLast)/16.7,3);dLast=now;let c=dinoCv.getContext('2d');c.filter='none';let sky=c.createLinearGradient(0,0,0,220);sky.addColorStop(0,'#bae6fd');sky.addColorStop(1,'#fef9c3');c.fillStyle=sky;c.fillRect(0,0,560,220);c.font='34px serif';c.fillText('☀️',500,45);c.font='30px serif';dClouds.forEach(cl=>{cl.x-=dSpeed*.25*dt;if(cl.x<-50){cl.x=580;cl.y=25+Math.random()*45}c.fillText('☁️',cl.x,cl.y)});dSpeed=Math.min(6+dScore/250,13);dGround=(dGround+dSpeed*dt)%40;c.fillStyle='#a16207';c.fillRect(0,185,560,35);c.fillStyle='#854d0e';for(let x=-dGround;x<560;x+=40)c.fillRect(x,192,22,4);dV-=.75*dt;dY+=dV*dt;if(dY<=0){dY=0;dV=0}c.fillStyle='rgba(0,0,0,.22)';c.beginPath();c.ellipse(92,190,Math.max(26-dY*.12,10),5,0,0,7);c.fill();c.save();c.translate(118,0);c.scale(-1,1);c.filter='saturate(1.6) contrast(1.15)';c.font=duck&&dY==0?'42px serif':'56px serif';c.fillText('🦖',0,duck&&dY==0?188:185-dY);c.restore();dSpawn-=dt;if(dSpawn<=0){dObs.push({x:570,bird:Math.random()<.3});dSpawn=55+Math.random()*45}let hit=false;c.filter='saturate(1.6) contrast(1.15)';dObs.forEach(o=>{o.x-=dSpeed*dt;c.font='36px serif';c.fillText(o.bird?'🐦':'🌵',o.x,o.bird?138:185);if(o.x>62&&o.x<112&&((o.bird&&!duck&&dY<28)||(!o.bird&&dY<38)))hit=true});dObs=dObs.filter(o=>o.x>-50);dScore+=dt;let sNow=Math.floor(dScore);if(sNow!=window.dShown){window.dShown=sNow;dinoScore.textContent='النقاط: '+sNow+' • الأفضل: '+dBest}if(hit){dRun=false;let s=Math.floor(dScore);if(s>dBest){dBest=s;localStorage.dinoBest=s}dinoScore.textContent='💥 خسرت! نقاطك '+s+' • الأفضل: '+dBest;addPts(Math.floor(s/10));return}requestAnimationFrame(next=>dinoTick(next,token))}
 let snake,sDir=[1,0],sNext=[1,0],food,sInt;
 function setDir(x,y){if(sDir[0]==-x&&sDir[1]==-y)return;sNext=[x,y]}
 function newFood(){do{food=[Math.floor(Math.random()*18),Math.floor(Math.random()*18)]}while(snake.some(s=>s[0]==food[0]&&s[1]==food[1]))}
@@ -218,7 +208,8 @@ let zikrCounts=[];
 function showAzkar(morning){let items=azkarItems(morning);zikrCounts=items.map(x=>x[1]);deenBox.style.display='block';deenBox.innerHTML='<b>'+(morning?'🌅 أذكار الصباح':'🌙 أذكار المساء')+'</b>'+items.map((x,i)=>'<div class="zikr">'+x[0]+'<button id="z'+i+'" onclick="decZikr('+i+')">المتبقي: '+x[1]+'</button></div>').join('');deenBox.scrollIntoView({behavior:'smooth'})}
 function decZikr(i){if(zikrCounts[i]<=0)return;zikrCounts[i]--;let b=document.getElementById('z'+i);if(zikrCounts[i]==0){b.textContent='تم ✓';b.classList.add('done');addPts(2)}else b.textContent='المتبقي: '+zikrCounts[i]}
 let tasbihCount=0;
-function setDhikr(name){tasbihName.textContent=name;tasbihReset();otherBox.style.display='none'}
+let adhkar15=['سبحان الله','الحمد لله','الله أكبر','لا إله إلا الله','سبحان الله وبحمده','سبحان الله العظيم','أستغفر الله','لا حول ولا قوة إلا بالله','اللهم صل على محمد','حسبي الله ونعم الوكيل','لا إله إلا أنت سبحانك إني كنت من الظالمين','رضيت بالله ربا','يا حي يا قيوم','اللهم اغفر لي','ما شاء الله لا قوة إلا بالله'],dhikrIdx=0;
+function nextDhikr(){dhikrIdx=(dhikrIdx+1)%15;tasbihName.textContent=adhkar15[dhikrIdx];dhikrBtn.textContent='🔄 غيّر الذكر ('+(dhikrIdx+1)+' من 15)';tasbihReset()}
 function tasbihTap(){tasbihCount++;if(tasbihCount>100)tasbihCount=1;cnt.textContent=tasbihCount;tasbihCircle.style.background='conic-gradient(#22c55e '+(tasbihCount*3.6)+'deg,rgba(255,255,255,.12) 0deg)';tasbihCircle.style.boxShadow='0 0 '+(tasbihCount*0.9)+'px rgba(34,197,94,'+(0.15+tasbihCount*0.0085)+')';if(tasbihCount==33||tasbihCount==66||tasbihCount==100){if(navigator.vibrate)navigator.vibrate(80);addPts(1)}}
 function tasbihReset(){tasbihCount=0;cnt.textContent=0;tasbihCircle.style.background='conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg)';tasbihCircle.style.boxShadow='0 14px 34px rgba(0,0,0,.35)'}
 let duas=['1- ﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ﴾ [البقرة: 201]','2- يا مقلب القلوب ثبت قلبي على دينك\nرواه الترمذي، حديث صحيح','3- اللهم إني أسألك العفو والعافية في الدنيا والآخرة\nرواه الترمذي، حديث صحيح','4- اللهم اغفر لي وارحمني واهدني وعافني وارزقني\nرواه مسلم','5- اللهم إني أعوذ بك من الهم والحزن، والعجز والكسل، والبخل والجبن، وضلع الدين وغلبة الرجال\nرواه البخاري','6- ﴿رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ﴾ [آل عمران: 8]','7- ﴿رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي﴾ [طه: 25-26]','8- لا إله إلا أنت سبحانك إني كنت من الظالمين\nرواه الترمذي، حديث صحيح','9- اللهم إنك عفو تحب العفو فاعف عني\nرواه الترمذي، حديث صحيح','10- اللهم مصرف القلوب صرف قلوبنا على طاعتك\nرواه مسلم','11- ﴿رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا﴾ [البقرة: 286]','12- ﴿رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ﴾ [آل عمران: 38]','13- ﴿رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا﴾ [الفرقان: 74]','14- ﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ﴾ [إبراهيم: 41]','15- ﴿رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾ [الإسراء: 24]','16- اللهم إني أسألك الهدى والتقى والعفاف والغنى\nرواه مسلم','17- اللهم آت نفسي تقواها، وزكها أنت خير من زكاها، أنت وليها ومولاها\nرواه مسلم','18- اللهم إني أعوذ بك من علم لا ينفع، ومن قلب لا يخشع، ومن نفس لا تشبع، ومن دعوة لا يستجاب لها\nرواه مسلم','19- اللهم إني أعوذ بك من زوال نعمتك، وتحول عافيتك، وفجاءة نقمتك، وجميع سخطك\nرواه مسلم','20- اللهم إني أعوذ بك من شر ما عملت، ومن شر ما لم أعمل\nرواه مسلم','21- اللهم اهدني وسددني\nرواه مسلم','22- اللهم اغفر لي ذنبي كله، دقه وجله، وأوله وآخره، وعلانيته وسره\nرواه مسلم','23- اللهم باعد بيني وبين خطاياي كما باعدت بين المشرق والمغرب، اللهم نقني من خطاياي كما ينقى الثوب الأبيض من الدنس، اللهم اغسل خطاياي بالماء والثلج والبرد\nمتفق عليه','24- اللهم إني ظلمت نفسي ظلمًا كثيرًا، ولا يغفر الذنوب إلا أنت، فاغفر لي مغفرة من عندك وارحمني، إنك أنت الغفور الرحيم\nمتفق عليه','25- يا حي يا قيوم برحمتك أستغيث، أصلح لي شأني كله، ولا تكلني إلى نفسي طرفة عين\nرواه النسائي والحاكم، حديث صحيح','26- اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحزن إذا شئت سهلًا\nرواه ابن حبان، حديث صحيح','27- اللهم إني أعوذ بك من جهد البلاء، ودرك الشقاء، وسوء القضاء، وشماتة الأعداء\nمتفق عليه','28- اللهم إني أسألك الجنة، وأعوذ بك من النار\nرواه أبو داود، حديث صحيح','29- ﴿رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ﴾ [البقرة: 127]','30- ﴿رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ﴾ [البقرة: 250]'];
