@@ -7,76 +7,68 @@
 <meta property="og:title" content="أدواتي">
 <meta property="og:description" content="كل أدواتك وألعابك في مكان واحد">
 <meta property="og:type" content="website">
-<link rel="icon" href="https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/72x72/1f6e0.png">
+<link rel="icon" href="logo.png">
 <style>
-*{box-sizing:border-box;font-family:system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+*{box-sizing:border-box;font-family:system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 input,textarea{user-select:text;-webkit-user-select:text}
-html{scroll-behavior:smooth}
-::-webkit-scrollbar{width:0}
-body{margin:0;color:#fff;padding-bottom:95px;min-height:100vh;background:linear-gradient(135deg,#020617,#0f172a,#172554,#042f2e);background-size:300% 300%;animation:bg 14s ease infinite}
-@keyframes bg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+html{scroll-behavior:smooth}::-webkit-scrollbar{width:0}
+body{margin:0;color:#fff;padding-bottom:95px;min-height:100vh;background:linear-gradient(135deg,#020617,#0f172a,#172554,#042f2e)}
 body.light{background:linear-gradient(135deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
-body.light .card,body.light .tool{background:rgba(255,255,255,.78);color:#0f172a}
+body.light .card,body.light .tool{background:rgba(255,255,255,.85);color:#0f172a}
 body.light .tool.wide{background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff}
-body.light nav{background:rgba(255,255,255,.88)}body.light nav button{color:#334155}
-body.light input,body.light select,body.light textarea{background:rgba(255,255,255,.9);color:#0f172a}
-body.light #chat div{background:rgba(255,255,255,.85)}
+body.light nav{background:rgba(255,255,255,.92)}body.light nav button{color:#334155}
+body.light input,body.light select,body.light textarea{background:rgba(255,255,255,.92);color:#0f172a}
+body.light #chat div{background:rgba(255,255,255,.9)}
 header{padding:16px 16px 4px;text-align:center;max-width:650px;margin:auto}
-.logo{width:92px;height:92px;margin:0 auto 8px;border-radius:32px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:52px;font-weight:900;color:#fff;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);background-size:200% 200%;animation:bg 6s ease infinite,float 3s ease-in-out infinite;box-shadow:0 20px 45px rgba(124,58,237,.6),inset 0 2px 0 rgba(255,255,255,.5),inset 0 -12px 24px rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.3)}
-.logo i{position:absolute;top:6px;left:8px;font-style:normal;font-size:20px;filter:drop-shadow(0 0 6px gold)}
-.logo::after{content:'';position:absolute;top:-60%;left:-30%;width:45%;height:220%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:rotate(25deg);animation:shine 3.5s ease infinite}
-@keyframes shine{0%{left:-40%}55%,100%{left:130%}}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.logo{width:92px;height:92px;margin:0 auto 8px;border-radius:28px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:52px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 18px 40px rgba(124,58,237,.5);border:1px solid rgba(255,255,255,.3)}
+.logo img{width:100%;height:100%;object-fit:cover;display:block}
 h1{margin:0;font-size:42px;font-weight:900;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{opacity:.8;margin:6px 0 14px}
-.badge{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:8px 16px;border-radius:99px;backdrop-filter:blur(10px)}
+.sub{opacity:.85;margin:6px 0 14px}
+.badge{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:8px 16px;border-radius:99px}
 .lvlBar{width:230px;height:10px;margin:10px auto 0;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
-#lvlFill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);transition:width .5s ease;box-shadow:0 0 14px rgba(52,211,153,.8)}
-.page{display:none;padding:14px;max-width:650px;margin:auto;animation:fade .35s ease}.page.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.card,.tool{background:rgba(30,41,59,.72);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);padding:18px;border-radius:22px;margin:10px 0;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+#lvlFill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);transition:width .5s ease}
+.page{display:none;padding:14px;max-width:650px;margin:auto;animation:fade .3s ease}.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.card,.tool{background:rgba(30,41,59,.85);border:1px solid rgba(255,255,255,.16);padding:18px;border-radius:22px;margin:10px 0;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.25)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tool{cursor:pointer;position:relative;font-size:17px;font-weight:700;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;margin:0;transition:.18s;animation:rise .45s ease both}
-@keyframes rise{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
-.tool:hover{border-color:rgba(56,189,248,.65);box-shadow:0 16px 38px rgba(37,99,235,.4)}
-.tool:active{transform:scale(.96)}
-.tool div:first-of-type{transition:.18s}
-.tool:active div:first-of-type{transform:scale(1.25) rotate(-6deg)}
-.tool.wide{grid-column:1/-1;min-height:104px;border:0;font-size:23px;font-weight:900;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);background-size:200% 200%;animation:bg 6s ease infinite;box-shadow:0 16px 38px rgba(37,99,235,.45)}
+.tool{cursor:pointer;position:relative;font-size:17px;font-weight:700;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;margin:0;transition:transform .15s ease,border-color .15s ease;will-change:transform}
+.tool:hover{border-color:rgba(56,189,248,.65)}.tool:active{transform:scale(.96)}
+.tool.wide{grid-column:1/-1;min-height:104px;border:0;font-size:23px;font-weight:900;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff}
 .groupTitle{margin:16px 4px 8px;font-size:21px;font-weight:900;text-align:right}
 .star{position:absolute;top:8px;left:10px;background:none;border:0;font-size:20px;width:auto;padding:0;box-shadow:none}
-button{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;border:0;padding:13px;border-radius:14px;font-size:16px;font-weight:700;width:100%;margin:5px 0;transition:.15s;box-shadow:0 8px 22px rgba(37,99,235,.32)}button:active{transform:scale(.97)}
+button{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;border:0;padding:13px;border-radius:14px;font-size:16px;font-weight:700;width:100%;margin:5px 0;transition:transform .12s ease}button:active{transform:scale(.97)}
 input,select,textarea{width:100%;padding:13px;border-radius:14px;border:1px solid rgba(148,163,184,.4);background:rgba(15,23,42,.55);color:inherit;margin:6px 0;font-size:16px;outline:none}
 input:focus,textarea:focus{border-color:#38bdf8}
-nav{position:fixed;bottom:12px;right:12px;left:12px;max-width:626px;margin:auto;z-index:9;display:flex;background:rgba(2,6,23,.82);border:1px solid rgba(255,255,255,.14);border-radius:22px;backdrop-filter:blur(16px);box-shadow:0 16px 40px rgba(0,0,0,.4);padding:6px}
+nav{position:fixed;bottom:12px;right:12px;left:12px;max-width:626px;margin:auto;z-index:9;display:flex;background:rgba(2,6,23,.92);border:1px solid rgba(255,255,255,.14);border-radius:22px;box-shadow:0 16px 40px rgba(0,0,0,.4);padding:6px}
 nav button{background:none;border-radius:16px;font-size:13px;padding:9px 2px;margin:0;box-shadow:none}
-nav button.on{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;box-shadow:0 0 18px rgba(56,189,248,.65)}
+nav button.on{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff}
 .panel{display:none}.big{font-size:38px;font-weight:900}.times{display:flex;gap:5px}
 .times div{flex:1;background:rgba(2,6,23,.55);color:#fff;padding:9px 2px;border-radius:12px;font-size:12px}
 .times .next{background:#f59e0b;color:#000;font-weight:900}
 .board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;direction:ltr}.board button{height:85px;font-size:38px;background:#334155}
 .mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem button{height:70px;font-size:30px;background:#334155}
 canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-action:none}
-#dinoScore{min-height:30px;unicode-bidi:plaintext}
-#chat div{background:rgba(30,41,59,.8);padding:13px;border-radius:16px;margin:8px 0;white-space:pre-wrap;text-align:right;line-height:1.8}
+#chat{display:flex;flex-direction:column}
+#chat div{background:rgba(30,41,59,.9);padding:13px;border-radius:16px;margin:8px 0;white-space:pre-wrap;text-align:right;line-height:1.8}
+#chat .me{align-self:flex-start;background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;max-width:85%}
+#chat .bot{align-self:flex-end;max-width:85%}
 .row{display:flex;gap:8px}.row button{flex:1}
 .zikr{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px;margin:12px 0;white-space:pre-wrap}
 .zikr button.done{background:linear-gradient(135deg,#16a34a,#15803d)}
 .chip{width:auto;padding:9px 14px;border-radius:99px;font-size:14px}
-.tasbih{width:190px;height:190px;margin:14px auto;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;background:conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg);box-shadow:0 14px 34px rgba(0,0,0,.35);transition:.15s}
+details{margin:8px 0;text-align:right}summary{cursor:pointer;font-weight:900;padding:11px;background:rgba(255,255,255,.08);border-radius:14px;list-style:none}
+details div{text-align:center;padding-top:6px}
+.tasbih{width:190px;height:190px;margin:14px auto;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;background:conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg);box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .12s ease}
 .tasbih:active{transform:scale(.96)}
-.tasbihInner{width:140px;height:140px;border-radius:50%;background:transparent;color:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center}
-#chat{display:flex;flex-direction:column}
-#chat .me{align-self:flex-start;background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;max-width:85%}
-#chat .bot{align-self:flex-end;max-width:85%}
+.tasbihInner{width:140px;height:140px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center}
 .chatBar{display:flex;gap:8px;position:sticky;bottom:95px}
-.chatBar textarea{flex:1;margin:0;resize:none}
-.chatBar button{width:auto;padding:13px 20px;margin:0}
-#toast{position:fixed;bottom:105px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:12px 22px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.chatBar textarea{flex:1;margin:0;resize:none}.chatBar button{width:auto;padding:13px 20px;margin:0}
+#toast{position:fixed;bottom:105px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:12px 22px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease}
 #toast.show{opacity:1;transform:translateX(50%) translateY(0)}
 ::selection{background:#7c3aed;color:#fff}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header><div class="logo">🛠️<i>✨</i></div><h1>أدواتي</h1><div class="sub" id="greet">كل أدواتك وألعابك في مكان واحد</div>
+<header><div class="logo"><img src="logo.png" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><h1>أدواتي</h1><div class="sub" id="greet">كل أدواتك وألعابك في مكان واحد</div>
 <div class="badge">⭐ المستوى <b id="lvl"></b> • <b id="pts"></b> نقطة</div><div class="lvlBar"><div id="lvlFill"></div></div>
 <div class="row" style="margin-top:12px"><button onclick="shareApp()">📤 مشاركة</button><button onclick="toggleTheme()">☀️ نهاري/ليلي</button></div>
 <input id="search" placeholder="🔍 ابحث عن أداة أو لعبة" oninput="filterCards()"></header>
@@ -89,29 +81,32 @@ canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-ac
 <div class="card panel" id="g-dino"><h3>🦖 الديناصور</h3><canvas id="dinoCv" width="560" height="220" onclick="dinoJump()"></canvas><h3 id="dinoScore">اضغط ابدأ، وبعدها اضغط الشاشة للقفز</h3><div class="row"><button onclick="dinoJump()">⬆️ اقفز</button><button onclick="duckDown()">⬇️ وطّي</button></div><button onclick="dinoStart()">ابدأ</button></div>
 <div class="card panel" id="g-snake"><h3>🐍 الثعبان</h3><canvas id="snakeCv" width="360" height="360"></canvas><h3 id="snakeScore">0</h3><button onclick="setDir(0,-1)">⬆️</button><div class="row" style="direction:ltr"><button onclick="setDir(-1,0)">⬅️</button><button onclick="setDir(1,0)">➡️</button></div><button onclick="setDir(0,1)">⬇️</button><button onclick="snakeStart()">ابدأ</button></div>
 <div class="card panel" id="g-mem"><h3>🃏 الذاكرة</h3><div class="mem" id="memBoard"></div><h3 id="memMsg"></h3><button onclick="memStart()">لعبة جديدة</button></div>
-<div class="card panel" id="g-g2048"><h3>🔢 2048</h3><div class="board" style="grid-template-columns:repeat(4,1fr)" id="b2048"></div><h3 id="s2048"></h3><button onclick="move2048('up')">⬆️</button><div class="row"><button onclick="move2048('left')">⬅️</button><button onclick="move2048('right')">➡️</button></div><button onclick="move2048('down')">⬇️</button><button onclick="start2048()">لعبة جديدة</button></div>
 <div class="card panel" id="g-colors"><h3>🎨 تحدي الألوان</h3><p>اختر لون الكلمة، مو معناها!</p><div class="big" id="colorWord">ابدأ</div><h3 id="colorMsg"></h3><div class="grid" id="colorBtns"></div><button onclick="colorStart()">ابدأ</button></div>
 </section>
 
 <section id="fav" class="page"><h2>⭐ المفضلة</h2><div class="grid" id="favGrid"></div></section>
 
 <section id="deen" class="page">
-<div class="card" style="background:linear-gradient(135deg,#065f46,#047857)"><div>🕌 الصلاة الجاية بالرياض</div><div class="big" id="nextName">...</div><div id="leftTime"></div><div class="times" id="times"></div></div>
+<div class="card" style="background:linear-gradient(135deg,#065f46,#047857);color:#fff"><div>🕌 الصلاة الجاية بالرياض</div><div class="big" id="nextName">...</div><div id="leftTime"></div><div class="times" id="times"></div></div>
 <div class="card"><div>📖 آية اليوم</div><p style="font-size:21px;line-height:2" id="ayah"></p></div>
 <div class="card"><div>📜 حديث اليوم</div><p style="font-size:19px;line-height:2;white-space:pre-wrap" id="hadithToday"></p></div>
 <div class="card" id="hijri"></div>
 <div class="grid"><button onclick="showAzkar(true)">🌅 أذكار الصباح</button><button onclick="showAzkar(false)">🌙 أذكار المساء</button><button style="grid-column:1/-1" onclick="showText('dua')">🤲 أدعية</button></div>
 <div class="card panel" id="deenBox" style="text-align:right;line-height:2;white-space:pre-wrap"></div>
-<div class="card"><h3>📿 المسبحة</h3><div id="tasbihName" style="font-size:24px;font-weight:900;margin:8px">سبحان الله</div><div class="tasbih" id="tasbihCircle" onclick="tasbihTap()"><div class="tasbihInner"><div class="big" id="cnt">0</div><div>من 100</div></div></div><button onclick="tasbihReset()" style="background:#475569">تصفير</button><button id="dhikrBtn" onclick="nextDhikr()">🔄 غيّر الذكر (1 من 15)</button></div>
+<div class="card"><h3>📿 المسبحة</h3><div id="tasbihName" style="font-size:24px;font-weight:900;margin:8px">سبحان الله</div><div class="tasbih" id="tasbihCircle" onclick="tasbihTap()"><div class="tasbihInner"><div class="big" id="cnt">0</div><div>من 100</div></div></div><button onclick="tasbihReset()" style="background:#475569">تصفير</button><button id="dhikrBtn" onclick="nextDhikr()">🔄 غيّر الذكر (1 من 13)</button></div>
 </section>
 
 <section id="ai" class="page">
-<div style="text-align:center">
+<details open><summary>✍️ كتابة وقصص</summary><div>
 <button class="chip" onclick="quickAsk('اكتب لي قصة قصيرة مضحكة')">😂 قصة مضحكة</button>
+<button class="chip" onclick="quickAsk('اكتب لي رسالة اعتذار قصيرة ومهذبة')">✉️ رسالة اعتذار</button></div></details>
+<details><summary>📚 تعلّم</summary><div>
 <button class="chip" onclick="quickAsk('اشرح لي شي ممتع عن الفضاء')">🚀 الفضاء</button>
+<button class="chip" onclick="quickAsk('علمني 5 كلمات إنجليزية جديدة مع معناها')">🇬🇧 إنجليزي</button></div></details>
+<details><summary>💡 أفكار ومساعدة</summary><div>
 <button class="chip" onclick="quickAsk('عطني فكرة مشروع بسيط')">💡 فكرة مشروع</button>
-<button class="chip" onclick="quickAsk('علمني كلمات إنجليزية جديدة')">🇬🇧 إنجليزي</button>
-<button class="chip" style="background:#475569" onclick="chat.innerHTML='';chatHistory=[]">🗑️ مسح</button></div>
+<button class="chip" onclick="quickAsk('عطني خطة مذاكرة بسيطة لليوم')">📖 خطة مذاكرة</button></div></details>
+<div style="text-align:center"><button class="chip" style="background:#475569" onclick="chat.innerHTML='';chatHistory=[]">🗑️ مسح المحادثة</button></div>
 <div id="chat"></div>
 <div class="chatBar"><textarea id="msg" rows="1" placeholder="اسأل الذكاء الاصطناعي..."></textarea><button onclick="ask()">إرسال</button></div>
 </section>
@@ -125,106 +120,135 @@ canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-ac
 <button onclick="go('ai',this)">🤖<br>الذكاء</button></nav>
 
 <script>
-let hr=(new Date().getUTCHours()+3)%24;document.addEventListener('DOMContentLoaded',()=>{greet.textContent=(hr<12?'🌅 صباح الخير، ':'🌙 مساء الخير، ')+'كل أدواتك وألعابك في مكان واحد'});
+const $=id=>document.getElementById(id);
+let hr=(new Date().getUTCHours()+3)%24;
+$('greet').textContent=(hr<12?'🌅 صباح الخير، ':'🌙 مساء الخير، ')+'كل أدواتك وألعابك في مكان واحد';
 if(localStorage.theme=='light')document.body.classList.add('light');
 function toggleTheme(){document.body.classList.toggle('light');localStorage.theme=document.body.classList.contains('light')?'light':'dark'}
-let toastTimer;function toast(t){let el=document.getElementById('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
+let toastTimer;function toast(t){let el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2200)}
 let points=+localStorage.pts||534;
-function addPts(n){points+=n;localStorage.pts=points;pts.textContent=points;lvl.textContent=Math.floor(points/100)+1;document.getElementById('lvlFill').style.width=(points%100)+'%'}
+function addPts(n){points+=n;localStorage.pts=points;$('pts').textContent=points;$('lvl').textContent=Math.floor(points/100)+1;$('lvlFill').style.width=(points%100)+'%'}
 addPts(0);
-function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');search.style.display=(id=='tools'||id=='games')?'block':'none';window.scrollTo(0,0)}
-async function shareApp(){let data={title:'أدواتي',text:'جرّب تطبيقي أدواتي',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{navigator.clipboard.writeText(location.href);toast('تم نسخ رابط الموقع ✓')}}
-function filterCards(){let q=search.value.trim();document.querySelectorAll('.tool').forEach(c=>c.style.display=c.textContent.includes(q)?'flex':'none');document.querySelectorAll('.groupTitle').forEach(t=>t.style.display=q?'none':'block')}
+function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('search').style.display=(id=='tools'||id=='games')?'block':'none';window.scrollTo({top:0,behavior:'smooth'})}
+async function shareApp(){let data={title:'أدواتي',text:'جرّب تطبيقي أدواتي',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(location.href);toast('تم نسخ رابط الموقع ✓')}catch(e){toast('ما قدرنا ننسخ الرابط')}}}
+function filterCards(){let q=$('search').value.trim();document.querySelectorAll('.tool').forEach(c=>c.style.display=c.textContent.includes(q)?'flex':'none');document.querySelectorAll('.groupTitle').forEach(t=>t.style.display=q?'none':'block')}
 let favs=[];try{favs=JSON.parse(localStorage.favs||'[]')}catch(e){favs=[]}
+favs=favs.filter(x=>x!='2048');
 function toggleFav(e,name){e.stopPropagation();favs=favs.includes(name)?favs.filter(x=>x!=name):[...favs,name];localStorage.favs=JSON.stringify(favs);render();filterCards()}
 function card(name,icon,fn,cls){return `<div class="tool ${cls||''}" onclick="${fn}"><button class="star" onclick="toggleFav(event,'${name}')">${favs.includes(name)?'⭐':'☆'}</button><div style="font-size:36px">${icon}</div>${name}</div>`}
 let tools=[["ذكاء اصطناعي","🤖"],["العملات","💱"],["الخصومات","🏷️"],["حساب الراتب","💰"],["حساب الزكاة","🕌"],["الحاسبة","🧮"],["النسبة","％"],["الوحدات","📏"],["هجري / ميلادي","📅"],["QR","🔳"],["ساعة إيقاف","⏱️"],["محسن الصور","🖼️"],["BMI","⚖️"]];
 let groups=[["💰 الفلوس",1,5],["🧮 الحسابات والتحويلات",5,9],["⚡ أدوات سريعة",9,13]];
-let games=[["XO","❌","xo"],["تحدي الأخضر","🟢","react"],["الديناصور","🦖","dino"],["الثعبان","🐍","snake"],["الذاكرة","🃏","mem"],["2048","🔢","g2048"],["تحدي الألوان","🎨","colors"]];
+let games=[["XO","❌","xo"],["تحدي الأخضر","🟢","react"],["الديناصور","🦖","dino"],["الثعبان","🐍","snake"],["الذاكرة","🃏","mem"],["تحدي الألوان","🎨","colors"]];
 function render(){
-toolGrid.innerHTML='<div class="grid">'+card(tools[0][0],tools[0][1],"go('ai',document.querySelectorAll('nav button')[4])",'wide')+'</div>'+groups.map(g=>`<div class="groupTitle">${g[0]}</div><div class="grid">`+tools.slice(g[1],g[2]).map((t,i)=>card(t[0],t[1],`openTool(${g[1]+i})`)).join('')+'</div>').join('');
-gameGrid.innerHTML=games.map(g=>card(g[0],g[1],`openGame('${g[2]}')`)).join('');
+$('toolGrid').innerHTML='<div class="grid">'+card(tools[0][0],tools[0][1],"go('ai',document.querySelectorAll('nav button')[4])",'wide')+'</div>'+groups.map(g=>`<div class="groupTitle">${g[0]}</div><div class="grid">`+tools.slice(g[1],g[2]).map((t,i)=>card(t[0],t[1],`openTool(${g[1]+i})`)).join('')+'</div>').join('');
+$('gameGrid').innerHTML=games.map(g=>card(g[0],g[1],`openGame('${g[2]}')`)).join('');
 let all=[...tools.map((t,i)=>[t[0],t[1],i==0?"go('ai',document.querySelectorAll('nav button')[4])":`go('tools',document.querySelectorAll('nav button')[0]);openTool(${i})`]),...games.map(g=>[g[0],g[1],`go('games',document.querySelectorAll('nav button')[1]);openGame('${g[2]}')`])];
-favGrid.innerHTML=all.filter(a=>favs.includes(a[0])).map(a=>card(a[0],a[1],a[2])).join('')||'<div class="card">ما عندك مفضلة بعد، اضغط ☆ على أي أداة</div>';
+$('favGrid').innerHTML=all.filter(a=>favs.includes(a[0])).map(a=>card(a[0],a[1],a[2])).join('')||'<div class="card">ما عندك مفضلة بعد، اضغط ☆ على أي أداة</div>';
 }
 render();
-panels.innerHTML=`
+$('panels').innerHTML=`
 <div class="card panel"></div>
 <div class="card panel"><h3>💱 العملات</h3><input id="curAmt" type="number" placeholder="المبلغ بالريال"><select id="curTo"><option value="3.75">دولار</option><option value="4.05">يورو</option><option value="4.78">جنيه إسترليني</option><option value="0.079">جنيه مصري</option></select><button onclick="curRes.textContent=curAmt.value?(curAmt.value/curTo.value).toFixed(2):'اكتب المبلغ'">حوّل</button><h2 id="curRes"></h2></div>
 <div class="card panel"><h3>🏷️ الخصومات</h3><input id="dPrice" type="number" placeholder="السعر"><input id="dPer" type="number" placeholder="الخصم %"><button onclick="dRes.textContent=dPrice.value?(dPrice.value*(1-dPer.value/100)).toFixed(2)+' ريال':'اكتب السعر'">احسب</button><h2 id="dRes"></h2></div>
-<div class="card panel"><h3>💰 حساب الراتب</h3><input id="sal" type="number" placeholder="الراتب الأساسي"><input id="allow" type="number" placeholder="البدلات"><button onclick="salRes.textContent=sal.value?'الصافي تقريبًا: '+((+sal.value+ +allow.value)-sal.value*0.0975).toFixed(2):'اكتب الراتب'">احسب</button><h2 id="salRes"></h2></div>
+<div class="card panel"><h3>💰 حساب الراتب</h3><input id="sal" type="number" placeholder="الراتب الأساسي"><input id="allow" type="number" placeholder="البدلات"><button onclick="salRes.textContent=sal.value?'الصافي تقريبًا: '+((+sal.value+(+allow.value||0))-sal.value*0.0975).toFixed(2):'اكتب الراتب'">احسب</button><h2 id="salRes"></h2></div>
 <div class="card panel"><h3>🕌 حساب الزكاة</h3><input id="zAmt" type="number" placeholder="المبلغ"><button onclick="zRes.textContent=zAmt.value?(zAmt.value*0.025).toFixed(2)+' ريال':'اكتب المبلغ'">احسب 2.5%</button><h2 id="zRes"></h2></div>
-<div class="card panel"><h3>🧮 الحاسبة</h3><input id="calc" placeholder="مثال: 12*5+3"><button onclick="try{let v=eval(calc.value.replace(/[^0-9+\\-*/.() ]/g,''));calcRes.textContent=v===undefined?'اكتب عملية':v}catch(e){calcRes.textContent='غلط بالعملية'}">احسب</button><h2 id="calcRes"></h2></div>
+<div class="card panel"><h3>🧮 الحاسبة</h3><input id="calc" placeholder="مثال: 12*5+3"><button onclick="calcIt()">احسب</button><h2 id="calcRes"></h2></div>
 <div class="card panel"><h3>％ النسبة</h3><input id="pNum" type="number" placeholder="العدد"><input id="pPer" type="number" placeholder="النسبة %"><button onclick="pRes.textContent=pNum.value?pNum.value*pPer.value/100:'اكتب العدد'">احسب</button><h2 id="pRes"></h2></div>
 <div class="card panel"><h3>📏 الوحدات</h3><input id="uVal" type="number" placeholder="القيمة"><select id="uType"><option value="1000">كم إلى متر</option><option value="0.001">متر إلى كم</option><option value="100">متر إلى سم</option><option value="2.54">إنش إلى سم</option></select><button onclick="uRes.textContent=uVal.value?uVal.value*uType.value:'اكتب القيمة'">حوّل</button><h2 id="uRes"></h2></div>
 <div class="card panel"><h3>📅 هجري / ميلادي</h3><input id="dateIn" type="date"><button onclick="dateRes.textContent=dateIn.value?new Intl.DateTimeFormat('ar-SA-u-ca-islamic',{dateStyle:'full',timeZone:'Asia/Riyadh'}).format(new Date(dateIn.value+'T12:00:00')):'اختر تاريخ'">حوّل للهجري</button><h3 id="dateRes"></h3></div>
-<div class="card panel"><h3>🔳 QR</h3><input id="qrTxt" placeholder="رابط أو نص"><button onclick="if(qrTxt.value)qrImg.src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(qrTxt.value)">اصنع</button><br><img id="qrImg" style="max-width:100%"></div>
+<div class="card panel"><h3>🔳 QR</h3><input id="qrTxt" placeholder="رابط أو نص"><button onclick="if(qrTxt.value)qrImg.src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(qrTxt.value)">اصنع</button><br><img id="qrImg" alt="" style="max-width:100%"></div>
 <div class="card panel"><h3>⏱️ ساعة إيقاف</h3><div class="big" id="sw">0.0</div><div class="row"><button onclick="swStart()">ابدأ</button><button onclick="clearInterval(swInt)">وقف</button><button onclick="clearInterval(swInt);sw.textContent='0.0'">صفر</button></div></div>
 <div class="card panel"><h3>🖼️ محسن الصور</h3><input type="file" accept="image/*" onchange="loadImg(event)"><label>السطوع</label><input type="range" id="bright" min="50" max="180" value="110" oninput="drawImg()"><label>التباين</label><input type="range" id="contrast" min="50" max="180" value="110" oninput="drawImg()"><canvas id="imgCv" width="400" height="300"></canvas><button onclick="let a=document.createElement('a');a.download='image.png';a.href=imgCv.toDataURL();a.click()">حمّل الصورة</button></div>
 <div class="card panel"><h3>⚖️ BMI</h3><input id="weight" type="number" placeholder="الوزن كجم"><input id="height" type="number" placeholder="الطول سم"><button onclick="bmiRes.textContent=weight.value&&height.value?(weight.value/((height.value/100)**2)).toFixed(1):'اكتب الوزن والطول'">احسب</button><h2 id="bmiRes"></h2></div>`;
-function openTool(i){document.querySelectorAll('#panels .panel').forEach((p,j)=>p.style.display=i==j?'block':'none');addPts(1);document.querySelectorAll('#panels .panel')[i].scrollIntoView({behavior:'smooth'})}
-let swInt,swT;function swStart(){swT=Date.now()-parseFloat(sw.textContent)*1000;clearInterval(swInt);swInt=setInterval(()=>sw.textContent=((Date.now()-swT)/1000).toFixed(1),100)}
+function calcIt(){try{let expr=$('calc').value.replace(/[^0-9+\-*/.() ]/g,'');if(!expr.trim()){$('calcRes').textContent='اكتب عملية';return}let v=Function('"use strict";return('+expr+')')();$('calcRes').textContent=(v===undefined||!isFinite(v))?'غلط بالعملية':v}catch(e){$('calcRes').textContent='غلط بالعملية'}}
+function openTool(i){let list=document.querySelectorAll('#panels .panel');list.forEach((p,j)=>p.style.display=i==j?'block':'none');addPts(1);list[i].scrollIntoView({behavior:'smooth'})}
+let swInt,swT;function swStart(){swT=Date.now()-parseFloat($('sw').textContent)*1000;clearInterval(swInt);swInt=setInterval(()=>$('sw').textContent=((Date.now()-swT)/1000).toFixed(1),100)}
 let userImg;function loadImg(e){if(!e.target.files[0])return;userImg=new Image();userImg.onload=drawImg;userImg.src=URL.createObjectURL(e.target.files[0])}
-function drawImg(){if(!userImg)return;let c=imgCv.getContext('2d');c.clearRect(0,0,400,300);c.filter=`brightness(${bright.value}%) contrast(${contrast.value}%) saturate(120%)`;let s=Math.min(400/userImg.width,300/userImg.height),w=userImg.width*s,h=userImg.height*s;c.drawImage(userImg,(400-w)/2,(300-h)/2,w,h)}
-function openGame(id){document.querySelectorAll('#games .panel').forEach(p=>p.style.display='none');let el=document.getElementById('g-'+id);el.style.display='block';if(id=='xo')xoStart();if(id=='mem')memStart();if(id=='g2048')start2048();el.scrollIntoView({behavior:'smooth'})}
+function drawImg(){if(!userImg)return;let cv=$('imgCv'),c=cv.getContext('2d');c.clearRect(0,0,400,300);c.filter=`brightness(${$('bright').value}%) contrast(${$('contrast').value}%) saturate(120%)`;let s=Math.min(400/userImg.width,300/userImg.height),w=userImg.width*s,h=userImg.height*s;c.drawImage(userImg,(400-w)/2,(300-h)/2,w,h)}
+function openGame(id){document.querySelectorAll('#games .panel').forEach(p=>p.style.display='none');let el=$('g-'+id);el.style.display='block';if(id=='xo')xoStart();if(id=='mem')memStart();el.scrollIntoView({behavior:'smooth'})}
 let xoB,xoOver;
-function xoStart(){xoB=Array(9).fill('');xoOver=false;xoMsg.textContent='دورك ❌';drawXO()}
-function drawXO(){xoBoard.innerHTML=xoB.map((v,i)=>`<button onclick="xoPlay(${i})">${v}</button>`).join('')}
+function xoStart(){xoB=Array(9).fill('');xoOver=false;$('xoMsg').textContent='دورك ❌';drawXO()}
+function drawXO(){$('xoBoard').innerHTML=xoB.map((v,i)=>`<button onclick="xoPlay(${i})">${v}</button>`).join('')}
 function xoWin(b,p){return[[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].some(l=>l.every(i=>b[i]==p))}
 function xoBest(b){let best=-9,move;for(let i=0;i<9;i++)if(!b[i]){b[i]='⭕';let s=xoMini(b,false);b[i]='';if(s>best){best=s;move=i}}return move}
 function xoMini(b,max){if(xoWin(b,'⭕'))return 1;if(xoWin(b,'❌'))return-1;if(b.every(Boolean))return 0;let best=max?-9:9;for(let i=0;i<9;i++)if(!b[i]){b[i]=max?'⭕':'❌';let s=xoMini(b,!max);b[i]='';best=max?Math.max(best,s):Math.min(best,s)}return best}
-function xoPlay(i){if(xoB[i]||xoOver)return;xoB[i]='❌';if(xoEnd())return drawXO();let empty=xoB.map((v,j)=>v?'':j).filter(v=>v!=='');let move;if(xoLvl.value=='easy'||(xoLvl.value=='med'&&Math.random()<.5))move=empty[Math.floor(Math.random()*empty.length)];else move=xoBest(xoB);xoB[move]='⭕';xoEnd();drawXO()}
-function xoEnd(){if(xoWin(xoB,'❌')){xoMsg.textContent='فزت 🎉';xoOver=true;addPts(20);return 1}if(xoWin(xoB,'⭕')){xoMsg.textContent='فاز الذكاء 🤖';xoOver=true;return 1}if(xoB.every(Boolean)){xoMsg.textContent='تعادل';xoOver=true;addPts(5);return 1}}
+function xoPlay(i){if(xoB[i]||xoOver)return;xoB[i]='❌';if(xoEnd())return drawXO();let empty=xoB.map((v,j)=>v?'':j).filter(v=>v!=='');let lvl=$('xoLvl').value;let move=(lvl=='easy'||(lvl=='med'&&Math.random()<.5))?empty[Math.floor(Math.random()*empty.length)]:xoBest(xoB);xoB[move]='⭕';xoEnd();drawXO()}
+function xoEnd(){if(xoWin(xoB,'❌')){$('xoMsg').textContent='فزت 🎉';xoOver=true;addPts(20);return 1}if(xoWin(xoB,'⭕')){$('xoMsg').textContent='فاز الذكاء 🤖';xoOver=true;return 1}if(xoB.every(Boolean)){$('xoMsg').textContent='تعادل';xoOver=true;addPts(5);return 1}return 0}
 let rState=0,rTime,rTimer;
-function reactClick(){if(rState==0){rState=1;reactBtn.style.background='#dc2626';reactBtn.textContent='انتظر الأخضر...';reactMsg.textContent='';rTimer=setTimeout(()=>{rState=2;rTime=Date.now();reactBtn.style.background='#16a34a';reactBtn.textContent='اضغط!'},1000+Math.random()*3000)}else if(rState==1){clearTimeout(rTimer);rState=0;reactBtn.style.background='#334155';reactBtn.textContent='بدري! اضغط للبدء'}else{let ms=Date.now()-rTime;rState=0;reactBtn.style.background='#334155';reactBtn.textContent='اضغط للبدء';reactMsg.textContent='سرعتك: '+ms+' مللي ثانية ⚡';addPts(ms<300?20:10)}}
-let duck=false,dY=0,dV=0,dObs=[],dClouds=[],dRun=false,dScore=0,dSpeed=6,dGround=0,dLast=0,dSpawn=0,dToken=0,dBest=+localStorage.dinoBest||0;
-function dinoStart(){dToken++;let token=dToken;dY=0;dV=0;dObs=[];dScore=0;dSpeed=6;dSpawn=70;dRun=true;window.dShown=-1;dLast=performance.now();dClouds=[{x:80,y:35},{x:300,y:55},{x:480,y:30}];requestAnimationFrame(now=>dinoTick(now,token))}
+function reactClick(){let btn=$('reactBtn');if(rState==0){rState=1;btn.style.background='#dc2626';btn.textContent='انتظر الأخضر...';$('reactMsg').textContent='';rTimer=setTimeout(()=>{rState=2;rTime=Date.now();btn.style.background='#16a34a';btn.textContent='اضغط!'},1000+Math.random()*3000)}else if(rState==1){clearTimeout(rTimer);rState=0;btn.style.background='#334155';btn.textContent='بدري! اضغط للبدء'}else{let ms=Date.now()-rTime;rState=0;btn.style.background='#334155';btn.textContent='اضغط للبدء';$('reactMsg').textContent='سرعتك: '+ms+' مللي ثانية ⚡';addPts(ms<300?20:10)}}
+let duck=false,dY=0,dV=0,dObs=[],dClouds=[],dRun=false,dScore=0,dSpeed=6,dGround=0,dLast=0,dSpawn=0,dToken=0,dShown=-1,dBest=+localStorage.dinoBest||0;
+function dinoStart(){dToken++;let token=dToken;dY=0;dV=0;dObs=[];dScore=0;dSpeed=6;dSpawn=70;dRun=true;dShown=-1;dLast=performance.now();dClouds=[{x:80,y:35},{x:300,y:55},{x:480,y:30}];requestAnimationFrame(now=>dinoTick(now,token))}
 function dinoJump(){if(!dRun){dinoStart();return}if(dY==0)dV=14}
 function duckDown(){duck=true;setTimeout(()=>duck=false,700)}
-function dinoTick(now,token){if(!dRun||token!=dToken)return;let dt=Math.min((now-dLast)/16.7,3);dLast=now;let c=dinoCv.getContext('2d');c.filter='none';let sky=c.createLinearGradient(0,0,0,220);sky.addColorStop(0,'#bae6fd');sky.addColorStop(1,'#fef9c3');c.fillStyle=sky;c.fillRect(0,0,560,220);c.font='34px serif';c.fillText('☀️',500,45);c.font='30px serif';dClouds.forEach(cl=>{cl.x-=dSpeed*.25*dt;if(cl.x<-50){cl.x=580;cl.y=25+Math.random()*45}c.fillText('☁️',cl.x,cl.y)});dSpeed=Math.min(6+dScore/250,13);dGround=(dGround+dSpeed*dt)%40;c.fillStyle='#a16207';c.fillRect(0,185,560,35);c.fillStyle='#854d0e';for(let x=-dGround;x<560;x+=40)c.fillRect(x,192,22,4);dV-=.75*dt;dY+=dV*dt;if(dY<=0){dY=0;dV=0}c.fillStyle='rgba(0,0,0,.22)';c.beginPath();c.ellipse(92,190,Math.max(26-dY*.12,10),5,0,0,7);c.fill();c.save();c.translate(118,0);c.scale(-1,1);c.filter='saturate(1.6) contrast(1.15)';c.font=duck&&dY==0?'42px serif':'56px serif';c.fillText('🦖',0,duck&&dY==0?188:185-dY);c.restore();dSpawn-=dt;if(dSpawn<=0){dObs.push({x:570,bird:Math.random()<.3});dSpawn=55+Math.random()*45}let hit=false;c.filter='saturate(1.6) contrast(1.15)';dObs.forEach(o=>{o.x-=dSpeed*dt;c.font='36px serif';c.fillText(o.bird?'🐦':'🌵',o.x,o.bird?138:185);if(o.x>62&&o.x<112&&((o.bird&&!duck&&dY<28)||(!o.bird&&dY<38)))hit=true});dObs=dObs.filter(o=>o.x>-50);dScore+=dt;let sNow=Math.floor(dScore);if(sNow!=window.dShown){window.dShown=sNow;dinoScore.textContent='النقاط: '+sNow+' • الأفضل: '+dBest}if(hit){dRun=false;let s=Math.floor(dScore);if(s>dBest){dBest=s;localStorage.dinoBest=s}dinoScore.textContent='💥 خسرت! نقاطك '+s+' • الأفضل: '+dBest;addPts(Math.floor(s/10));return}requestAnimationFrame(next=>dinoTick(next,token))}
+function dinoTick(now,token){
+if(!dRun||token!=dToken)return;
+let dt=Math.min((now-dLast)/16.7,3);dLast=now;
+let c=$('dinoCv').getContext('2d');
+c.globalAlpha=1;c.filter='none';c.shadowBlur=0;
+let sky=c.createLinearGradient(0,0,0,220);sky.addColorStop(0,'#7dd3fc');sky.addColorStop(1,'#fef08a');c.fillStyle=sky;c.fillRect(0,0,560,220);
+c.textAlign='left';c.textBaseline='alphabetic';
+c.font='34px serif';c.fillText('☀️',500,45);
+c.font='30px serif';dClouds.forEach(cl=>{cl.x-=dSpeed*.25*dt;if(cl.x<-50){cl.x=580;cl.y=25+Math.random()*45}c.fillText('☁️',cl.x,cl.y)});
+dSpeed=Math.min(6+dScore/250,13);dGround=(dGround+dSpeed*dt)%40;
+c.fillStyle='#a16207';c.fillRect(0,185,560,35);c.fillStyle='#713f12';for(let x=-dGround;x<560;x+=40)c.fillRect(x,192,22,4);
+dV-=.75*dt;dY+=dV*dt;if(dY<=0){dY=0;dV=0}
+c.fillStyle='rgba(0,0,0,.3)';c.beginPath();c.ellipse(92,190,Math.max(26-dY*.12,10),5,0,0,7);c.fill();
+let ducking=duck&&dY==0;
+c.save();c.translate(118,0);c.scale(-1,1);c.globalAlpha=1;c.shadowColor='rgba(0,0,0,.5)';c.shadowBlur=2;c.font=(ducking?'48px':'64px')+' serif';c.fillText('🦖',0,ducking?188:185-dY);c.restore();
+dSpawn-=dt;if(dSpawn<=0){dObs.push({x:570,bird:Math.random()<.3});dSpawn=55+Math.random()*45}
+let hit=false;
+let dinoBox=ducking?{x1:70,x2:108,y1:148,y2:186}:{x1:72,x2:106,y1:130-dY,y2:184-dY};
+c.globalAlpha=1;c.shadowColor='rgba(0,0,0,.5)';c.shadowBlur=2;c.font='40px serif';
+dObs.forEach(o=>{
+o.x-=dSpeed*dt;
+c.fillText(o.bird?'🐦':'🌵',o.x,o.bird?140:186);
+let box=o.bird?{x1:o.x+8,x2:o.x+34,y1:112,y2:138}:{x1:o.x+10,x2:o.x+30,y1:152,y2:184};
+if(box.x1<dinoBox.x2&&box.x2>dinoBox.x1&&box.y1<dinoBox.y2&&box.y2>dinoBox.y1)hit=true;
+});
+c.shadowBlur=0;
+dObs=dObs.filter(o=>o.x>-50);dScore+=dt;
+let sNow=Math.floor(dScore);
+if(sNow!=dShown){dShown=sNow;$('dinoScore').textContent='النقاط: '+sNow+' • الأفضل: '+dBest}
+if(hit){dRun=false;let s=Math.floor(dScore);if(s>dBest){dBest=s;localStorage.dinoBest=s}$('dinoScore').textContent='💥 خسرت! نقاطك '+s+' • الأفضل: '+dBest;addPts(Math.floor(s/10));return}
+requestAnimationFrame(next=>dinoTick(next,token));
+}
 let snake,sDir=[1,0],sNext=[1,0],food,sInt;
 function setDir(x,y){if(sDir[0]==-x&&sDir[1]==-y)return;sNext=[x,y]}
 function newFood(){do{food=[Math.floor(Math.random()*18),Math.floor(Math.random()*18)]}while(snake.some(s=>s[0]==food[0]&&s[1]==food[1]))}
 function snakeStart(){snake=[[9,9],[8,9],[7,9]];sDir=[1,0];sNext=[1,0];newFood();clearInterval(sInt);sInt=setInterval(snakeTick,150)}
-function snakeTick(){sDir=sNext;let head=[(snake[0][0]+sDir[0]+18)%18,(snake[0][1]+sDir[1]+18)%18];if(snake.some(s=>s[0]==head[0]&&s[1]==head[1])){clearInterval(sInt);snakeScore.textContent='خسرت! '+(snake.length-3);addPts(snake.length);return}snake.unshift(head);if(head[0]==food[0]&&head[1]==food[1])newFood();else snake.pop();let c=snakeCv.getContext('2d');c.fillStyle='#0f172a';c.fillRect(0,0,360,360);c.strokeStyle='rgba(255,255,255,.05)';for(let i=1;i<18;i++){c.beginPath();c.moveTo(i*20,0);c.lineTo(i*20,360);c.stroke();c.beginPath();c.moveTo(0,i*20);c.lineTo(360,i*20);c.stroke()}c.font='18px serif';c.textAlign='center';c.textBaseline='middle';c.fillText('🍎',food[0]*20+10,food[1]*20+11);snake.forEach((s,i)=>{c.fillStyle=i==0?'#4ade80':'#22c55e';c.beginPath();c.roundRect(s[0]*20+1,s[1]*20+1,18,18,5);c.fill()});snakeScore.textContent=snake.length-3}
+function snakeTick(){sDir=sNext;let head=[(snake[0][0]+sDir[0]+18)%18,(snake[0][1]+sDir[1]+18)%18];if(snake.some(s=>s[0]==head[0]&&s[1]==head[1])){clearInterval(sInt);$('snakeScore').textContent='خسرت! '+(snake.length-3);addPts(snake.length);return}snake.unshift(head);if(head[0]==food[0]&&head[1]==food[1])newFood();else snake.pop();let c=$('snakeCv').getContext('2d');c.fillStyle='#0f172a';c.fillRect(0,0,360,360);c.strokeStyle='rgba(255,255,255,.05)';for(let i=1;i<18;i++){c.beginPath();c.moveTo(i*20,0);c.lineTo(i*20,360);c.stroke();c.beginPath();c.moveTo(0,i*20);c.lineTo(360,i*20);c.stroke()}c.font='18px serif';c.textAlign='center';c.textBaseline='middle';c.fillText('🍎',food[0]*20+10,food[1]*20+11);snake.forEach((s,i)=>{c.fillStyle=i==0?'#4ade80':'#22c55e';c.fillRect(s[0]*20+1,s[1]*20+1,18,18)});$('snakeScore').textContent=snake.length-3}
 let memCards,memOpen,memDone,memLock;
-function memStart(){let e=['🍎','🚗','⚽','🐶','🌙','⭐','🍕','🎈'];memCards=[...e,...e].sort(()=>Math.random()-.5);memOpen=[];memDone=0;memLock=false;memMsg.textContent='';memBoard.innerHTML=memCards.map((v,i)=>`<button id="m${i}" onclick="memPlay(${i})">❓</button>`).join('')}
-function memPlay(i){let b=document.getElementById('m'+i);if(memLock||b.textContent!='❓')return;b.textContent=memCards[i];memOpen.push(i);if(memOpen.length==2){memLock=true;let[a,c]=memOpen;if(memCards[a]==memCards[c]){memDone++;memOpen=[];memLock=false;if(memDone==8){memMsg.textContent='فزت 🎉';addPts(30)}}else setTimeout(()=>{document.getElementById('m'+a).textContent='❓';document.getElementById('m'+c).textContent='❓';memOpen=[];memLock=false},700)}}
-let grid2048,score2048;
-function start2048(){grid2048=Array(16).fill(0);score2048=0;add2048();add2048();draw2048()}
-function add2048(){let e=grid2048.map((v,i)=>v?'':i).filter(v=>v!=='');if(e.length)grid2048[e[Math.floor(Math.random()*e.length)]]=Math.random()<.9?2:4}
-function draw2048(){b2048.innerHTML=grid2048.map(v=>`<button style="height:65px;font-size:22px;background:${v?'#f59e0b':'#334155'}">${v||''}</button>`).join('');s2048.textContent='النقاط: '+score2048}
-function slide2048(line){let a=line.filter(Boolean);for(let i=0;i<a.length-1;i++)if(a[i]==a[i+1]){a[i]*=2;score2048+=a[i];a.splice(i+1,1)}while(a.length<4)a.push(0);return a}
-function move2048(dir){let old=grid2048.join();for(let k=0;k<4;k++){let idx=[];for(let n=0;n<4;n++){let x,y;if(dir=='left'){x=n;y=k}else if(dir=='right'){x=3-n;y=k}else if(dir=='up'){x=k;y=n}else{x=k;y=3-n}idx.push(y*4+x)}let line=slide2048(idx.map(i=>grid2048[i]));idx.forEach((i,n)=>grid2048[i]=line[n])}if(old!=grid2048.join()){add2048();draw2048();if(grid2048.includes(2048))s2048.textContent='وصلت 2048 🎉 نقاطك '+score2048;else if(!grid2048.includes(0)&&!grid2048.some((v,i)=>v==grid2048[i+1]&&i%4<3||v==grid2048[i+4]))s2048.textContent='انتهت اللعبة! نقاطك '+score2048}}
+function memStart(){let e=['🍎','🚗','⚽','🐶','🌙','⭐','🍕','🎈'];memCards=[...e,...e].sort(()=>Math.random()-.5);memOpen=[];memDone=0;memLock=false;$('memMsg').textContent='';$('memBoard').innerHTML=memCards.map((v,i)=>`<button id="m${i}" onclick="memPlay(${i})">❓</button>`).join('')}
+function memPlay(i){let b=$('m'+i);if(memLock||b.textContent!='❓')return;b.textContent=memCards[i];memOpen.push(i);if(memOpen.length==2){memLock=true;let[a,c]=memOpen;if(memCards[a]==memCards[c]){memDone++;memOpen=[];memLock=false;if(memDone==8){$('memMsg').textContent='فزت 🎉';addPts(30)}}else setTimeout(()=>{$('m'+a).textContent='❓';$('m'+c).textContent='❓';memOpen=[];memLock=false},700)}}
 let colorList=[['أحمر','red'],['أزرق','blue'],['أخضر','green'],['أصفر','#eab308'],['بنفسجي','purple']],colorAnswer,colorScore;
 function colorStart(){colorScore=0;colorNext()}
-function colorNext(){let word=colorList[Math.floor(Math.random()*5)],ink=colorList[Math.floor(Math.random()*5)];colorAnswer=ink[0];colorWord.textContent=word[0];colorWord.style.color=ink[1];colorBtns.innerHTML=colorList.map(c=>`<button onclick="colorPick('${c[0]}')">${c[0]}</button>`).join('');colorMsg.textContent='نقاطك: '+colorScore}
-function colorPick(c){if(c==colorAnswer){colorScore++;addPts(2);colorNext()}else{colorMsg.textContent='غلط! نقاطك '+colorScore;colorWord.textContent='انتهت'}}
+function colorNext(){let word=colorList[Math.floor(Math.random()*5)],ink=colorList[Math.floor(Math.random()*5)];colorAnswer=ink[0];$('colorWord').textContent=word[0];$('colorWord').style.color=ink[1];$('colorBtns').innerHTML=colorList.map(c=>`<button onclick="colorPick('${c[0]}')">${c[0]}</button>`).join('');$('colorMsg').textContent='نقاطك: '+colorScore}
+function colorPick(c){if(c==colorAnswer){colorScore++;addPts(2);colorNext()}else{$('colorMsg').textContent='غلط! نقاطك '+colorScore;$('colorWord').textContent='انتهت'}}
 let kursi='﴿اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ﴾ [البقرة: 255]';
 let muawwidhat='﴿قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ﴾\n﴿قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ﴾\n﴿قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ﴾';
 let sayyid='اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت، أعوذ بك من شر ما صنعت، أبوء لك بنعمتك علي، وأبوء بذنبي فاغفر لي، فإنه لا يغفر الذنوب إلا أنت';
 function azkarItems(morning){return[[kursi,1],[muawwidhat,3],[morning?'أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير، رب أسألك خير ما في هذا اليوم وخير ما بعده، وأعوذ بك من شر ما في هذا اليوم وشر ما بعده، رب أعوذ بك من الكسل وسوء الكبر، رب أعوذ بك من عذاب في النار وعذاب في القبر':'أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير، رب أسألك خير ما في هذه الليلة وخير ما بعدها، وأعوذ بك من شر ما في هذه الليلة وشر ما بعدها، رب أعوذ بك من الكسل وسوء الكبر، رب أعوذ بك من عذاب في النار وعذاب في القبر',1],['سيد الاستغفار:\n'+sayyid,1],['رضيت بالله ربًا، وبالإسلام دينًا، وبمحمد ﷺ نبيًا',3],['بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم',3],['سبحان الله وبحمده',100]]}
 let zikrCounts=[];
-function showAzkar(morning){let items=azkarItems(morning);zikrCounts=items.map(x=>x[1]);deenBox.style.display='block';deenBox.innerHTML='<b>'+(morning?'🌅 أذكار الصباح':'🌙 أذكار المساء')+'</b>'+items.map((x,i)=>'<div class="zikr">'+x[0]+'<button id="z'+i+'" onclick="decZikr('+i+')">المتبقي: '+x[1]+'</button></div>').join('');deenBox.scrollIntoView({behavior:'smooth'})}
-function decZikr(i){if(zikrCounts[i]<=0)return;zikrCounts[i]--;let b=document.getElementById('z'+i);if(zikrCounts[i]==0){b.textContent='تم ✓';b.classList.add('done');addPts(2)}else b.textContent='المتبقي: '+zikrCounts[i]}
+function showAzkar(morning){let items=azkarItems(morning);zikrCounts=items.map(x=>x[1]);let box=$('deenBox');box.style.display='block';box.innerHTML='<b>'+(morning?'🌅 أذكار الصباح':'🌙 أذكار المساء')+'</b>'+items.map((x,i)=>'<div class="zikr">'+x[0]+'<button id="z'+i+'" onclick="decZikr('+i+')">المتبقي: '+x[1]+'</button></div>').join('');box.scrollIntoView({behavior:'smooth'})}
+function decZikr(i){if(zikrCounts[i]<=0)return;zikrCounts[i]--;let b=$('z'+i);if(zikrCounts[i]==0){b.textContent='تم ✓';b.classList.add('done');addPts(2)}else b.textContent='المتبقي: '+zikrCounts[i]}
 let tasbihCount=0;
-let adhkar15=['سبحان الله','الحمد لله','الله أكبر','لا إله إلا الله','سبحان الله وبحمده','سبحان الله العظيم','أستغفر الله','لا حول ولا قوة إلا بالله','اللهم صل على محمد','حسبي الله ونعم الوكيل','لا إله إلا أنت سبحانك إني كنت من الظالمين','رضيت بالله ربا','يا حي يا قيوم','اللهم اغفر لي','ما شاء الله لا قوة إلا بالله'],dhikrIdx=0;
-function nextDhikr(){dhikrIdx=(dhikrIdx+1)%15;tasbihName.textContent=adhkar15[dhikrIdx];dhikrBtn.textContent='🔄 غيّر الذكر ('+(dhikrIdx+1)+' من 15)';tasbihReset()}
-function tasbihTap(){tasbihCount++;if(tasbihCount>100)tasbihCount=1;cnt.textContent=tasbihCount;tasbihCircle.style.background='conic-gradient(#22c55e '+(tasbihCount*3.6)+'deg,rgba(255,255,255,.12) 0deg)';tasbihCircle.style.boxShadow='0 0 '+(tasbihCount*0.9)+'px rgba(34,197,94,'+(0.15+tasbihCount*0.0085)+')';if(tasbihCount==33||tasbihCount==66||tasbihCount==100){if(navigator.vibrate)navigator.vibrate(80);addPts(1)}}
-function tasbihReset(){tasbihCount=0;cnt.textContent=0;tasbihCircle.style.background='conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg)';tasbihCircle.style.boxShadow='0 14px 34px rgba(0,0,0,.35)'}
+let adhkar=['سبحان الله','الحمد لله','الله أكبر','لا إله إلا الله','سبحان الله وبحمده','سبحان الله العظيم','أستغفر الله','لا حول ولا قوة إلا بالله','اللهم صل وسلم على نبينا محمد','لا إله إلا أنت سبحانك إني كنت من الظالمين','رضيت بالله رباً وبالإسلام ديناً وبمحمد صلى الله عليه وسلم نبياً','يا حي يا قيوم برحمتك أستغيث','اللهم اغفر لي'],dhikrIdx=0;
+function nextDhikr(){dhikrIdx=(dhikrIdx+1)%13;$('tasbihName').textContent=adhkar[dhikrIdx];$('dhikrBtn').textContent='🔄 غيّر الذكر ('+(dhikrIdx+1)+' من 13)';tasbihReset()}
+function tasbihTap(){tasbihCount++;if(tasbihCount>100)tasbihCount=1;$('cnt').textContent=tasbihCount;$('tasbihCircle').style.background='conic-gradient(#22c55e '+(tasbihCount*3.6)+'deg,rgba(255,255,255,.12) 0deg)';if(tasbihCount==33||tasbihCount==66||tasbihCount==100){if(navigator.vibrate)navigator.vibrate(80);addPts(1)}}
+function tasbihReset(){tasbihCount=0;$('cnt').textContent=0;$('tasbihCircle').style.background='conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg)'}
 let duas=['1- ﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ﴾ [البقرة: 201]','2- يا مقلب القلوب ثبت قلبي على دينك\nرواه الترمذي، حديث صحيح','3- اللهم إني أسألك العفو والعافية في الدنيا والآخرة\nرواه الترمذي، حديث صحيح','4- اللهم اغفر لي وارحمني واهدني وعافني وارزقني\nرواه مسلم','5- اللهم إني أعوذ بك من الهم والحزن، والعجز والكسل، والبخل والجبن، وضلع الدين وغلبة الرجال\nرواه البخاري','6- ﴿رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ﴾ [آل عمران: 8]','7- ﴿رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي﴾ [طه: 25-26]','8- لا إله إلا أنت سبحانك إني كنت من الظالمين\nرواه الترمذي، حديث صحيح','9- اللهم إنك عفو تحب العفو فاعف عني\nرواه الترمذي، حديث صحيح','10- اللهم مصرف القلوب صرف قلوبنا على طاعتك\nرواه مسلم','11- ﴿رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا﴾ [البقرة: 286]','12- ﴿رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ﴾ [آل عمران: 38]','13- ﴿رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا﴾ [الفرقان: 74]','14- ﴿رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ﴾ [إبراهيم: 41]','15- ﴿رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا﴾ [الإسراء: 24]','16- اللهم إني أسألك الهدى والتقى والعفاف والغنى\nرواه مسلم','17- اللهم آت نفسي تقواها، وزكها أنت خير من زكاها، أنت وليها ومولاها\nرواه مسلم','18- اللهم إني أعوذ بك من علم لا ينفع، ومن قلب لا يخشع، ومن نفس لا تشبع، ومن دعوة لا يستجاب لها\nرواه مسلم','19- اللهم إني أعوذ بك من زوال نعمتك، وتحول عافيتك، وفجاءة نقمتك، وجميع سخطك\nرواه مسلم','20- اللهم إني أعوذ بك من شر ما عملت، ومن شر ما لم أعمل\nرواه مسلم','21- اللهم اهدني وسددني\nرواه مسلم','22- اللهم اغفر لي ذنبي كله، دقه وجله، وأوله وآخره، وعلانيته وسره\nرواه مسلم','23- اللهم باعد بيني وبين خطاياي كما باعدت بين المشرق والمغرب، اللهم نقني من خطاياي كما ينقى الثوب الأبيض من الدنس، اللهم اغسل خطاياي بالماء والثلج والبرد\nمتفق عليه','24- اللهم إني ظلمت نفسي ظلمًا كثيرًا، ولا يغفر الذنوب إلا أنت، فاغفر لي مغفرة من عندك وارحمني، إنك أنت الغفور الرحيم\nمتفق عليه','25- يا حي يا قيوم برحمتك أستغيث، أصلح لي شأني كله، ولا تكلني إلى نفسي طرفة عين\nرواه النسائي والحاكم، حديث صحيح','26- اللهم لا سهل إلا ما جعلته سهلًا، وأنت تجعل الحزن إذا شئت سهلًا\nرواه ابن حبان، حديث صحيح','27- اللهم إني أعوذ بك من جهد البلاء، ودرك الشقاء، وسوء القضاء، وشماتة الأعداء\nمتفق عليه','28- اللهم إني أسألك الجنة، وأعوذ بك من النار\nرواه أبو داود، حديث صحيح','29- ﴿رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ﴾ [البقرة: 127]','30- ﴿رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ﴾ [البقرة: 250]'];
 let texts={dua:'🤲 30 دعاء\n\n'+duas.join('\n\n')};
-function daily(){let day=Math.floor((Date.now()+3*3600000)/86400000);ayah.textContent=["﴿إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [الشرح: 6]","﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ [طه: 114]","﴿إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾ [البقرة: 153]","﴿فَاذْكُرُونِي أَذْكُرْكُمْ﴾ [البقرة: 152]"][day%4];hijri.textContent='📅 '+new Intl.DateTimeFormat('ar-SA-u-ca-islamic',{dateStyle:'full',timeZone:'Asia/Riyadh'}).format(new Date());hadithToday.textContent=['قال رسول الله ﷺ: «إنما الأعمال بالنيات»\nمتفق عليه','قال رسول الله ﷺ: «خيركم من تعلم القرآن وعلمه»\nرواه البخاري','قال رسول الله ﷺ: «الطهور شطر الإيمان»\nرواه مسلم'][day%3]}
+function daily(){let day=Math.floor((Date.now()+3*3600000)/86400000);$('ayah').textContent=["﴿إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [الشرح: 6]","﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ [طه: 114]","﴿إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾ [البقرة: 153]","﴿فَاذْكُرُونِي أَذْكُرْكُمْ﴾ [البقرة: 152]"][day%4];$('hijri').textContent='📅 '+new Intl.DateTimeFormat('ar-SA-u-ca-islamic',{dateStyle:'full',timeZone:'Asia/Riyadh'}).format(new Date());$('hadithToday').textContent=['قال رسول الله ﷺ: «إنما الأعمال بالنيات»\nمتفق عليه','قال رسول الله ﷺ: «خيركم من تعلم القرآن وعلمه»\nرواه البخاري','قال رسول الله ﷺ: «الطهور شطر الإيمان»\nرواه مسلم'][day%3]}
 daily();
-function showText(k){deenBox.style.display='block';deenBox.textContent=texts[k];deenBox.scrollIntoView({behavior:'smooth'})}
+function showText(k){let box=$('deenBox');box.style.display='block';box.textContent=texts[k];box.scrollIntoView({behavior:'smooth'})}
 let prayers=[],prayerInt;
-function loadPrayers(){fetch('https://api.aladhan.com/v1/timingsByCity?city=Riyadh&country=Saudi%20Arabia&method=4').then(r=>r.json()).then(j=>{let t=j.data.timings;prayers=[['الفجر',t.Fajr],['الظهر',t.Dhuhr],['العصر',t.Asr],['المغرب',t.Maghrib],['العشاء',t.Isha]];tickPrayer();clearInterval(prayerInt);prayerInt=setInterval(tickPrayer,1000)}).catch(()=>{nextName.textContent='ما قدرنا نجيب المواقيت';leftTime.textContent='تأكد من النت وحدّث الصفحة'})}
+function loadPrayers(){fetch('https://api.aladhan.com/v1/timingsByCity?city=Riyadh&country=Saudi%20Arabia&method=4').then(r=>r.json()).then(j=>{let t=j.data.timings;prayers=[['الفجر',t.Fajr],['الظهر',t.Dhuhr],['العصر',t.Asr],['المغرب',t.Maghrib],['العشاء',t.Isha]];tickPrayer();clearInterval(prayerInt);prayerInt=setInterval(tickPrayer,1000)}).catch(()=>{$('nextName').textContent='ما قدرنا نجيب المواقيت';$('leftTime').textContent='تأكد من النت وحدّث الصفحة'})}
 loadPrayers();
 function scheduleMidnight(){let riyadh=Date.now()+3*3600000;let wait=86400000-(riyadh%86400000)+2000;setTimeout(()=>{daily();loadPrayers();scheduleMidnight()},wait)}
 scheduleMidnight();
-function tickPrayer(){if(!prayers.length)return;let now=new Date(Date.now()+(180+new Date().getTimezoneOffset())*60000),next;for(let[n,t]of prayers){let[h,m]=t.split(':');let d=new Date(now);d.setHours(parseInt(h),parseInt(m),0);if(d>now){next=[n,d];break}}if(!next){let[h,m]=prayers[0][1].split(':');let d=new Date(now);d.setDate(d.getDate()+1);d.setHours(parseInt(h),parseInt(m),0);next=[prayers[0][0],d]}nextName.textContent=next[0];let s=Math.floor((next[1]-now)/1000);leftTime.textContent='باقي '+Math.floor(s/3600)+' ساعة و '+Math.floor(s%3600/60)+' دقيقة و '+(s%60)+' ثانية';times.innerHTML=prayers.map(([n,t])=>`<div class="${n==next[0]?'next':''}">${n}<br>${t.slice(0,5)}</div>`).join('')}
+function tickPrayer(){if(!prayers.length)return;let now=new Date(Date.now()+(180+new Date().getTimezoneOffset())*60000),next;for(let[n,t]of prayers){let[h,m]=t.split(':');let d=new Date(now);d.setHours(parseInt(h),parseInt(m),0);if(d>now){next=[n,d];break}}if(!next){let[h,m]=prayers[0][1].split(':');let d=new Date(now);d.setDate(d.getDate()+1);d.setHours(parseInt(h),parseInt(m),0);next=[prayers[0][0],d]}$('nextName').textContent=next[0];let s=Math.floor((next[1]-now)/1000);$('leftTime').textContent='باقي '+Math.floor(s/3600)+' ساعة و '+Math.floor(s%3600/60)+' دقيقة و '+(s%60)+' ثانية';$('times').innerHTML=prayers.map(([n,t])=>`<div class="${n==next[0]?'next':''}">${n}<br>${t.slice(0,5)}</div>`).join('')}
 let chatHistory=[];
-msg.addEventListener('keydown',e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();ask()}});
-function quickAsk(q){msg.value=q;ask()}
-async function ask(){let q=msg.value.trim();if(!q)return;let box=document.createElement('div');box.className='me';box.textContent=q;chat.appendChild(box);let wait=document.createElement('div');wait.className='bot';wait.textContent='يفكر...';chat.appendChild(wait);wait.scrollIntoView({behavior:'smooth'});msg.value='';chatHistory.push('المستخدم: '+q);let context=chatHistory.slice(-10).join('\n');try{let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent('أنت مساعد ذكي ودود اسمك مساعد أدواتي. جاوب بالعربي السعودي البسيط، وكن دقيق ومفصل إذا السؤال يحتاج، ومختصر إذا بسيط. إذا ما تعرف قل ما أعرف. ذي محادثتنا:\n'+context+'\nالمساعد:'));if(!r.ok)throw 0;let ans=await r.text();chatHistory.push('المساعد: '+ans);wait.textContent=ans;let copy=document.createElement('button');copy.textContent='📋 نسخ الرد';copy.className='chip';copy.onclick=()=>{navigator.clipboard.writeText(ans);copy.textContent='تم النسخ ✓';toast('تم نسخ الرد ✓')};wait.appendChild(document.createElement('br'));wait.appendChild(copy);wait.scrollIntoView({behavior:'smooth'});addPts(1)}catch(e){wait.textContent='صار خطأ، جرّب مرة ثانية'}}
+$('msg').addEventListener('keydown',e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();ask()}});
+function quickAsk(q){$('msg').value=q;ask()}
+async function ask(){let q=$('msg').value.trim();if(!q)return;let box=document.createElement('div');box.className='me';box.textContent=q;$('chat').appendChild(box);let wait=document.createElement('div');wait.className='bot';wait.textContent='يفكر...';$('chat').appendChild(wait);wait.scrollIntoView({behavior:'smooth'});$('msg').value='';chatHistory.push('المستخدم: '+q);let context=chatHistory.slice(-10).join('\n');try{let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent('أنت مساعد ذكي ودود اسمك مساعد أدواتي. جاوب بالعربي السعودي البسيط، وكن دقيق ومفصل إذا السؤال يحتاج، ومختصر إذا بسيط. إذا ما تعرف قل ما أعرف. ذي محادثتنا:\n'+context+'\nالمساعد:'));if(!r.ok)throw 0;let ans=await r.text();chatHistory.push('المساعد: '+ans);wait.textContent=ans;let copy=document.createElement('button');copy.textContent='📋 نسخ الرد';copy.className='chip';copy.onclick=()=>{navigator.clipboard.writeText(ans);copy.textContent='تم النسخ ✓';toast('تم نسخ الرد ✓')};wait.appendChild(document.createElement('br'));wait.appendChild(copy);wait.scrollIntoView({behavior:'smooth'});addPts(1)}catch(e){wait.textContent='صار خطأ، جرّب مرة ثانية'}}
 </script></body></html>
