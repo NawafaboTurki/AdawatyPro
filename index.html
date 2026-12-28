@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أدواتي | كل أدواتك اليومية في مكان واحد</title>
-<meta name="description" content="أدواتي — محول عملات وحاسبة ومحول وحدات ومترجم وملاحظات ومولد كلمات مرور ومسجل صوتي وتحويل PDF في مكان واحد.">
+<meta name="description" content="أدواتي — 15 أداة مفيدة: محول عملات وحاسبة ومترجم بأكثر من 100 لغة ومسجل صوتي وتحويل PDF وغيرها في مكان واحد.">
 <meta name="theme-color" content="#050b1f">
 <meta property="og:title" content="أدواتي"><meta property="og:description" content="كل أدواتك اليومية في مكان واحد"><meta property="og:type" content="website">
 <link rel="icon" href="IMG-20261227-WA0139.jpg">
@@ -12,7 +12,7 @@
 *{box-sizing:border-box;font-family:'Cairo',system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 input,textarea{user-select:text;-webkit-user-select:text}
 html{scroll-behavior:smooth}::-webkit-scrollbar{width:0}
-body{margin:0;color:#fff;padding-bottom:104px;min-height:100vh;line-height:1.55;font-size:16px;background:radial-gradient(520px 380px at 92% -4%,rgba(124,58,237,.55),transparent 62%),radial-gradient(520px 380px at 4% 6%,rgba(8,145,178,.38),transparent 62%),linear-gradient(165deg,#020617,#050b1f 55%,#03151f);background-attachment:fixed}
+body{margin:0;color:#fff;padding-bottom:104px;min-height:100vh;line-height:1.55;font-size:16px;overflow-x:hidden;background:radial-gradient(520px 380px at 92% -4%,rgba(124,58,237,.55),transparent 62%),radial-gradient(520px 380px at 4% 6%,rgba(8,145,178,.38),transparent 62%),linear-gradient(165deg,#020617,#050b1f 55%,#03151f);background-attachment:fixed}
 body.light{background:radial-gradient(520px 380px at 92% -4%,rgba(167,139,250,.4),transparent 62%),linear-gradient(165deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
 body.light .card{background:rgba(255,255,255,.94);color:#0f172a}
 body.light nav{background:rgba(255,255,255,.96)}body.light nav button{color:#334155}
@@ -21,36 +21,40 @@ body.light #search{background:#fff;color:#0f172a}
 body.light .tagline{color:#334155}
 body.light #themeBtn{background:rgba(255,255,255,.9);border-color:rgba(15,23,42,.15)}
 body.light .chipNav{background:rgba(255,255,255,.85);color:#0f172a}
-header{padding:26px 16px 2px;max-width:650px;margin:auto}
-.headRow{display:flex;align-items:center;gap:16px}
-.logo{width:92px;height:92px;flex:0 0 92px;border-radius:26px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:42px;background:linear-gradient(145deg,#1e1b4b,#312e81);box-shadow:0 0 0 2px rgba(167,139,250,.65),0 0 26px rgba(124,58,237,.55),0 14px 30px rgba(0,0,0,.4)}
+header{padding:22px 14px 2px;max-width:650px;margin:auto}
+.headRow{display:flex;align-items:center;gap:12px}
+.logo{width:76px;height:76px;flex:0 0 76px;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:36px;background:linear-gradient(145deg,#1e1b4b,#312e81);box-shadow:0 0 0 2px rgba(167,139,250,.65),0 0 26px rgba(124,58,237,.55),0 14px 30px rgba(0,0,0,.4)}
 .logo img{width:100%;height:100%;object-fit:cover;display:block}
-h1{margin:0;font-size:54px;font-weight:900;line-height:1.15;background:linear-gradient(90deg,#22d3ee,#38bdf8 30%,#a78bfa 62%,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(56,189,248,.35))}
-.tagline{margin:0;font-size:16px;font-weight:600;color:rgba(226,232,240,.92)}
-.nameLine{width:64px;height:4px;border-radius:99px;margin-top:7px;background:linear-gradient(90deg,#22d3ee,#a78bfa,#34d399)}
+.headText{flex:1;min-width:0}
+h1{margin:0;font-size:44px;font-weight:900;line-height:1.15;white-space:nowrap;background:linear-gradient(90deg,#22d3ee,#38bdf8 30%,#a78bfa 62%,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(56,189,248,.35))}
+.tagline{margin:0;font-size:14px;font-weight:600;color:rgba(226,232,240,.92);white-space:nowrap}
+.nameLine{width:56px;height:4px;border-radius:99px;margin-top:6px;background:linear-gradient(90deg,#22d3ee,#a78bfa,#34d399)}
 h2{font-size:22px;font-weight:900;margin:6px 4px 10px;text-align:right}
 h3{margin:4px 0 8px;font-size:17px}
-#themeBtn{margin-right:auto;width:66px;height:66px;flex:0 0 66px;min-height:66px;padding:0;border-radius:50%;font-size:30px;background:rgba(15,23,42,.72);border:1.5px solid rgba(148,163,184,.45);box-shadow:0 0 20px rgba(250,204,21,.18);color:inherit}
-#search{background:rgba(10,18,40,.88);color:#fff;width:calc(100% - 28px);max-width:622px;margin:20px auto 0;display:block;min-height:62px;padding:15px 18px;border-radius:20px;font-size:16px;border:1.5px solid rgba(125,211,252,.28);box-shadow:0 12px 30px rgba(0,0,0,.28)}
-#chips{display:flex;gap:9px;overflow-x:auto;padding:14px 14px 4px;max-width:650px;margin:auto}
-.chipNav{flex:0 0 auto;width:auto;min-height:50px;margin:0;padding:10px 20px;border-radius:16px;font-size:16px;font-weight:800;background:rgba(15,23,42,.78);border:1.5px solid rgba(148,163,184,.32);color:#e2e8f0;box-shadow:none}
+#themeBtn{width:54px;height:54px;flex:0 0 54px;min-height:54px;padding:0;border-radius:50%;font-size:25px;background:rgba(15,23,42,.72);border:1.5px solid rgba(148,163,184,.45);box-shadow:0 0 20px rgba(250,204,21,.18);color:inherit}
+#search{background:rgba(10,18,40,.88);color:#fff;width:calc(100% - 28px);max-width:622px;margin:18px auto 0;display:block;min-height:58px;padding:14px 16px;border-radius:19px;font-size:15px;border:1.5px solid rgba(125,211,252,.28);box-shadow:0 12px 30px rgba(0,0,0,.28)}
+#chips{display:flex;gap:8px;overflow-x:auto;padding:13px 14px 4px;max-width:650px;margin:auto}
+.chipNav{flex:0 0 auto;width:auto;min-height:48px;margin:0;padding:9px 18px;border-radius:15px;font-size:15px;font-weight:800;background:rgba(15,23,42,.78);border:1.5px solid rgba(148,163,184,.32);color:#e2e8f0;box-shadow:none}
 .chipNav.on{background:linear-gradient(135deg,#38bdf8,#7c3aed);color:#fff;border-color:transparent;box-shadow:0 8px 22px rgba(124,58,237,.4)}
+#greet{max-width:650px;margin:12px auto 0;padding:0 16px;font-size:17px;font-weight:800}
+#recent{display:none;gap:8px;overflow-x:auto;padding:10px 14px 2px;max-width:650px;margin:auto}
+.recentBtn{flex:0 0 auto;width:auto;min-height:44px;margin:0;padding:8px 16px;border-radius:99px;font-size:14px;background:linear-gradient(135deg,#0e7490,#6d28d9);box-shadow:none}
 .page{display:none;padding:10px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .card{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:14px;border-radius:19px;margin:8px 0;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.26)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.tool{cursor:pointer;position:relative;display:flex;align-items:center;gap:12px;text-align:right;min-height:104px;padding:14px;border-radius:22px;color:#fff;border:1.5px solid rgba(255,255,255,.22);box-shadow:0 12px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .18s ease}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.tool{cursor:pointer;position:relative;display:flex;align-items:center;gap:9px;text-align:right;min-height:96px;padding:11px;border-radius:21px;color:#fff;border:1.5px solid rgba(255,255,255,.22);box-shadow:0 12px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .18s ease;overflow:hidden}
 .tool:active{transform:scale(.97)}
-.toolIcon{width:62px;height:62px;flex:0 0 62px;border-radius:18px;display:flex;align-items:center;justify-content:center;font-size:31px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.35);box-shadow:0 0 18px rgba(255,255,255,.14),inset 0 1px 0 rgba(255,255,255,.35)}
+.toolIcon{width:50px;height:50px;flex:0 0 50px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:25px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.35);box-shadow:0 0 18px rgba(255,255,255,.14),inset 0 1px 0 rgba(255,255,255,.35)}
 .toolText{flex:1;min-width:0}
-.toolName{font-size:19px;font-weight:900;line-height:1.35}
-.toolDesc{font-size:13px;font-weight:600;color:rgba(255,255,255,.82);line-height:1.5}
-.toolArrow{font-size:30px;font-weight:300;color:rgba(255,255,255,.9);line-height:1}
-.star{position:absolute;top:3px;left:7px;background:none;border:0;font-size:15px;width:auto;padding:3px;box-shadow:none;min-height:0;color:#fde68a}
-.banner{margin:18px 0 6px;padding:22px 18px;border-radius:24px;text-align:right;color:#fff;background:radial-gradient(300px 180px at 8% 110%,rgba(52,211,153,.65),transparent 65%),linear-gradient(120deg,#1d4ed8,#6d28d9 60%,#047857);border:1.5px solid rgba(255,255,255,.25);box-shadow:0 14px 32px rgba(0,0,0,.35)}
-.banner b{font-size:25px;font-weight:900;display:block;line-height:1.4}
-.banner span{font-size:15px;color:rgba(255,255,255,.9)}
-.banner button{width:auto;background:#fff;color:#1e293b;padding:9px 22px;border-radius:99px;min-height:44px;margin-top:12px;box-shadow:none}
+.toolName{font-size:16px;font-weight:900;line-height:1.35}
+.toolDesc{font-size:12px;font-weight:600;color:rgba(255,255,255,.82);line-height:1.45}
+.toolArrow{font-size:24px;font-weight:300;color:rgba(255,255,255,.9);line-height:1;flex:0 0 auto}
+.star{position:absolute;top:2px;left:5px;background:none;border:0;font-size:13px;width:auto;padding:2px;box-shadow:none;min-height:0;color:#fde68a}
+.banner{margin:18px 0 6px;padding:20px 16px;border-radius:23px;text-align:right;color:#fff;background:radial-gradient(300px 180px at 8% 110%,rgba(52,211,153,.65),transparent 65%),linear-gradient(120deg,#1d4ed8,#6d28d9 60%,#047857);border:1.5px solid rgba(255,255,255,.25);box-shadow:0 14px 32px rgba(0,0,0,.35);overflow:hidden}
+.banner b{font-size:22px;font-weight:900;display:block;line-height:1.45}
+.banner span{font-size:14px;color:rgba(255,255,255,.9)}
+.banner button{width:auto;background:#fff;color:#1e293b;padding:9px 20px;border-radius:99px;min-height:44px;margin-top:11px;box-shadow:none}
 button{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;border:0;padding:12px;border-radius:14px;font-size:16px;font-weight:700;width:100%;min-height:50px;margin:5px 0;box-shadow:0 7px 18px rgba(37,99,235,.28)}button:active{transform:scale(.97)}
 button:disabled{opacity:.55;box-shadow:none}
 .fileBtn{display:block;background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;padding:13px;border-radius:14px;font-size:16px;font-weight:700;min-height:50px;margin:6px 0;cursor:pointer;box-shadow:0 7px 18px rgba(37,99,235,.28)}
@@ -59,21 +63,20 @@ input:focus,textarea:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 3p
 nav{position:fixed;bottom:0;right:0;left:0;z-index:9;display:flex;background:rgba(3,7,20,.96);border-top:1px solid rgba(255,255,255,.14);border-radius:26px 26px 0 0;box-shadow:0 -10px 32px rgba(0,0,0,.45);padding:8px 8px 12px;backdrop-filter:blur(10px)}
 nav button{background:none;border-radius:18px;font-size:13px;font-weight:700;padding:8px 2px;margin:0;box-shadow:none;min-height:60px;line-height:1.45;color:#cbd5e1}
 nav button.on{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;box-shadow:0 8px 22px rgba(124,58,237,.45)}
-.panel{display:none}
-.row{display:flex;gap:8px}.row button{flex:1}
+.panel{display:none}.big{font-size:34px;font-weight:900}
+.row{display:flex;gap:8px}.row button{flex:1}.row select{flex:1;min-width:0}
 .noteItem{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:15px;padding:12px;margin:9px 0;text-align:right;white-space:pre-wrap;line-height:1.8}
-.noteItem button{width:auto;min-height:0;padding:6px 14px;font-size:13px;border-radius:99px;background:#dc2626;box-shadow:none}
 #toast{position:fixed;bottom:110px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:14px}
 #toast.show{opacity:1;transform:translateX(50%) translateY(0)}
+canvas{border-radius:15px;max-width:100%;height:auto}
 ::selection{background:#7c3aed;color:#fff}
-@media(max-width:420px){h1{font-size:44px}.logo{width:78px;height:78px;flex-basis:78px}#themeBtn{width:56px;height:56px;flex-basis:56px;min-height:56px;font-size:25px}.toolName{font-size:17px}.toolIcon{width:54px;height:54px;flex-basis:54px;font-size:27px}}
 @media(hover:hover){.tool:hover{transform:translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header>
-<div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div><h1>أدواتي</h1><div class="tagline">كل أدواتك اليومية في مكان واحد</div><div class="nameLine"></div></div><button id="themeBtn" onclick="toggleTheme()" title="ليلي / نهاري">☀️</button></div>
+<div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div class="headText"><h1>أدواتي</h1><div class="tagline">كل أدواتك اليومية في مكان واحد</div><div class="nameLine"></div></div><button id="themeBtn" onclick="toggleTheme()" title="ليلي / نهاري">☀️</button></div>
 </header>
-<input id="search" placeholder="🔍 ابحث عن أداة... مثال: حاسبة، مترجم، PDF" oninput="filterCards()">
+<input id="search" placeholder="🔍 ابحث عن أداة... مثال: حاسبة، مترجم" oninput="filterCards()">
 <div id="chips">
 <button class="chipNav on" onclick="chipFilter('all',this)">▦ الكل</button>
 <button class="chipNav" onclick="chipFilter('تحويل',this)">⇄ تحويل</button>
@@ -81,10 +84,12 @@ nav button.on{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;box-
 <button class="chipNav" onclick="chipFilter('نصوص',this)">📝 نصوص</button>
 <button class="chipNav" onclick="chipFilter('ملفات',this)">📁 ملفات</button>
 </div>
+<div id="greet"></div>
+<div id="recent"></div>
 
 <section id="home" class="page active">
 <div class="grid" id="homeGrid"></div>
-<div class="banner" id="banner"><b>أكثر من 15 أداة مفيدة 🛠️</b><span>اكتشف جميع الأدوات ووفّر وقتك</span><br><button onclick="go('tools',document.querySelectorAll('nav button')[1])">‹ استكشف الآن</button></div>
+<div class="banner" id="banner"><b>15 أداة مفيدة 🛠️</b><span>اكتشف جميع الأدوات ووفّر وقتك</span><br><button onclick="go('tools',document.querySelectorAll('nav button')[1])">‹ استكشف الآن</button></div>
 <div id="panels"></div>
 </section>
 
@@ -95,8 +100,8 @@ nav button.on{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;box-
 <section id="settings" class="page"><h2>⚙️ الإعدادات</h2>
 <div class="card"><h3>🌙 المظهر</h3><button onclick="toggleTheme()">تبديل الليلي / النهاري</button></div>
 <div class="card"><h3>⭐ المفضلة</h3><button onclick="favs=[];save('favs',favs);render();toast('تم مسح المفضلة ✓')" style="background:#475569">مسح المفضلة</button></div>
-<div class="card"><h3>📝 الملاحظات</h3><button onclick="notes=[];save('notes',notes);renderNotes();toast('تم مسح الملاحظات ✓')" style="background:#475569">مسح كل الملاحظات</button></div>
-<div class="card"><h3>🛠️ عن أدواتي</h3><p style="opacity:.85">كل أدواتك اليومية في مكان واحد</p></div>
+<div class="card"><h3>📤 شارك أدواتي</h3><p style="opacity:.85">زياراتك للموقع: <span id="visits">1</span></p><button onclick="shareSite()">شارك الموقع مع أصحابك</button></div>
+<div class="card"><h3>🛠️ عن أدواتي</h3><p style="opacity:.85">15 أداة، كل أدواتك اليومية في مكان واحد</p></div>
 </section>
 
 <div id="toast"></div>
@@ -113,7 +118,7 @@ const save=(k,v)=>localStorage[k]=JSON.stringify(v);
 if(localStorage.theme=='light'){document.body.classList.add('light');$('themeBtn').textContent='🌙'}
 function toggleTheme(){document.body.classList.toggle('light');let light=document.body.classList.contains('light');localStorage.theme=light?'light':'dark';$('themeBtn').textContent=light?'🌙':'☀️'}
 let toastTimer;function toast(t){let el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
-function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('search').style.display=(id=='home'||id=='tools')?'block':'none';$('chips').style.display=id=='home'?'flex':'none';window.scrollTo({top:0,behavior:'smooth'})}
+function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('search').style.display=(id=='home'||id=='tools')?'block':'none';$('chips').style.display=id=='home'?'flex':'none';$('greet').style.display=id=='home'?'block':'none';$('recent').style.display=(id=='home'&&recentTools.length)?'flex':'none';window.scrollTo({top:0,behavior:'smooth'})}
 let activeCat='all';
 function chipFilter(cat,btn){activeCat=cat;document.querySelectorAll('.chipNav').forEach(c=>c.classList.remove('on'));btn.classList.add('on');filterCards()}
 function norm(s){return s.toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/إ|أ|آ/g,'ا')}
@@ -124,11 +129,18 @@ let tools=[
 ["محول العملات","💱","أسعار العملات لحظيًا","تحويل"],
 ["الحاسبة","🧮","عمليات حسابية سريعة","حساب"],
 ["محول الوحدات","📏","أطوال وأوزان وحرارة","تحويل"],
-["المترجم","🌐","ترجمة فورية بين اللغات","نصوص"],
-["الملاحظات","📝","دوّن أفكارك بسرعة","نصوص"],
+["المترجم","🌐","أكثر من 100 لغة","نصوص"],
+["عدّاد الكلمات","🔢","احسب كلمات نصك","نصوص"],
 ["مولد كلمات المرور","🔐","كلمات مرور قوية وآمنة","حساب"],
 ["المسجل الصوتي","🎙️","سجّل صوتك واسمعه","ملفات"],
-["تحويل PDF","📄","حوّل صورك إلى PDF","ملفات"]];
+["تحويل PDF","📄","حوّل صورك إلى PDF","ملفات"],
+["المؤقت","⏲️","عدّاد تنازلي بالدقائق","حساب"],
+["ساعة الإيقاف","⏱️","قيّس وقتك بدقة","حساب"],
+["رمز QR","🔳","اصنع رمز QR لأي رابط","ملفات"],
+["حاسبة الخصومات","🏷️","السعر بعد الخصم","حساب"],
+["حاسبة النسبة","％","نسبة أي عدد","حساب"],
+["مؤشر كتلة الجسم","⚖️","اعرف فئة وزنك","حساب"],
+["محسن الصور","🖼️","سطوع وتباين صورك","ملفات"]];
 let cardColors=['linear-gradient(135deg,#0c2d5e,#155e9c)','linear-gradient(135deg,#3b1470,#6d28d9)','linear-gradient(135deg,#5c2a08,#b45309)','linear-gradient(135deg,#064e3b,#059669)','linear-gradient(135deg,#083344,#0e7490)','linear-gradient(135deg,#500f2e,#be185d)','linear-gradient(135deg,#450a0a,#b91c1c)','linear-gradient(135deg,#052e16,#15803d)'];
 function card(t,i){return `<div class="tool" data-name="${t[0]}" data-cat="${t[3]}" style="background:${cardColors[i%cardColors.length]}" onclick="openTool(${i})"><button class="star" onclick="toggleFav(event,'${t[0]}')">${favs.includes(t[0])?'⭐':'☆'}</button><div class="toolIcon">${t[1]}</div><div class="toolText"><div class="toolName">${t[0]}</div><div class="toolDesc">${t[2]}</div></div><div class="toolArrow">‹</div></div>`}
 function render(){
@@ -137,24 +149,39 @@ $('toolsGrid').innerHTML=tools.map(card).join('');
 $('favGrid').innerHTML=tools.map((t,i)=>[t,i]).filter(x=>favs.includes(x[0][0])).map(x=>card(x[0],x[1])).join('')||'<div class="card" style="grid-column:1/-1">ما عندك مفضلة بعد، اضغط ☆ على أي أداة</div>';
 }
 render();
+let recentTools=store('recentTools',[]).filter(i=>tools[i]);
+function renderRecent(){let el=$('recent');if(!recentTools.length){el.style.display='none';return}el.style.display='flex';el.innerHTML='<span style="align-self:center;font-weight:800;flex:0 0 auto">🕘 آخر ما استخدمت:</span>'+recentTools.map(i=>`<button class="recentBtn" onclick="openTool(${i})">${tools[i][1]} ${tools[i][0]}</button>`).join('')}
+renderRecent();
+let hour=new Date(Date.now()+(180+new Date().getTimezoneOffset())*60000).getHours();
+$('greet').textContent=(hour<12?'🌅 صباح الخير':'🌙 مساء الخير')+'، وش تحتاج اليوم؟';
+let visits=(+localStorage.visits||0)+1;localStorage.visits=visits;$('visits').textContent=visits;
+async function shareSite(){let data={title:'أدواتي',text:'15 أداة مفيدة في مكان واحد 🛠️',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{navigator.clipboard.writeText(data.url);toast('تم نسخ رابط الموقع ✓')}}
 $('panels').innerHTML=`
 <div class="card panel"><h3>💱 محول العملات</h3><input id="curAmt" type="number" placeholder="المبلغ بالريال"><select id="curTo"><option value="3.75">دولار</option><option value="4.05">يورو</option><option value="4.78">جنيه إسترليني</option><option value="0.079">جنيه مصري</option></select><button onclick="curRes.textContent=curAmt.value?(curAmt.value/curTo.value).toFixed(2):'اكتب المبلغ'">حوّل</button><h2 id="curRes"></h2></div>
 <div class="card panel"><h3>🧮 الحاسبة</h3><input id="calc" placeholder="مثال: 12*5+3"><button onclick="calcIt()">احسب</button><h2 id="calcRes"></h2></div>
 <div class="card panel"><h3>📏 محول الوحدات</h3><input id="uVal" type="number" placeholder="القيمة"><select id="uType"><option value="1000">كم إلى متر</option><option value="0.001">متر إلى كم</option><option value="100">متر إلى سم</option><option value="2.54">إنش إلى سم</option><option value="0.4536">باوند إلى كجم</option><option value="2.2046">كجم إلى باوند</option></select><button onclick="uRes.textContent=uVal.value?(uVal.value*uType.value).toFixed(3):'اكتب القيمة'">حوّل</button><h2 id="uRes"></h2>
 <input id="tempVal" type="number" placeholder="درجة الحرارة"><select id="tempType"><option value="cf">مئوي إلى فهرنهايت</option><option value="fc">فهرنهايت إلى مئوي</option></select><button onclick="tempRes.textContent=tempVal.value===''?'اكتب الحرارة':(tempType.value=='cf'?(tempVal.value*9/5+32).toFixed(1)+' °F':((tempVal.value-32)*5/9).toFixed(1)+' °C')">حوّل الحرارة</button><h2 id="tempRes"></h2></div>
-<div class="card panel"><h3>🌐 المترجم</h3><textarea id="trIn" rows="3" placeholder="اكتب النص هنا"></textarea><select id="trDir"><option value="ar|en">عربي إلى إنجليزي</option><option value="en|ar">إنجليزي إلى عربي</option></select><button id="trBtn" onclick="translateIt()">ترجم</button><div class="noteItem" id="trRes" style="display:none"></div><button onclick="if(trRes.textContent){navigator.clipboard.writeText(trRes.textContent);toast('تم نسخ الترجمة ✓')}">📋 نسخ الترجمة</button></div>
-<div class="card panel"><h3>📝 الملاحظات</h3><textarea id="noteIn" rows="3" placeholder="اكتب ملاحظتك هنا"></textarea><button onclick="addNote()">احفظ الملاحظة</button><div id="notesList"></div></div>
+<div class="card panel"><h3>🌐 المترجم</h3><textarea id="trIn" rows="3" placeholder="اكتب النص هنا"></textarea><div class="row"><select id="trFrom"></select><button onclick="swapLangs()" style="flex:0 0 56px">⇄</button><select id="trTo"></select></div><button id="trBtn" onclick="translateIt()">ترجم</button><div class="noteItem" id="trRes" style="display:none"></div><button onclick="if(trRes.textContent){navigator.clipboard.writeText(trRes.textContent);toast('تم نسخ الترجمة ✓')}">📋 نسخ الترجمة</button></div>
+<div class="card panel"><h3>🔢 عدّاد الكلمات</h3><textarea id="wcIn" rows="5" placeholder="الصق نصك هنا" oninput="countWords()"></textarea><h3 id="wcRes">الكلمات: 0 • الحروف: 0</h3></div>
 <div class="card panel"><h3>🔐 مولد كلمات المرور</h3><select id="passLen"><option value="12">12 حرف</option><option value="16" selected>16 حرف</option><option value="24">24 حرف</option></select><button onclick="genPass()">ولّد كلمة مرور قوية</button><h3 id="passRes" style="direction:ltr;word-break:break-all"></h3><button onclick="if(passRes.textContent){navigator.clipboard.writeText(passRes.textContent);toast('تم نسخ كلمة المرور ✓')}">📋 نسخ</button></div>
 <div class="card panel"><h3>🎙️ المسجل الصوتي</h3><div class="row"><button id="recBtn" onclick="startRec()">🔴 ابدأ التسجيل</button><button id="stopBtn" onclick="stopRec()" disabled style="background:#475569">⏹️ وقف</button></div><h3 id="recMsg">اضغط ابدأ واسمح بالمايك</h3><audio id="recAudio" controls style="width:100%;display:none"></audio><a id="recDownload" download="تسجيل.webm" style="display:none;color:#38bdf8;font-weight:800">⬇️ حمّل التسجيل</a></div>
-<div class="card panel"><h3>📄 تحويل PDF</h3><label class="fileBtn" for="pdfFile">🖼️ اختر صورة</label><input id="pdfFile" type="file" accept="image/*" style="display:none" onchange="loadPdfImg(event)"><img id="pdfPreview" alt="" style="max-width:100%;border-radius:15px;display:none"><button onclick="makePdf()">حوّل إلى PDF وحمّله</button><h3 id="pdfMsg"></h3></div>`;
-function openTool(i){go('home',document.querySelectorAll('nav button')[0]);render();filterCards();let list=document.querySelectorAll('#panels .panel');list.forEach((p,j)=>p.style.display=i==j?'block':'none');list[i].scrollIntoView({behavior:'smooth'})}
+<div class="card panel"><h3>📄 تحويل PDF</h3><label class="fileBtn" for="pdfFile">🖼️ اختر صورة</label><input id="pdfFile" type="file" accept="image/*" style="display:none" onchange="loadPdfImg(event)"><img id="pdfPreview" alt="" style="max-width:100%;border-radius:15px;display:none"><button onclick="makePdf()">حوّل إلى PDF وحمّله</button><h3 id="pdfMsg"></h3></div>
+<div class="card panel"><h3>⏲️ المؤقت</h3><input id="timerMin" type="number" placeholder="الدقائق"><div class="big" id="timerRes">00:00</div><div class="row"><button onclick="timerStart()">ابدأ</button><button onclick="clearInterval(timerInt)" style="background:#475569">وقف</button></div></div>
+<div class="card panel"><h3>⏱️ ساعة الإيقاف</h3><div class="big" id="sw">0.0</div><div class="row"><button onclick="swStart()">ابدأ</button><button onclick="clearInterval(swInt)">وقف</button><button onclick="clearInterval(swInt);sw.textContent='0.0'">صفر</button></div></div>
+<div class="card panel"><h3>🔳 رمز QR</h3><input id="qrTxt" placeholder="رابط أو نص"><button onclick="if(qrTxt.value)qrImg.src='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(qrTxt.value)">اصنع الرمز</button><br><img id="qrImg" alt="" style="max-width:100%"></div>
+<div class="card panel"><h3>🏷️ حاسبة الخصومات</h3><input id="dPrice" type="number" placeholder="السعر"><input id="dPer" type="number" placeholder="الخصم %"><button onclick="dRes.textContent=dPrice.value?(dPrice.value*(1-dPer.value/100)).toFixed(2)+' ريال':'اكتب السعر'">احسب</button><h2 id="dRes"></h2></div>
+<div class="card panel"><h3>％ حاسبة النسبة</h3><input id="pNum" type="number" placeholder="العدد"><input id="pPer" type="number" placeholder="النسبة %"><button onclick="pRes.textContent=pNum.value?pNum.value*pPer.value/100:'اكتب العدد'">احسب</button><h2 id="pRes"></h2></div>
+<div class="card panel"><h3>⚖️ مؤشر كتلة الجسم</h3><input id="weight" type="number" placeholder="الوزن كجم"><input id="height" type="number" placeholder="الطول سم"><button onclick="bmiIt()">احسب</button><h3 id="bmiRes"></h3></div>
+<div class="card panel"><h3>🖼️ محسن الصور</h3><label class="fileBtn" for="imgFile">🖼️ اختر صورة</label><input id="imgFile" type="file" accept="image/*" style="display:none" onchange="loadImg(event)"><label>السطوع</label><input type="range" id="bright" min="50" max="180" value="110" oninput="drawImg()"><label>التباين</label><input type="range" id="contrast" min="50" max="180" value="110" oninput="drawImg()"><canvas id="imgCv" width="400" height="300" style="display:none;background:#e2e8f0"></canvas><button onclick="downloadImg()">حمّل الصورة</button></div>`;
+function openTool(i){recentTools=[i,...recentTools.filter(x=>x!=i)].slice(0,4);save('recentTools',recentTools);renderRecent();if(navigator.vibrate)navigator.vibrate(15);go('home',document.querySelectorAll('nav button')[0]);render();filterCards();let list=document.querySelectorAll('#panels .panel');list.forEach((p,j)=>p.style.display=i==j?'block':'none');list[i].scrollIntoView({behavior:'smooth'})}
 function calcIt(){try{let expr=$('calc').value.replace(/[^0-9+\-*/.() ]/g,'');if(!expr.trim()){$('calcRes').textContent='اكتب عملية';return}let v=Function('"use strict";return('+expr+')')();$('calcRes').textContent=(v===undefined||!isFinite(v))?'غلط بالعملية':v}catch(e){$('calcRes').textContent='غلط بالعملية'}}
-async function translateIt(){let q=$('trIn').value.trim();if(!q){toast('اكتب النص أول');return}$('trBtn').disabled=true;$('trBtn').textContent='يترجم...';try{let r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(q)+'&langpair='+encodeURIComponent($('trDir').value));let j=await r.json();let ans=j.responseData&&j.responseData.translatedText;if(!ans)throw 0;$('trRes').style.display='block';$('trRes').textContent=ans}catch(e){toast('تعذرت الترجمة، تأكد من النت')}finally{$('trBtn').disabled=false;$('trBtn').textContent='ترجم'}}
-let notes=store('notes',[]);
-function renderNotes(){let el=$('notesList');if(!el)return;el.innerHTML=notes.map((n,i)=>'<div class="noteItem">'+n.replace(/</g,'&lt;')+'<br><button onclick="delNote('+i+')">🗑️ حذف</button></div>').join('')||'<p style="opacity:.8">ما عندك ملاحظات بعد</p>'}
-function addNote(){let v=$('noteIn').value.trim();if(!v){toast('اكتب ملاحظة أول');return}notes.unshift(v);save('notes',notes);$('noteIn').value='';renderNotes();toast('تم حفظ الملاحظة ✓')}
-function delNote(i){notes.splice(i,1);save('notes',notes);renderNotes()}
-renderNotes();
+let langs=[['ar','العربية'],['en','الإنجليزية'],['fr','الفرنسية'],['es','الإسبانية'],['de','الألمانية'],['it','الإيطالية'],['pt','البرتغالية'],['ru','الروسية'],['zh','الصينية'],['ja','اليابانية'],['ko','الكورية'],['hi','الهندية'],['ur','الأردية'],['tr','التركية'],['fa','الفارسية'],['id','الإندونيسية'],['ms','الماليزية'],['th','التايلاندية'],['vi','الفيتنامية'],['pl','البولندية'],['nl','الهولندية'],['sv','السويدية'],['da','الدنماركية'],['no','النرويجية'],['fi','الفنلندية'],['el','اليونانية'],['cs','التشيكية'],['hu','المجرية'],['ro','الرومانية'],['uk','الأوكرانية'],['he','العبرية'],['bg','البلغارية'],['hr','الكرواتية'],['sk','السلوفاكية'],['sl','السلوفينية'],['lt','الليتوانية'],['lv','اللاتفية'],['et','الإستونية'],['sr','الصربية'],['bs','البوسنية'],['mk','المقدونية'],['sq','الألبانية'],['hy','الأرمنية'],['ka','الجورجية'],['az','الأذربيجانية'],['kk','الكازاخية'],['uz','الأوزبكية'],['tg','الطاجيكية'],['ky','القيرغيزية'],['mn','المنغولية'],['ne','النيبالية'],['si','السنهالية'],['bn','البنغالية'],['ta','التاميلية'],['te','التيلوغوية'],['ml','المالايالامية'],['kn','الكانادية'],['mr','الماراثية'],['pa','البنجابية'],['gu','الغوجاراتية'],['or','الأوريا'],['as','الآسامية'],['am','الأمهرية'],['sw','السواحلية'],['ha','الهوسا'],['yo','اليوروبا'],['ig','الإيغبو'],['zu','الزولو'],['xh','الخوسا'],['af','الأفريكانية'],['so','الصومالية'],['mg','الملغاشية'],['la','اللاتينية'],['eo','الإسبرانتو'],['cy','الويلزية'],['ga','الأيرلندية'],['mt','المالطية'],['is','الآيسلندية'],['lb','اللوكسمبورغية'],['ca','الكتالانية'],['eu','الباسكية'],['gl','الغاليسية'],['ku','الكردية'],['ps','البشتوية'],['sd','السندية'],['ug','الأويغورية'],['bo','التبتية'],['km','الخميرية'],['lo','اللاوية'],['my','البورمية'],['jv','الجاوية'],['su','السوندية'],['tl','الفلبينية'],['ceb','السيبوانية'],['haw','الهاوايية'],['mi','الماورية'],['sm','الساموية'],['to','التونغية'],['fj','الفيجية'],['qu','الكيتشوا'],['ay','الأيمارا'],['gn','الغوارانية'],['ht','الهايتية'],['rw','الكينيارواندية'],['st','السوتو'],['sn','الشونا'],['ny','الشيشيوا'],['co','الكورسيكية'],['fy','الفريزية'],['gd','الغيلية'],['yi','اليديشية'],['be','البيلاروسية'],['tt','التتارية'],['ba','الباشقيرية'],['cv','التشوفاشية'],['sa','السنسكريتية'],['dv','الديفهية'],['dz','الدزونكا'],['tk','التركمانية']];
+let langOptions=langs.map(l=>`<option value="${l[0]}">${l[1]}</option>`).join('');
+$('trFrom').innerHTML=langOptions;$('trTo').innerHTML=langOptions;
+$('trFrom').value='ar';$('trTo').value='en';
+function swapLangs(){let a=$('trFrom').value;$('trFrom').value=$('trTo').value;$('trTo').value=a;let t=$('trIn').value;if($('trRes').textContent){$('trIn').value=$('trRes').textContent;$('trRes').textContent=t}}
+async function translateIt(){let q=$('trIn').value.trim();if(!q){toast('اكتب النص أول');return}if($('trFrom').value==$('trTo').value){toast('اختر لغتين مختلفتين');return}$('trBtn').disabled=true;$('trBtn').textContent='يترجم...';try{let r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(q)+'&langpair='+encodeURIComponent($('trFrom').value+'|'+$('trTo').value));let j=await r.json();let ans=j.responseData&&j.responseData.translatedText;if(!ans)throw 0;$('trRes').style.display='block';$('trRes').textContent=ans}catch(e){toast('تعذرت الترجمة، تأكد من النت')}finally{$('trBtn').disabled=false;$('trBtn').textContent='ترجم'}}
+function countWords(){let v=$('wcIn').value;$('wcRes').textContent='الكلمات: '+(v.trim()?v.trim().split(/\s+/).length:0)+' • الحروف: '+v.length}
 function genPass(){let chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%&*',len=+$('passLen').value,out='',arr=new Uint32Array(len);crypto.getRandomValues(arr);for(let i=0;i<len;i++)out+=chars[arr[i]%chars.length];$('passRes').textContent=out}
 let recorder=null,recChunks=[];
 async function startRec(){try{let stream=await navigator.mediaDevices.getUserMedia({audio:true});recChunks=[];recorder=new MediaRecorder(stream);recorder.ondataavailable=e=>recChunks.push(e.data);recorder.onstop=()=>{stream.getTracks().forEach(t=>t.stop());let blob=new Blob(recChunks,{type:recorder.mimeType||'audio/webm'});let url=URL.createObjectURL(blob);$('recAudio').src=url;$('recAudio').style.display='block';$('recDownload').href=url;$('recDownload').style.display='block';$('recMsg').textContent='تم التسجيل ✓ اسمعه أو حمّله'};recorder.start();$('recBtn').disabled=true;$('stopBtn').disabled=false;$('recMsg').textContent='🔴 يسجل الحين... اضغط وقف إذا خلصت'}catch(e){$('recMsg').textContent='لازم تسمح بالمايك عشان تسجل'}}
@@ -162,4 +189,11 @@ function stopRec(){if(recorder&&recorder.state!='inactive')recorder.stop();$('re
 let pdfImgData=null;
 function loadPdfImg(e){let f=e.target.files[0];if(!f)return;let reader=new FileReader();reader.onload=()=>{pdfImgData=reader.result;$('pdfPreview').src=pdfImgData;$('pdfPreview').style.display='block';$('pdfMsg').textContent='اخترت الصورة، اضغط حوّل'};reader.readAsDataURL(f)}
 function makePdf(){if(!pdfImgData){toast('اختر صورة أول');return}if(!window.jspdf){toast('مكتبة PDF ما حملت، تأكد من النت');return}let img=new Image();img.onload=()=>{let pdf=new window.jspdf.jsPDF({orientation:img.width>img.height?'landscape':'portrait',unit:'px',format:[img.width,img.height]});pdf.addImage(pdfImgData,'JPEG',0,0,img.width,img.height);pdf.save('adawaty.pdf');$('pdfMsg').textContent='تم التحويل والتحميل ✓'};img.src=pdfImgData}
+let timerInt;
+function timerStart(){let mins=parseFloat($('timerMin').value);if(!mins||mins<=0){toast('اكتب الدقائق');return}let end=Date.now()+mins*60000;clearInterval(timerInt);let tick=()=>{let s=Math.max(0,Math.round((end-Date.now())/1000));$('timerRes').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');if(s<=0){clearInterval(timerInt);$('timerRes').textContent='انتهى الوقت ⏰';toast('انتهى المؤقت ⏰')}};tick();timerInt=setInterval(tick,250)}
+let swInt,swT;function swStart(){swT=Date.now()-parseFloat($('sw').textContent)*1000;clearInterval(swInt);swInt=setInterval(()=>$('sw').textContent=((Date.now()-swT)/1000).toFixed(1),100)}
+function bmiIt(){let w=+$('weight').value,h=+$('height').value;if(!w||!h){$('bmiRes').textContent='اكتب الوزن والطول';return}let v=w/((h/100)**2);let cat=v<18.5?'نحافة':v<25?'وزن طبيعي ✅':v<30?'زيادة وزن':'سمنة';$('bmiRes').textContent=v.toFixed(1)+' • '+cat}
+let userImg;function loadImg(e){if(!e.target.files[0])return;userImg=new Image();userImg.onload=drawImg;userImg.src=URL.createObjectURL(e.target.files[0])}
+function drawImg(){if(!userImg)return;$('imgCv').style.display='block';let c=$('imgCv').getContext('2d');c.clearRect(0,0,400,300);c.filter=`brightness(${$('bright').value}%) contrast(${$('contrast').value}%) saturate(120%)`;let s=Math.min(400/userImg.width,300/userImg.height),w=userImg.width*s,h=userImg.height*s;c.drawImage(userImg,(400-w)/2,(300-h)/2,w,h)}
+function downloadImg(){if(!userImg){toast('اختر صورة أول');return}let a=document.createElement('a');a.download='image.png';a.href=$('imgCv').toDataURL();a.click()}
 </script></body></html>
