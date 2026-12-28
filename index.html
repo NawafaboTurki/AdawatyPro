@@ -11,16 +11,28 @@
 input,textarea{user-select:text;-webkit-user-select:text}
 html{scroll-behavior:smooth}::-webkit-scrollbar{width:0}
 body{margin:0;color:#fff;padding-bottom:86px;min-height:100vh;line-height:1.55;font-size:16px;background:radial-gradient(600px 400px at 85% -5%,rgba(124,58,237,.45),transparent 60%),radial-gradient(600px 400px at 10% 0%,rgba(8,145,178,.4),transparent 60%),linear-gradient(160deg,#020617,#0f172a 55%,#042f2e);background-attachment:fixed}
-header{padding:24px 14px 4px;max-width:650px;margin:auto}
-.headRow{display:flex;align-items:center;gap:14px}
-.logo{width:64px;height:64px;flex:0 0 64px;border-radius:20px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 10px 28px rgba(56,189,248,.22),0 8px 22px rgba(124,58,237,.28);border:1px solid rgba(255,255,255,.35)}
+body.light{background:radial-gradient(600px 400px at 85% -5%,rgba(167,139,250,.35),transparent 60%),linear-gradient(160deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
+body.light .card,body.light .tool{background:rgba(255,255,255,.92);color:#0f172a}
+body.light .tool.wide{background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff}
+body.light nav{background:rgba(255,255,255,.95)}body.light nav button{color:#334155}
+body.light input,body.light select,body.light textarea{background:rgba(255,255,255,.95);color:#0f172a}
+body.light #chat div{background:rgba(255,255,255,.94)}
+body.light #search{background:#fff;color:#0f172a}
+body.light .chatBar{background:rgba(255,255,255,.96)}
+body.light .sub{color:#475569}
+body.light #themeBtn{background:rgba(15,23,42,.08);border-color:rgba(15,23,42,.15)}
+header{padding:20px 14px 4px;max-width:650px;margin:auto}
+.headRow{display:flex;align-items:center;gap:13px}
+.logo{width:60px;height:60px;flex:0 0 60px;border-radius:19px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 10px 28px rgba(56,189,248,.22),0 8px 22px rgba(124,58,237,.28);border:1px solid rgba(255,255,255,.35)}
 .logo img{width:100%;height:100%;object-fit:cover;display:block}
-h1{margin:0;font-size:36px;font-weight:900;line-height:1.2;letter-spacing:-.5px;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:0;font-size:34px;font-weight:900;line-height:1.2;letter-spacing:-.5px;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:21px;font-weight:900;margin:4px 4px 10px;text-align:right}
 h3{margin:4px 0 8px;font-size:17px}
 .sub{margin:2px 0 0;font-size:14px;color:rgba(226,232,240,.85)}
+#themeBtn{margin-right:auto;width:50px;height:50px;flex:0 0 50px;min-height:50px;padding:0;border-radius:15px;font-size:22px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);box-shadow:none;color:inherit}
 #search{background:rgba(15,23,42,.96);color:#fff;width:calc(100% - 28px);max-width:622px;margin:16px auto 4px;display:block;min-height:52px;padding:13px 15px;border-radius:15px;font-size:16px;border:1px solid rgba(125,211,252,.25);box-shadow:0 10px 28px rgba(0,0,0,.18)}
 .page{display:none;padding:10px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
+#ai{padding-top:16px}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .card,.tool{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:14px;border-radius:19px;margin:8px 0;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.26)}
 .prayerCard{background:linear-gradient(150deg,#065f46,#047857 60%,#059669);color:#fff;padding:14px;border-radius:19px}
@@ -64,6 +76,7 @@ canvas{background:#e2e8f0;border-radius:15px;max-width:100%;height:auto;touch-ac
 .tasbih{width:188px;height:188px;margin:14px auto;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;background:conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg);box-shadow:0 12px 30px rgba(0,0,0,.35)}
 .tasbih:active{transform:scale(.96)}
 .tasbihInner{width:140px;height:140px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(2,6,23,.35)}
+body.light .tasbihInner{background:rgba(255,255,255,.75)}
 .chatBar{display:flex;gap:7px;position:fixed;bottom:74px;right:14px;left:14px;max-width:622px;margin:auto;z-index:8;background:rgba(2,6,23,.97);padding:7px;border-radius:17px;border:1px solid rgba(255,255,255,.14);box-shadow:0 12px 30px rgba(0,0,0,.4)}
 .chatBar textarea{flex:1;margin:0;resize:none;min-height:48px;padding:12px}.chatBar button{width:auto;padding:11px 19px;margin:0;min-height:48px}
 #toast{position:fixed;bottom:98px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:14px}
@@ -76,7 +89,7 @@ canvas{background:#e2e8f0;border-radius:15px;max-width:100%;height:auto;touch-ac
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header id="appHeader">
-<div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div><h1>أدواتي</h1><div class="sub" id="greet">كل أدواتك وألعابك في مكان واحد</div></div></div>
+<div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div><h1>أدواتي</h1><div class="sub" id="sectionTitle">🧰 الأدوات</div></div><button id="themeBtn" onclick="toggleTheme()" title="ليلي / نهاري">☀️</button></div>
 </header>
 <input id="search" placeholder="🔍 ابحث عن أداة أو لعبة" oninput="filterCards()">
 
@@ -93,7 +106,7 @@ canvas{background:#e2e8f0;border-radius:15px;max-width:100%;height:auto;touch-ac
 <div class="card panel" id="g-colors"><h3>🎨 تحدي الألوان</h3><p>اختر لون الكلمة، مو معناها!</p><div class="big" id="colorWord">ابدأ</div><h3 id="colorMsg"></h3><div class="grid" id="colorBtns"></div><button onclick="colorStart()">ابدأ</button></div>
 </section>
 
-<section id="fav" class="page"><h2>⭐ المفضلة</h2><div class="grid" id="favGrid"></div></section>
+<section id="fav" class="page"><div class="grid" id="favGrid"></div></section>
 
 <section id="deen" class="page">
 <div class="card prayerCard">
@@ -137,8 +150,8 @@ canvas{background:#e2e8f0;border-radius:15px;max-width:100%;height:auto;touch-ac
 const $=id=>document.getElementById(id);
 const store=(k,d)=>{try{let v=JSON.parse(localStorage[k]);return v??d}catch(e){return d}};
 const save=(k,v)=>localStorage[k]=JSON.stringify(v);
-let hr=(new Date().getUTCHours()+3)%24;
-$('greet').textContent=(hr<12?'🌅 صباح الخير، ':'🌙 مساء الخير، ')+'كل أدواتك وألعابك في مكان واحد';
+if(localStorage.theme=='light'){document.body.classList.add('light');$('themeBtn').textContent='🌙'}
+function toggleTheme(){document.body.classList.toggle('light');let light=document.body.classList.contains('light');localStorage.theme=light?'light':'dark';$('themeBtn').textContent=light?'🌙':'☀️'}
 window.addEventListener('scroll',()=>{$('topBtn').style.display=window.scrollY>600?'block':'none'},{passive:true});
 let toastTimer;function toast(t){let el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
 let points=+localStorage.pts||534;
@@ -148,7 +161,8 @@ let dailyData=store('dailyData',{date:'',tasbih:0,games:0,tools:0});
 if(dailyData.date!=todayKey)dailyData={date:todayKey,tasbih:0,games:0,tools:0};
 function updateChallenge(){save('dailyData',dailyData);updateDeenGoal()}
 function updateDeenGoal(){let el=$('deenGoalText');if(!el)return;let n=Math.min(dailyData.tasbih,100);el.textContent=dailyData.tasbih>=100?'أتممت هدف اليوم، تقبل الله منك ✓':'سبّحت اليوم '+n+' من 100';$('deenGoalBar').style.width=n+'%'}
-function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('search').style.display=(id=='tools'||id=='games')?'block':'none';$('appHeader').style.display=id=='tools'?'block':'none';window.scrollTo({top:0,behavior:'smooth'})}
+let sectionNames={tools:'🧰 الأدوات',games:'🎮 الألعاب',fav:'⭐ المفضلة',deen:'🕌 ديني',ai:'🤖 الذكاء الاصطناعي'};
+function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('sectionTitle').textContent=sectionNames[id];$('appHeader').style.display=id=='ai'?'none':'block';$('search').style.display=(id=='tools'||id=='games')?'block':'none';window.scrollTo({top:0,behavior:'smooth'})}
 function norm(s){return s.toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/إ|أ|آ/g,'ا')}
 function filterCards(){let q=norm($('search').value.trim());document.querySelectorAll('.tool').forEach(c=>c.style.display=norm(c.textContent).includes(q)?'flex':'none');document.querySelectorAll('.groupTitle').forEach(t=>t.style.display=q?'none':'flex')}
 let favs=store('favs',[]).filter(x=>x!='2048'&&x!='اتجاه القبلة'&&x!='BMI'&&x!='حساب العمر'&&x!='عدّاد كلمات');
