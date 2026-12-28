@@ -12,8 +12,8 @@
 *{box-sizing:border-box;font-family:'Cairo',system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 input,textarea{user-select:text;-webkit-user-select:text}
 html{scroll-behavior:smooth}::-webkit-scrollbar{width:0}
-body{margin:0;color:#fff;padding-bottom:104px;min-height:100vh;line-height:1.55;font-size:16px;overflow-x:hidden;background:radial-gradient(520px 380px at 92% -4%,rgba(124,58,237,.55),transparent 62%),radial-gradient(520px 380px at 4% 6%,rgba(8,145,178,.38),transparent 62%),linear-gradient(165deg,#020617,#050b1f 55%,#03151f);background-attachment:fixed}
-body.light{background:radial-gradient(520px 380px at 92% -4%,rgba(167,139,250,.4),transparent 62%),linear-gradient(165deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
+body{margin:0;color:#fff;padding-bottom:112px;min-height:100vh;line-height:1.55;font-size:16px;overflow-x:hidden;background:radial-gradient(560px 420px at 95% -6%,rgba(124,58,237,.6),transparent 62%),radial-gradient(520px 400px at 0% 4%,rgba(8,145,178,.42),transparent 62%),radial-gradient(700px 500px at 50% 115%,rgba(4,120,87,.35),transparent 65%),linear-gradient(165deg,#020617,#050b1f 55%,#03151f);background-attachment:fixed}
+body.light{background:radial-gradient(560px 420px at 95% -6%,rgba(167,139,250,.45),transparent 62%),linear-gradient(165deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
 body.light .card{background:rgba(255,255,255,.94);color:#0f172a}
 body.light nav{background:rgba(255,255,255,.96)}body.light nav button{color:#334155}
 body.light input,body.light select,body.light textarea{background:rgba(255,255,255,.96);color:#0f172a}
@@ -21,62 +21,65 @@ body.light #search{background:#fff;color:#0f172a}
 body.light .tagline{color:#334155}
 body.light #themeBtn{background:rgba(255,255,255,.9);border-color:rgba(15,23,42,.15)}
 body.light .chipNav{background:rgba(255,255,255,.85);color:#0f172a}
-header{padding:22px 14px 2px;max-width:650px;margin:auto}
-.headRow{display:flex;align-items:center;gap:12px}
-.logo{width:76px;height:76px;flex:0 0 76px;border-radius:22px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:36px;background:linear-gradient(145deg,#1e1b4b,#312e81);box-shadow:0 0 0 2px rgba(167,139,250,.65),0 0 26px rgba(124,58,237,.55),0 14px 30px rgba(0,0,0,.4)}
+header{padding:28px 16px 4px;max-width:650px;margin:auto}
+.headRow{display:flex;align-items:center;gap:15px}
+.logo{width:96px;height:96px;flex:0 0 96px;border-radius:27px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:44px;background:linear-gradient(145deg,#1e1b4b,#312e81);box-shadow:0 0 0 2px rgba(52,211,153,.55),0 0 0 4px rgba(167,139,250,.35),0 0 34px rgba(124,58,237,.6),0 16px 34px rgba(0,0,0,.45)}
 .logo img{width:100%;height:100%;object-fit:cover;display:block}
 .headText{flex:1;min-width:0}
-h1{margin:0;font-size:44px;font-weight:900;line-height:1.15;white-space:nowrap;background:linear-gradient(90deg,#22d3ee,#38bdf8 30%,#a78bfa 62%,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px rgba(56,189,248,.35))}
-.tagline{margin:0;font-size:14px;font-weight:600;color:rgba(226,232,240,.92);white-space:nowrap}
-.nameLine{width:56px;height:4px;border-radius:99px;margin-top:6px;background:linear-gradient(90deg,#22d3ee,#a78bfa,#34d399)}
+h1{margin:0;font-size:56px;font-weight:900;line-height:1.15;white-space:nowrap;background:linear-gradient(90deg,#34d399,#22d3ee 35%,#a78bfa 70%,#38bdf8);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 5px 16px rgba(56,189,248,.4))}
+.tagline{margin:0;font-size:15px;font-weight:600;color:rgba(226,232,240,.94);white-space:nowrap}
+.nameLine{width:62px;height:4px;border-radius:99px;margin-top:7px;background:linear-gradient(90deg,#22d3ee,#a78bfa,#34d399)}
 h2{font-size:22px;font-weight:900;margin:6px 4px 10px;text-align:right}
 h3{margin:4px 0 8px;font-size:17px}
-#themeBtn{width:54px;height:54px;flex:0 0 54px;min-height:54px;padding:0;border-radius:50%;font-size:25px;background:rgba(15,23,42,.72);border:1.5px solid rgba(148,163,184,.45);box-shadow:0 0 20px rgba(250,204,21,.18);color:inherit}
-#search{background:rgba(10,18,40,.88);color:#fff;width:calc(100% - 28px);max-width:622px;margin:18px auto 0;display:block;min-height:58px;padding:14px 16px;border-radius:19px;font-size:15px;border:1.5px solid rgba(125,211,252,.28);box-shadow:0 12px 30px rgba(0,0,0,.28)}
-#chips{display:flex;gap:8px;overflow-x:auto;padding:13px 14px 4px;max-width:650px;margin:auto}
-.chipNav{flex:0 0 auto;width:auto;min-height:48px;margin:0;padding:9px 18px;border-radius:15px;font-size:15px;font-weight:800;background:rgba(15,23,42,.78);border:1.5px solid rgba(148,163,184,.32);color:#e2e8f0;box-shadow:none}
-.chipNav.on{background:linear-gradient(135deg,#38bdf8,#7c3aed);color:#fff;border-color:transparent;box-shadow:0 8px 22px rgba(124,58,237,.4)}
-#greet{max-width:650px;margin:12px auto 0;padding:0 16px;font-size:17px;font-weight:800}
-#recent{display:none;gap:8px;overflow-x:auto;padding:10px 14px 2px;max-width:650px;margin:auto}
-.recentBtn{flex:0 0 auto;width:auto;min-height:44px;margin:0;padding:8px 16px;border-radius:99px;font-size:14px;background:linear-gradient(135deg,#0e7490,#6d28d9);box-shadow:none}
-.page{display:none;padding:10px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
+#themeBtn{width:62px;height:62px;flex:0 0 62px;min-height:62px;padding:0;border-radius:50%;font-size:29px;background:rgba(15,23,42,.72);border:1.5px solid rgba(148,163,184,.5);box-shadow:0 0 24px rgba(250,204,21,.22);color:inherit}
+.searchWrap{position:relative;width:calc(100% - 28px);max-width:622px;margin:22px auto 0}
+#search{background:rgba(10,18,40,.9);color:#fff;width:100%;display:block;min-height:66px;padding:16px 18px 16px 76px;border-radius:21px;font-size:16px;border:1.5px solid rgba(125,211,252,.32);box-shadow:0 14px 32px rgba(0,0,0,.3)}
+#filterBtn{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:50px;height:50px;min-height:50px;margin:0;padding:0;border-radius:15px;font-size:22px;background:linear-gradient(135deg,#38bdf8,#7c3aed);box-shadow:0 8px 20px rgba(124,58,237,.45)}
+#chips{display:flex;gap:9px;overflow-x:auto;padding:15px 14px 5px;max-width:650px;margin:auto}
+.chipNav{flex:0 0 auto;width:auto;min-height:52px;margin:0;padding:10px 20px;border-radius:16px;font-size:16px;font-weight:800;background:rgba(15,23,42,.8);border:1.5px solid rgba(148,163,184,.34);color:#e2e8f0;box-shadow:none}
+.chipNav.on{background:linear-gradient(135deg,#38bdf8,#7c3aed);color:#fff;border-color:transparent;box-shadow:0 9px 24px rgba(124,58,237,.45)}
+.page{display:none;padding:12px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .card{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:14px;border-radius:19px;margin:8px 0;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.26)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.tool{cursor:pointer;position:relative;display:flex;align-items:center;gap:9px;text-align:right;min-height:96px;padding:11px;border-radius:21px;color:#fff;border:1.5px solid rgba(255,255,255,.22);box-shadow:0 12px 26px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.18);transition:transform .18s ease;overflow:hidden}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.tool{cursor:pointer;position:relative;display:flex;align-items:center;gap:11px;text-align:right;min-height:122px;padding:14px;border-radius:24px;color:#fff;border:1.5px solid rgba(255,255,255,.28);box-shadow:0 14px 30px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.22),0 0 18px rgba(56,189,248,.08);transition:transform .18s ease;overflow:hidden}
 .tool:active{transform:scale(.97)}
-.toolIcon{width:50px;height:50px;flex:0 0 50px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:25px;background:rgba(255,255,255,.16);border:1.5px solid rgba(255,255,255,.35);box-shadow:0 0 18px rgba(255,255,255,.14),inset 0 1px 0 rgba(255,255,255,.35)}
+.toolIcon{width:68px;height:68px;flex:0 0 68px;border-radius:19px;display:flex;align-items:center;justify-content:center;font-size:34px;background:rgba(255,255,255,.17);border:1.5px solid rgba(255,255,255,.42);box-shadow:0 0 22px rgba(255,255,255,.18),inset 0 1px 0 rgba(255,255,255,.4)}
 .toolText{flex:1;min-width:0}
-.toolName{font-size:16px;font-weight:900;line-height:1.35}
-.toolDesc{font-size:12px;font-weight:600;color:rgba(255,255,255,.82);line-height:1.45}
-.toolArrow{font-size:24px;font-weight:300;color:rgba(255,255,255,.9);line-height:1;flex:0 0 auto}
-.star{position:absolute;top:2px;left:5px;background:none;border:0;font-size:13px;width:auto;padding:2px;box-shadow:none;min-height:0;color:#fde68a}
-.banner{margin:18px 0 6px;padding:20px 16px;border-radius:23px;text-align:right;color:#fff;background:radial-gradient(300px 180px at 8% 110%,rgba(52,211,153,.65),transparent 65%),linear-gradient(120deg,#1d4ed8,#6d28d9 60%,#047857);border:1.5px solid rgba(255,255,255,.25);box-shadow:0 14px 32px rgba(0,0,0,.35);overflow:hidden}
-.banner b{font-size:22px;font-weight:900;display:block;line-height:1.45}
-.banner span{font-size:14px;color:rgba(255,255,255,.9)}
-.banner button{width:auto;background:#fff;color:#1e293b;padding:9px 20px;border-radius:99px;min-height:44px;margin-top:11px;box-shadow:none}
+.toolName{font-size:18px;font-weight:900;line-height:1.35}
+.toolDesc{font-size:13px;font-weight:600;color:rgba(255,255,255,.85);line-height:1.5}
+.toolArrow{font-size:27px;font-weight:300;color:rgba(255,255,255,.92);line-height:1;flex:0 0 auto}
+.star{position:absolute;top:3px;left:7px;background:none;border:0;font-size:14px;width:auto;padding:2px;box-shadow:none;min-height:0;color:#fde68a}
+.banner{display:flex;align-items:center;gap:12px;margin:20px 0 6px;padding:24px 18px;border-radius:26px;text-align:right;color:#fff;background:radial-gradient(320px 200px at 5% 115%,rgba(52,211,153,.7),transparent 65%),radial-gradient(260px 180px at 90% -20%,rgba(167,139,250,.55),transparent 65%),linear-gradient(120deg,#1d4ed8,#6d28d9 60%,#047857);border:1.5px solid rgba(255,255,255,.28);box-shadow:0 16px 36px rgba(0,0,0,.38);overflow:hidden}
+.bannerText{flex:1;min-width:0}
+.banner b{font-size:25px;font-weight:900;display:block;line-height:1.45}
+.banner span{font-size:15px;color:rgba(255,255,255,.92)}
+.banner button{width:auto;background:#fff;color:#1e293b;padding:10px 22px;border-radius:99px;min-height:46px;margin-top:12px;box-shadow:none}
+.bannerArt{font-size:64px;line-height:1.15;flex:0 0 auto;filter:drop-shadow(0 10px 18px rgba(0,0,0,.4))}
 button{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;border:0;padding:12px;border-radius:14px;font-size:16px;font-weight:700;width:100%;min-height:50px;margin:5px 0;box-shadow:0 7px 18px rgba(37,99,235,.28)}button:active{transform:scale(.97)}
 button:disabled{opacity:.55;box-shadow:none}
 .fileBtn{display:block;background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;padding:13px;border-radius:14px;font-size:16px;font-weight:700;min-height:50px;margin:6px 0;cursor:pointer;box-shadow:0 7px 18px rgba(37,99,235,.28)}
 input,select,textarea{width:100%;padding:13px;border-radius:14px;border:1px solid rgba(148,163,184,.4);background:rgba(15,23,42,.55);color:inherit;margin:6px 0;font-size:16px;outline:none;min-height:50px}
 input:focus,textarea:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 3px rgba(56,189,248,.25)}
-nav{position:fixed;bottom:0;right:0;left:0;z-index:9;display:flex;background:rgba(3,7,20,.96);border-top:1px solid rgba(255,255,255,.14);border-radius:26px 26px 0 0;box-shadow:0 -10px 32px rgba(0,0,0,.45);padding:8px 8px 12px;backdrop-filter:blur(10px)}
-nav button{background:none;border-radius:18px;font-size:13px;font-weight:700;padding:8px 2px;margin:0;box-shadow:none;min-height:60px;line-height:1.45;color:#cbd5e1}
-nav button.on{background:linear-gradient(135deg,#2563eb,#7c3aed);color:#fff;box-shadow:0 8px 22px rgba(124,58,237,.45)}
+nav{position:fixed;bottom:0;right:0;left:0;z-index:9;display:flex;gap:6px;background:rgba(3,7,20,.97);border-top:1px solid rgba(255,255,255,.15);border-radius:28px 28px 0 0;box-shadow:0 -12px 34px rgba(0,0,0,.48);padding:10px 10px 14px;backdrop-filter:blur(10px)}
+nav button{background:none;border-radius:20px;font-size:13px;font-weight:700;padding:8px 2px;margin:0;box-shadow:none;min-height:64px;line-height:1.45;color:#cbd5e1;position:relative}
+nav button.on{background:linear-gradient(135deg,#1d4ed8,#6d28d9);color:#fff;box-shadow:0 9px 24px rgba(124,58,237,.5),inset 0 0 0 1.5px rgba(125,211,252,.45)}
+nav button.on::after{content:'';position:absolute;bottom:4px;right:50%;transform:translateX(50%);width:7px;height:7px;border-radius:50%;background:#34d399;box-shadow:0 0 10px #34d399}
 .panel{display:none}.big{font-size:34px;font-weight:900}
 .row{display:flex;gap:8px}.row button{flex:1}.row select{flex:1;min-width:0}
 .noteItem{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:15px;padding:12px;margin:9px 0;text-align:right;white-space:pre-wrap;line-height:1.8}
-#toast{position:fixed;bottom:110px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:14px}
+#toast{position:fixed;bottom:118px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:14px}
 #toast.show{opacity:1;transform:translateX(50%) translateY(0)}
 canvas{border-radius:15px;max-width:100%;height:auto}
 ::selection{background:#7c3aed;color:#fff}
+@media(max-width:430px){h1{font-size:46px}.logo{width:82px;height:82px;flex-basis:82px;border-radius:24px}#themeBtn{width:54px;height:54px;flex-basis:54px;min-height:54px;font-size:25px}.tagline{font-size:13px}.tool{min-height:112px;padding:11px;gap:8px}.toolIcon{width:56px;height:56px;flex-basis:56px;font-size:28px;border-radius:16px}.toolName{font-size:16px}.toolDesc{font-size:12px}.banner b{font-size:21px}.bannerArt{font-size:48px}}
 @media(hover:hover){.tool:hover{transform:translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header>
 <div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div class="headText"><h1>أدواتي</h1><div class="tagline">كل أدواتك اليومية في مكان واحد</div><div class="nameLine"></div></div><button id="themeBtn" onclick="toggleTheme()" title="ليلي / نهاري">☀️</button></div>
 </header>
-<input id="search" placeholder="🔍 ابحث عن أداة... مثال: حاسبة، مترجم" oninput="filterCards()">
+<div class="searchWrap" id="searchWrap"><input id="search" placeholder="ابحث عن أداة... مثال: حاسبة، مترجم 🔍" oninput="filterCards()"><button id="filterBtn" onclick="document.getElementById('chips').scrollIntoView({behavior:'smooth'})" title="التصنيفات">🎛️</button></div>
 <div id="chips">
 <button class="chipNav on" onclick="chipFilter('all',this)">▦ الكل</button>
 <button class="chipNav" onclick="chipFilter('تحويل',this)">⇄ تحويل</button>
@@ -84,12 +87,10 @@ canvas{border-radius:15px;max-width:100%;height:auto}
 <button class="chipNav" onclick="chipFilter('نصوص',this)">📝 نصوص</button>
 <button class="chipNav" onclick="chipFilter('ملفات',this)">📁 ملفات</button>
 </div>
-<div id="greet"></div>
-<div id="recent"></div>
 
 <section id="home" class="page active">
 <div class="grid" id="homeGrid"></div>
-<div class="banner" id="banner"><b>15 أداة مفيدة 🛠️</b><span>اكتشف جميع الأدوات ووفّر وقتك</span><br><button onclick="go('tools',document.querySelectorAll('nav button')[1])">‹ استكشف الآن</button></div>
+<div class="banner" id="banner"><div class="bannerText"><b>15 أداة مفيدة 🛠️</b><span>اكتشف جميع الأدوات ووفّر وقتك</span><br><button onclick="go('tools',document.querySelectorAll('nav button')[1])">‹ استكشف الآن</button></div><div class="bannerArt">🛠️<br>🧮</div></div>
 <div id="panels"></div>
 </section>
 
@@ -107,8 +108,8 @@ canvas{border-radius:15px;max-width:100%;height:auto}
 <div id="toast"></div>
 <nav>
 <button class="on" onclick="go('home',this)">🏠<br>الرئيسية</button>
-<button onclick="go('tools',this)">🧰<br>الأدوات</button>
-<button onclick="go('fav',this)">⭐<br>المفضلة</button>
+<button onclick="go('tools',this)">▦<br>الأدوات</button>
+<button onclick="go('fav',this)">🤍<br>المفضلة</button>
 <button onclick="go('settings',this)">⚙️<br>الإعدادات</button></nav>
 
 <script>
@@ -118,22 +119,22 @@ const save=(k,v)=>localStorage[k]=JSON.stringify(v);
 if(localStorage.theme=='light'){document.body.classList.add('light');$('themeBtn').textContent='🌙'}
 function toggleTheme(){document.body.classList.toggle('light');let light=document.body.classList.contains('light');localStorage.theme=light?'light':'dark';$('themeBtn').textContent=light?'🌙':'☀️'}
 let toastTimer;function toast(t){let el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2600)}
-function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('search').style.display=(id=='home'||id=='tools')?'block':'none';$('chips').style.display=id=='home'?'flex':'none';$('greet').style.display=id=='home'?'block':'none';$('recent').style.display=(id=='home'&&recentTools.length)?'flex':'none';window.scrollTo({top:0,behavior:'smooth'})}
+function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('searchWrap').style.display=(id=='home'||id=='tools')?'block':'none';$('chips').style.display=id=='home'?'flex':'none';window.scrollTo({top:0,behavior:'smooth'})}
 let activeCat='all';
 function chipFilter(cat,btn){activeCat=cat;document.querySelectorAll('.chipNav').forEach(c=>c.classList.remove('on'));btn.classList.add('on');filterCards()}
 function norm(s){return s.toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/إ|أ|آ/g,'ا')}
-function filterCards(){let q=norm($('search').value.trim());document.querySelectorAll('.tool').forEach(c=>{let okText=norm(c.textContent).includes(q);let okCat=activeCat=='all'||c.dataset.cat==activeCat||c.closest('#toolsGrid,#favGrid');c.style.display=(okText&&okCat)?'flex':'none'});let banner=$('banner');if(banner)banner.style.display=(q||activeCat!='all')?'none':'block'}
+function filterCards(){let q=norm($('search').value.trim());document.querySelectorAll('.tool').forEach(c=>{let okText=norm(c.textContent).includes(q);let okCat=activeCat=='all'||c.dataset.cat==activeCat||c.closest('#toolsGrid,#favGrid');c.style.display=(okText&&okCat)?'flex':'none'});let banner=$('banner');if(banner)banner.style.display=(q||activeCat!='all')?'none':'flex'}
 let favs=store('favs',[]);
 function toggleFav(e,name){e.stopPropagation();favs=favs.includes(name)?favs.filter(x=>x!=name):[...favs,name];save('favs',favs);render();filterCards()}
 let tools=[
 ["محول العملات","💱","أسعار العملات لحظيًا","تحويل"],
 ["الحاسبة","🧮","عمليات حسابية سريعة","حساب"],
-["محول الوحدات","📏","أطوال وأوزان وحرارة","تحويل"],
-["المترجم","🌐","أكثر من 100 لغة","نصوص"],
+["محول الوحدات","📏","أطوال، أوزان، حرارة...","تحويل"],
+["المترجم","🌐","ترجمة فورية للنصوص","نصوص"],
 ["عدّاد الكلمات","🔢","احسب كلمات نصك","نصوص"],
 ["مولد كلمات المرور","🔐","كلمات مرور قوية وآمنة","حساب"],
-["المسجل الصوتي","🎙️","سجّل صوتك واسمعه","ملفات"],
-["تحويل PDF","📄","حوّل صورك إلى PDF","ملفات"],
+["المسجل الصوتي","🎙️","تسجيل صوتي بجودة عالية","ملفات"],
+["تحويل PDF","📄","PDF إلى صور ونصوص","ملفات"],
 ["المؤقت","⏲️","عدّاد تنازلي بالدقائق","حساب"],
 ["ساعة الإيقاف","⏱️","قيّس وقتك بدقة","حساب"],
 ["رمز QR","🔳","اصنع رمز QR لأي رابط","ملفات"],
@@ -141,7 +142,7 @@ let tools=[
 ["حاسبة النسبة","％","نسبة أي عدد","حساب"],
 ["مؤشر كتلة الجسم","⚖️","اعرف فئة وزنك","حساب"],
 ["محسن الصور","🖼️","سطوع وتباين صورك","ملفات"]];
-let cardColors=['linear-gradient(135deg,#0c2d5e,#155e9c)','linear-gradient(135deg,#3b1470,#6d28d9)','linear-gradient(135deg,#5c2a08,#b45309)','linear-gradient(135deg,#064e3b,#059669)','linear-gradient(135deg,#083344,#0e7490)','linear-gradient(135deg,#500f2e,#be185d)','linear-gradient(135deg,#450a0a,#b91c1c)','linear-gradient(135deg,#052e16,#15803d)'];
+let cardColors=['linear-gradient(135deg,#082f5e,#0e5a9e)','linear-gradient(135deg,#2e1065,#6d28d9)','linear-gradient(135deg,#052e2b,#059669)','linear-gradient(135deg,#451a03,#d97706)','linear-gradient(135deg,#082f49,#0284c7)','linear-gradient(135deg,#500f2e,#db2777)','linear-gradient(135deg,#052e16,#16a34a)','linear-gradient(135deg,#450a0a,#dc2626)'];
 function card(t,i){return `<div class="tool" data-name="${t[0]}" data-cat="${t[3]}" style="background:${cardColors[i%cardColors.length]}" onclick="openTool(${i})"><button class="star" onclick="toggleFav(event,'${t[0]}')">${favs.includes(t[0])?'⭐':'☆'}</button><div class="toolIcon">${t[1]}</div><div class="toolText"><div class="toolName">${t[0]}</div><div class="toolDesc">${t[2]}</div></div><div class="toolArrow">‹</div></div>`}
 function render(){
 $('homeGrid').innerHTML=tools.map(card).join('');
@@ -149,11 +150,6 @@ $('toolsGrid').innerHTML=tools.map(card).join('');
 $('favGrid').innerHTML=tools.map((t,i)=>[t,i]).filter(x=>favs.includes(x[0][0])).map(x=>card(x[0],x[1])).join('')||'<div class="card" style="grid-column:1/-1">ما عندك مفضلة بعد، اضغط ☆ على أي أداة</div>';
 }
 render();
-let recentTools=store('recentTools',[]).filter(i=>tools[i]);
-function renderRecent(){let el=$('recent');if(!recentTools.length){el.style.display='none';return}el.style.display='flex';el.innerHTML='<span style="align-self:center;font-weight:800;flex:0 0 auto">🕘 آخر ما استخدمت:</span>'+recentTools.map(i=>`<button class="recentBtn" onclick="openTool(${i})">${tools[i][1]} ${tools[i][0]}</button>`).join('')}
-renderRecent();
-let hour=new Date(Date.now()+(180+new Date().getTimezoneOffset())*60000).getHours();
-$('greet').textContent=(hour<12?'🌅 صباح الخير':'🌙 مساء الخير')+'، وش تحتاج اليوم؟';
 let visits=(+localStorage.visits||0)+1;localStorage.visits=visits;$('visits').textContent=visits;
 async function shareSite(){let data={title:'أدواتي',text:'15 أداة مفيدة في مكان واحد 🛠️',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{navigator.clipboard.writeText(data.url);toast('تم نسخ رابط الموقع ✓')}}
 $('panels').innerHTML=`
@@ -173,7 +169,7 @@ $('panels').innerHTML=`
 <div class="card panel"><h3>％ حاسبة النسبة</h3><input id="pNum" type="number" placeholder="العدد"><input id="pPer" type="number" placeholder="النسبة %"><button onclick="pRes.textContent=pNum.value?pNum.value*pPer.value/100:'اكتب العدد'">احسب</button><h2 id="pRes"></h2></div>
 <div class="card panel"><h3>⚖️ مؤشر كتلة الجسم</h3><input id="weight" type="number" placeholder="الوزن كجم"><input id="height" type="number" placeholder="الطول سم"><button onclick="bmiIt()">احسب</button><h3 id="bmiRes"></h3></div>
 <div class="card panel"><h3>🖼️ محسن الصور</h3><label class="fileBtn" for="imgFile">🖼️ اختر صورة</label><input id="imgFile" type="file" accept="image/*" style="display:none" onchange="loadImg(event)"><label>السطوع</label><input type="range" id="bright" min="50" max="180" value="110" oninput="drawImg()"><label>التباين</label><input type="range" id="contrast" min="50" max="180" value="110" oninput="drawImg()"><canvas id="imgCv" width="400" height="300" style="display:none;background:#e2e8f0"></canvas><button onclick="downloadImg()">حمّل الصورة</button></div>`;
-function openTool(i){recentTools=[i,...recentTools.filter(x=>x!=i)].slice(0,4);save('recentTools',recentTools);renderRecent();if(navigator.vibrate)navigator.vibrate(15);go('home',document.querySelectorAll('nav button')[0]);render();filterCards();let list=document.querySelectorAll('#panels .panel');list.forEach((p,j)=>p.style.display=i==j?'block':'none');list[i].scrollIntoView({behavior:'smooth'})}
+function openTool(i){if(navigator.vibrate)navigator.vibrate(15);go('home',document.querySelectorAll('nav button')[0]);render();filterCards();let list=document.querySelectorAll('#panels .panel');list.forEach((p,j)=>p.style.display=i==j?'block':'none');list[i].scrollIntoView({behavior:'smooth'})}
 function calcIt(){try{let expr=$('calc').value.replace(/[^0-9+\-*/.() ]/g,'');if(!expr.trim()){$('calcRes').textContent='اكتب عملية';return}let v=Function('"use strict";return('+expr+')')();$('calcRes').textContent=(v===undefined||!isFinite(v))?'غلط بالعملية':v}catch(e){$('calcRes').textContent='غلط بالعملية'}}
 let langs=[['ar','العربية'],['en','الإنجليزية'],['fr','الفرنسية'],['es','الإسبانية'],['de','الألمانية'],['it','الإيطالية'],['pt','البرتغالية'],['ru','الروسية'],['zh','الصينية'],['ja','اليابانية'],['ko','الكورية'],['hi','الهندية'],['ur','الأردية'],['tr','التركية'],['fa','الفارسية'],['id','الإندونيسية'],['ms','الماليزية'],['th','التايلاندية'],['vi','الفيتنامية'],['pl','البولندية'],['nl','الهولندية'],['sv','السويدية'],['da','الدنماركية'],['no','النرويجية'],['fi','الفنلندية'],['el','اليونانية'],['cs','التشيكية'],['hu','المجرية'],['ro','الرومانية'],['uk','الأوكرانية'],['he','العبرية'],['bg','البلغارية'],['hr','الكرواتية'],['sk','السلوفاكية'],['sl','السلوفينية'],['lt','الليتوانية'],['lv','اللاتفية'],['et','الإستونية'],['sr','الصربية'],['bs','البوسنية'],['mk','المقدونية'],['sq','الألبانية'],['hy','الأرمنية'],['ka','الجورجية'],['az','الأذربيجانية'],['kk','الكازاخية'],['uz','الأوزبكية'],['tg','الطاجيكية'],['ky','القيرغيزية'],['mn','المنغولية'],['ne','النيبالية'],['si','السنهالية'],['bn','البنغالية'],['ta','التاميلية'],['te','التيلوغوية'],['ml','المالايالامية'],['kn','الكانادية'],['mr','الماراثية'],['pa','البنجابية'],['gu','الغوجاراتية'],['or','الأوريا'],['as','الآسامية'],['am','الأمهرية'],['sw','السواحلية'],['ha','الهوسا'],['yo','اليوروبا'],['ig','الإيغبو'],['zu','الزولو'],['xh','الخوسا'],['af','الأفريكانية'],['so','الصومالية'],['mg','الملغاشية'],['la','اللاتينية'],['eo','الإسبرانتو'],['cy','الويلزية'],['ga','الأيرلندية'],['mt','المالطية'],['is','الآيسلندية'],['lb','اللوكسمبورغية'],['ca','الكتالانية'],['eu','الباسكية'],['gl','الغاليسية'],['ku','الكردية'],['ps','البشتوية'],['sd','السندية'],['ug','الأويغورية'],['bo','التبتية'],['km','الخميرية'],['lo','اللاوية'],['my','البورمية'],['jv','الجاوية'],['su','السوندية'],['tl','الفلبينية'],['ceb','السيبوانية'],['haw','الهاوايية'],['mi','الماورية'],['sm','الساموية'],['to','التونغية'],['fj','الفيجية'],['qu','الكيتشوا'],['ay','الأيمارا'],['gn','الغوارانية'],['ht','الهايتية'],['rw','الكينيارواندية'],['st','السوتو'],['sn','الشونا'],['ny','الشيشيوا'],['co','الكورسيكية'],['fy','الفريزية'],['gd','الغيلية'],['yi','اليديشية'],['be','البيلاروسية'],['tt','التتارية'],['ba','الباشقيرية'],['cv','التشوفاشية'],['sa','السنسكريتية'],['dv','الديفهية'],['dz','الدزونكا'],['tk','التركمانية']];
 let langOptions=langs.map(l=>`<option value="${l[0]}">${l[1]}</option>`).join('');
