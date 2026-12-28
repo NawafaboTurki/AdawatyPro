@@ -2,7 +2,7 @@
 <html lang="ar" dir="rtl"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>أدواتي | كل أدواتك اليومية في مكان واحد</title>
-<meta name="description" content="أدواتي — 15 أداة مفيدة: محول عملات وحاسبة ومترجم بأكثر من 100 لغة ومسجل صوتي وتحويل PDF وغيرها في مكان واحد.">
+<meta name="description" content="أدواتي — 15 أداة مفيدة: مساعد ذكي ومحول عملات وحاسبة ومترجم بأكثر من 100 لغة ومسجل صوتي وتحويل PDF وغيرها في مكان واحد.">
 <meta name="theme-color" content="#050b1f">
 <meta property="og:title" content="أدواتي"><meta property="og:description" content="كل أدواتك اليومية في مكان واحد"><meta property="og:type" content="website">
 <link rel="icon" href="IMG-20261227-WA0139.jpg">
@@ -21,6 +21,7 @@ body.light #search{background:#fff;color:#0f172a}
 body.light .tagline{color:#334155}
 body.light #themeBtn{background:rgba(255,255,255,.9);border-color:rgba(15,23,42,.15)}
 body.light .chipNav{background:rgba(255,255,255,.85);color:#0f172a}
+body.light #chat div{background:rgba(255,255,255,.95)}
 header{padding:28px 16px 4px;max-width:650px;margin:auto}
 .headRow{display:flex;align-items:center;gap:15px}
 .logo{width:96px;height:96px;flex:0 0 96px;border-radius:27px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:44px;background:linear-gradient(145deg,#1e1b4b,#312e81);box-shadow:0 0 0 2px rgba(52,211,153,.55),0 0 0 4px rgba(167,139,250,.35),0 0 34px rgba(124,58,237,.6),0 16px 34px rgba(0,0,0,.45)}
@@ -41,15 +42,15 @@ h3{margin:4px 0 8px;font-size:17px}
 .page{display:none;padding:12px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .card{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:14px;border-radius:19px;margin:8px 0;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.26)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
-.tool{cursor:pointer;position:relative;display:flex;align-items:center;gap:11px;text-align:right;min-height:122px;padding:14px;border-radius:24px;color:#fff;border:1.5px solid rgba(255,255,255,.28);box-shadow:0 14px 30px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.22),0 0 18px rgba(56,189,248,.08);transition:transform .18s ease;overflow:hidden}
-.tool:active{transform:scale(.97)}
+.grid{display:grid;grid-template-columns:1fr;gap:13px}
+.tool{cursor:pointer;position:relative;display:flex;align-items:center;gap:14px;text-align:right;min-height:104px;padding:15px 17px;border-radius:24px;color:#fff;border:1.5px solid rgba(255,255,255,.28);box-shadow:0 14px 30px rgba(0,0,0,.36),inset 0 1px 0 rgba(255,255,255,.22),0 0 18px rgba(56,189,248,.08);transition:transform .18s ease;overflow:hidden}
+.tool:active{transform:scale(.98)}
 .toolIcon{width:68px;height:68px;flex:0 0 68px;border-radius:19px;display:flex;align-items:center;justify-content:center;font-size:34px;background:rgba(255,255,255,.17);border:1.5px solid rgba(255,255,255,.42);box-shadow:0 0 22px rgba(255,255,255,.18),inset 0 1px 0 rgba(255,255,255,.4)}
 .toolText{flex:1;min-width:0}
-.toolName{font-size:18px;font-weight:900;line-height:1.35}
-.toolDesc{font-size:13px;font-weight:600;color:rgba(255,255,255,.85);line-height:1.5}
-.toolArrow{font-size:27px;font-weight:300;color:rgba(255,255,255,.92);line-height:1;flex:0 0 auto}
-.star{position:absolute;top:3px;left:7px;background:none;border:0;font-size:14px;width:auto;padding:2px;box-shadow:none;min-height:0;color:#fde68a}
+.toolName{font-size:21px;font-weight:900;line-height:1.35;white-space:nowrap}
+.toolDesc{font-size:14px;font-weight:600;color:rgba(255,255,255,.85);line-height:1.5;white-space:nowrap}
+.toolArrow{font-size:28px;font-weight:300;color:rgba(255,255,255,.92);line-height:1;flex:0 0 auto}
+.star{position:absolute;top:5px;left:10px;background:none;border:0;font-size:15px;width:auto;padding:2px;box-shadow:none;min-height:0;color:#fde68a}
 .banner{display:flex;align-items:center;gap:12px;margin:20px 0 6px;padding:24px 18px;border-radius:26px;text-align:right;color:#fff;background:radial-gradient(320px 200px at 5% 115%,rgba(52,211,153,.7),transparent 65%),radial-gradient(260px 180px at 90% -20%,rgba(167,139,250,.55),transparent 65%),linear-gradient(120deg,#1d4ed8,#6d28d9 60%,#047857);border:1.5px solid rgba(255,255,255,.28);box-shadow:0 16px 36px rgba(0,0,0,.38);overflow:hidden}
 .bannerText{flex:1;min-width:0}
 .banner b{font-size:25px;font-weight:900;display:block;line-height:1.45}
@@ -68,11 +69,17 @@ nav button.on::after{content:'';position:absolute;bottom:4px;right:50%;transform
 .panel{display:none}.big{font-size:34px;font-weight:900}
 .row{display:flex;gap:8px}.row button{flex:1}.row select{flex:1;min-width:0}
 .noteItem{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:15px;padding:12px;margin:9px 0;text-align:right;white-space:pre-wrap;line-height:1.8}
+#chat{display:flex;flex-direction:column}
+#chat div{background:rgba(15,23,42,.65);padding:11px 13px;border-radius:16px;margin:5px 0;white-space:pre-wrap;text-align:right;line-height:1.8;font-size:15px}
+#chat .me{align-self:flex-start;background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;max-width:86%}
+#chat .bot{align-self:flex-end;max-width:90%}
+.quickRow{display:flex;gap:7px;overflow-x:auto;padding:2px 0 8px}
+.quickRow button{flex:0 0 auto;width:auto;padding:8px 14px;border-radius:99px;font-size:14px;min-height:42px;margin:0}
 #toast{position:fixed;bottom:118px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:14px}
 #toast.show{opacity:1;transform:translateX(50%) translateY(0)}
 canvas{border-radius:15px;max-width:100%;height:auto}
 ::selection{background:#7c3aed;color:#fff}
-@media(max-width:430px){h1{font-size:46px}.logo{width:82px;height:82px;flex-basis:82px;border-radius:24px}#themeBtn{width:54px;height:54px;flex-basis:54px;min-height:54px;font-size:25px}.tagline{font-size:13px}.tool{min-height:112px;padding:11px;gap:8px}.toolIcon{width:56px;height:56px;flex-basis:56px;font-size:28px;border-radius:16px}.toolName{font-size:16px}.toolDesc{font-size:12px}.banner b{font-size:21px}.bannerArt{font-size:48px}}
+@media(max-width:430px){h1{font-size:46px}.logo{width:82px;height:82px;flex-basis:82px;border-radius:24px}#themeBtn{width:54px;height:54px;flex-basis:54px;min-height:54px;font-size:25px}.tagline{font-size:13px}.toolName{font-size:19px}.toolDesc{font-size:13px}.banner b{font-size:21px}.bannerArt{font-size:48px}}
 @media(hover:hover){.tool:hover{transform:translateY(-2px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
@@ -127,14 +134,14 @@ function filterCards(){let q=norm($('search').value.trim());document.querySelect
 let favs=store('favs',[]);
 function toggleFav(e,name){e.stopPropagation();favs=favs.includes(name)?favs.filter(x=>x!=name):[...favs,name];save('favs',favs);render();filterCards()}
 let tools=[
+["مساعد ذكي","🤖","اسأل أي شي ويجاوبك","نصوص"],
 ["محول العملات","💱","أسعار العملات لحظيًا","تحويل"],
 ["الحاسبة","🧮","عمليات حسابية سريعة","حساب"],
 ["محول الوحدات","📏","أطوال، أوزان، حرارة...","تحويل"],
 ["المترجم","🌐","ترجمة فورية للنصوص","نصوص"],
-["عدّاد الكلمات","🔢","احسب كلمات نصك","نصوص"],
 ["مولد كلمات المرور","🔐","كلمات مرور قوية وآمنة","حساب"],
 ["المسجل الصوتي","🎙️","تسجيل صوتي بجودة عالية","ملفات"],
-["تحويل PDF","📄","PDF إلى صور ونصوص","ملفات"],
+["تحويل PDF","📄","حوّل صورك إلى PDF","ملفات"],
 ["المؤقت","⏲️","عدّاد تنازلي بالدقائق","حساب"],
 ["ساعة الإيقاف","⏱️","قيّس وقتك بدقة","حساب"],
 ["رمز QR","🔳","اصنع رمز QR لأي رابط","ملفات"],
@@ -142,23 +149,23 @@ let tools=[
 ["حاسبة النسبة","％","نسبة أي عدد","حساب"],
 ["مؤشر كتلة الجسم","⚖️","اعرف فئة وزنك","حساب"],
 ["محسن الصور","🖼️","سطوع وتباين صورك","ملفات"]];
-let cardColors=['linear-gradient(135deg,#082f5e,#0e5a9e)','linear-gradient(135deg,#2e1065,#6d28d9)','linear-gradient(135deg,#052e2b,#059669)','linear-gradient(135deg,#451a03,#d97706)','linear-gradient(135deg,#082f49,#0284c7)','linear-gradient(135deg,#500f2e,#db2777)','linear-gradient(135deg,#052e16,#16a34a)','linear-gradient(135deg,#450a0a,#dc2626)'];
+let cardColors=['linear-gradient(135deg,#2e1065,#7c3aed)','linear-gradient(135deg,#082f5e,#0e5a9e)','linear-gradient(135deg,#052e2b,#059669)','linear-gradient(135deg,#451a03,#d97706)','linear-gradient(135deg,#082f49,#0284c7)','linear-gradient(135deg,#500f2e,#db2777)','linear-gradient(135deg,#052e16,#16a34a)','linear-gradient(135deg,#450a0a,#dc2626)'];
 function card(t,i){return `<div class="tool" data-name="${t[0]}" data-cat="${t[3]}" style="background:${cardColors[i%cardColors.length]}" onclick="openTool(${i})"><button class="star" onclick="toggleFav(event,'${t[0]}')">${favs.includes(t[0])?'⭐':'☆'}</button><div class="toolIcon">${t[1]}</div><div class="toolText"><div class="toolName">${t[0]}</div><div class="toolDesc">${t[2]}</div></div><div class="toolArrow">‹</div></div>`}
 function render(){
 $('homeGrid').innerHTML=tools.map(card).join('');
 $('toolsGrid').innerHTML=tools.map(card).join('');
-$('favGrid').innerHTML=tools.map((t,i)=>[t,i]).filter(x=>favs.includes(x[0][0])).map(x=>card(x[0],x[1])).join('')||'<div class="card" style="grid-column:1/-1">ما عندك مفضلة بعد، اضغط ☆ على أي أداة</div>';
+$('favGrid').innerHTML=tools.map((t,i)=>[t,i]).filter(x=>favs.includes(x[0][0])).map(x=>card(x[0],x[1])).join('')||'<div class="card">ما عندك مفضلة بعد، اضغط ☆ على أي أداة</div>';
 }
 render();
 let visits=(+localStorage.visits||0)+1;localStorage.visits=visits;$('visits').textContent=visits;
 async function shareSite(){let data={title:'أدواتي',text:'15 أداة مفيدة في مكان واحد 🛠️',url:location.href.split('?')[0]};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{navigator.clipboard.writeText(data.url);toast('تم نسخ رابط الموقع ✓')}}
 $('panels').innerHTML=`
+<div class="card panel"><h3>🤖 مساعد ذكي</h3><div class="quickRow"><button onclick="quickAsk('اكتب لي قصة قصيرة مضحكة')">😂 قصة</button><button onclick="quickAsk('قول لي نكتة قصيرة')">🤣 نكتة</button><button onclick="quickAsk('عطني معلومة غريبة')">🤯 معلومة</button><button onclick="quickAsk('علمني 5 كلمات إنجليزية جديدة مع معناها')">🇬🇧 إنجليزي</button><button onclick="clearChat()" style="background:#475569">🗑️ مسح</button></div><div id="chat"></div><div class="row"><textarea id="msg" rows="1" placeholder="اسأل المساعد الذكي..."></textarea><button id="sendBtn" onclick="ask()" style="flex:0 0 82px">إرسال</button></div></div>
 <div class="card panel"><h3>💱 محول العملات</h3><input id="curAmt" type="number" placeholder="المبلغ بالريال"><select id="curTo"><option value="3.75">دولار</option><option value="4.05">يورو</option><option value="4.78">جنيه إسترليني</option><option value="0.079">جنيه مصري</option></select><button onclick="curRes.textContent=curAmt.value?(curAmt.value/curTo.value).toFixed(2):'اكتب المبلغ'">حوّل</button><h2 id="curRes"></h2></div>
 <div class="card panel"><h3>🧮 الحاسبة</h3><input id="calc" placeholder="مثال: 12*5+3"><button onclick="calcIt()">احسب</button><h2 id="calcRes"></h2></div>
 <div class="card panel"><h3>📏 محول الوحدات</h3><input id="uVal" type="number" placeholder="القيمة"><select id="uType"><option value="1000">كم إلى متر</option><option value="0.001">متر إلى كم</option><option value="100">متر إلى سم</option><option value="2.54">إنش إلى سم</option><option value="0.4536">باوند إلى كجم</option><option value="2.2046">كجم إلى باوند</option></select><button onclick="uRes.textContent=uVal.value?(uVal.value*uType.value).toFixed(3):'اكتب القيمة'">حوّل</button><h2 id="uRes"></h2>
 <input id="tempVal" type="number" placeholder="درجة الحرارة"><select id="tempType"><option value="cf">مئوي إلى فهرنهايت</option><option value="fc">فهرنهايت إلى مئوي</option></select><button onclick="tempRes.textContent=tempVal.value===''?'اكتب الحرارة':(tempType.value=='cf'?(tempVal.value*9/5+32).toFixed(1)+' °F':((tempVal.value-32)*5/9).toFixed(1)+' °C')">حوّل الحرارة</button><h2 id="tempRes"></h2></div>
 <div class="card panel"><h3>🌐 المترجم</h3><textarea id="trIn" rows="3" placeholder="اكتب النص هنا"></textarea><div class="row"><select id="trFrom"></select><button onclick="swapLangs()" style="flex:0 0 56px">⇄</button><select id="trTo"></select></div><button id="trBtn" onclick="translateIt()">ترجم</button><div class="noteItem" id="trRes" style="display:none"></div><button onclick="if(trRes.textContent){navigator.clipboard.writeText(trRes.textContent);toast('تم نسخ الترجمة ✓')}">📋 نسخ الترجمة</button></div>
-<div class="card panel"><h3>🔢 عدّاد الكلمات</h3><textarea id="wcIn" rows="5" placeholder="الصق نصك هنا" oninput="countWords()"></textarea><h3 id="wcRes">الكلمات: 0 • الحروف: 0</h3></div>
 <div class="card panel"><h3>🔐 مولد كلمات المرور</h3><select id="passLen"><option value="12">12 حرف</option><option value="16" selected>16 حرف</option><option value="24">24 حرف</option></select><button onclick="genPass()">ولّد كلمة مرور قوية</button><h3 id="passRes" style="direction:ltr;word-break:break-all"></h3><button onclick="if(passRes.textContent){navigator.clipboard.writeText(passRes.textContent);toast('تم نسخ كلمة المرور ✓')}">📋 نسخ</button></div>
 <div class="card panel"><h3>🎙️ المسجل الصوتي</h3><div class="row"><button id="recBtn" onclick="startRec()">🔴 ابدأ التسجيل</button><button id="stopBtn" onclick="stopRec()" disabled style="background:#475569">⏹️ وقف</button></div><h3 id="recMsg">اضغط ابدأ واسمح بالمايك</h3><audio id="recAudio" controls style="width:100%;display:none"></audio><a id="recDownload" download="تسجيل.webm" style="display:none;color:#38bdf8;font-weight:800">⬇️ حمّل التسجيل</a></div>
 <div class="card panel"><h3>📄 تحويل PDF</h3><label class="fileBtn" for="pdfFile">🖼️ اختر صورة</label><input id="pdfFile" type="file" accept="image/*" style="display:none" onchange="loadPdfImg(event)"><img id="pdfPreview" alt="" style="max-width:100%;border-radius:15px;display:none"><button onclick="makePdf()">حوّل إلى PDF وحمّله</button><h3 id="pdfMsg"></h3></div>
@@ -170,6 +177,35 @@ $('panels').innerHTML=`
 <div class="card panel"><h3>⚖️ مؤشر كتلة الجسم</h3><input id="weight" type="number" placeholder="الوزن كجم"><input id="height" type="number" placeholder="الطول سم"><button onclick="bmiIt()">احسب</button><h3 id="bmiRes"></h3></div>
 <div class="card panel"><h3>🖼️ محسن الصور</h3><label class="fileBtn" for="imgFile">🖼️ اختر صورة</label><input id="imgFile" type="file" accept="image/*" style="display:none" onchange="loadImg(event)"><label>السطوع</label><input type="range" id="bright" min="50" max="180" value="110" oninput="drawImg()"><label>التباين</label><input type="range" id="contrast" min="50" max="180" value="110" oninput="drawImg()"><canvas id="imgCv" width="400" height="300" style="display:none;background:#e2e8f0"></canvas><button onclick="downloadImg()">حمّل الصورة</button></div>`;
 function openTool(i){if(navigator.vibrate)navigator.vibrate(15);go('home',document.querySelectorAll('nav button')[0]);render();filterCards();let list=document.querySelectorAll('#panels .panel');list.forEach((p,j)=>p.style.display=i==j?'block':'none');list[i].scrollIntoView({behavior:'smooth'})}
+let chatMsgs=store('chatMsgs',[]);
+function addChatMsg(role,text,saveIt=true){let box=document.createElement('div');box.className=role=='me'?'me':'bot';box.textContent=text;$('chat').appendChild(box);if(saveIt){chatMsgs.push({role,text});chatMsgs=chatMsgs.slice(-40);save('chatMsgs',chatMsgs)}return box}
+chatMsgs.forEach(m=>addChatMsg(m.role,m.text,false));
+function clearChat(){$('chat').innerHTML='';chatMsgs=[];save('chatMsgs',[])}
+$('msg').addEventListener('keydown',e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();ask()}});
+function quickAsk(q){$('msg').value=q;ask()}
+let aiBusy=false;
+async function ask(){
+ if(aiBusy)return;
+ let q=$('msg').value.trim();
+ if(!q)return;
+ addChatMsg('me',q);
+ $('msg').value='';
+ if(/من انت|من أنت|وش اسمك|ما اسمك|من صنعك|من طورك/i.test(q)){addChatMsg('bot','أنا مساعد أدواتي 🤖 اسألني أي شي وأساعدك');return}
+ aiBusy=true;$('sendBtn').disabled=true;
+ let wait=addChatMsg('bot','يفكر...',false);
+ let context=chatMsgs.slice(-12).map(m=>(m.role=='me'?'المستخدم: ':'المساعد: ')+m.text).join('\n');
+ let prompt='أنت مساعد ذكي داخل موقع أدواتي. أجب مباشرة وبالعربية السعودية الواضحة ما لم يطلب المستخدم لغة أخرى. تحقق من الحسابات والمنطق داخليا واعرض النتيجة فقط. لا تخترع أسماء أو أرقاما أو مصادر، وإذا كانت المعلومة غير مؤكدة أو حديثة نبّه لذلك. إذا سئلت من أنت فقل: أنا مساعد أدواتي 🤖.\nسياق المحادثة:\n'+context+'\nأجب عن آخر رسالة فقط:';
+ let controller=new AbortController();
+ let timeout=setTimeout(()=>controller.abort(),45000);
+ try{
+  let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent(prompt)+'?model=openai',{signal:controller.signal});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  let ans=(await r.text()).trim();
+  if(!ans)throw new Error('Empty');
+  wait.remove();addChatMsg('bot',ans);
+ }catch(e){wait.textContent=e.name==='AbortError'?'تأخر الرد، جرّب مرة ثانية.':'تعذر الاتصال بالمساعد، تأكد من النت وحاول مرة ثانية.'}
+ finally{clearTimeout(timeout);aiBusy=false;$('sendBtn').disabled=false}
+}
 function calcIt(){try{let expr=$('calc').value.replace(/[^0-9+\-*/.() ]/g,'');if(!expr.trim()){$('calcRes').textContent='اكتب عملية';return}let v=Function('"use strict";return('+expr+')')();$('calcRes').textContent=(v===undefined||!isFinite(v))?'غلط بالعملية':v}catch(e){$('calcRes').textContent='غلط بالعملية'}}
 let langs=[['ar','العربية'],['en','الإنجليزية'],['fr','الفرنسية'],['es','الإسبانية'],['de','الألمانية'],['it','الإيطالية'],['pt','البرتغالية'],['ru','الروسية'],['zh','الصينية'],['ja','اليابانية'],['ko','الكورية'],['hi','الهندية'],['ur','الأردية'],['tr','التركية'],['fa','الفارسية'],['id','الإندونيسية'],['ms','الماليزية'],['th','التايلاندية'],['vi','الفيتنامية'],['pl','البولندية'],['nl','الهولندية'],['sv','السويدية'],['da','الدنماركية'],['no','النرويجية'],['fi','الفنلندية'],['el','اليونانية'],['cs','التشيكية'],['hu','المجرية'],['ro','الرومانية'],['uk','الأوكرانية'],['he','العبرية'],['bg','البلغارية'],['hr','الكرواتية'],['sk','السلوفاكية'],['sl','السلوفينية'],['lt','الليتوانية'],['lv','اللاتفية'],['et','الإستونية'],['sr','الصربية'],['bs','البوسنية'],['mk','المقدونية'],['sq','الألبانية'],['hy','الأرمنية'],['ka','الجورجية'],['az','الأذربيجانية'],['kk','الكازاخية'],['uz','الأوزبكية'],['tg','الطاجيكية'],['ky','القيرغيزية'],['mn','المنغولية'],['ne','النيبالية'],['si','السنهالية'],['bn','البنغالية'],['ta','التاميلية'],['te','التيلوغوية'],['ml','المالايالامية'],['kn','الكانادية'],['mr','الماراثية'],['pa','البنجابية'],['gu','الغوجاراتية'],['or','الأوريا'],['as','الآسامية'],['am','الأمهرية'],['sw','السواحلية'],['ha','الهوسا'],['yo','اليوروبا'],['ig','الإيغبو'],['zu','الزولو'],['xh','الخوسا'],['af','الأفريكانية'],['so','الصومالية'],['mg','الملغاشية'],['la','اللاتينية'],['eo','الإسبرانتو'],['cy','الويلزية'],['ga','الأيرلندية'],['mt','المالطية'],['is','الآيسلندية'],['lb','اللوكسمبورغية'],['ca','الكتالانية'],['eu','الباسكية'],['gl','الغاليسية'],['ku','الكردية'],['ps','البشتوية'],['sd','السندية'],['ug','الأويغورية'],['bo','التبتية'],['km','الخميرية'],['lo','اللاوية'],['my','البورمية'],['jv','الجاوية'],['su','السوندية'],['tl','الفلبينية'],['ceb','السيبوانية'],['haw','الهاوايية'],['mi','الماورية'],['sm','الساموية'],['to','التونغية'],['fj','الفيجية'],['qu','الكيتشوا'],['ay','الأيمارا'],['gn','الغوارانية'],['ht','الهايتية'],['rw','الكينيارواندية'],['st','السوتو'],['sn','الشونا'],['ny','الشيشيوا'],['co','الكورسيكية'],['fy','الفريزية'],['gd','الغيلية'],['yi','اليديشية'],['be','البيلاروسية'],['tt','التتارية'],['ba','الباشقيرية'],['cv','التشوفاشية'],['sa','السنسكريتية'],['dv','الديفهية'],['dz','الدزونكا'],['tk','التركمانية']];
 let langOptions=langs.map(l=>`<option value="${l[0]}">${l[1]}</option>`).join('');
@@ -177,7 +213,6 @@ $('trFrom').innerHTML=langOptions;$('trTo').innerHTML=langOptions;
 $('trFrom').value='ar';$('trTo').value='en';
 function swapLangs(){let a=$('trFrom').value;$('trFrom').value=$('trTo').value;$('trTo').value=a;let t=$('trIn').value;if($('trRes').textContent){$('trIn').value=$('trRes').textContent;$('trRes').textContent=t}}
 async function translateIt(){let q=$('trIn').value.trim();if(!q){toast('اكتب النص أول');return}if($('trFrom').value==$('trTo').value){toast('اختر لغتين مختلفتين');return}$('trBtn').disabled=true;$('trBtn').textContent='يترجم...';try{let r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(q)+'&langpair='+encodeURIComponent($('trFrom').value+'|'+$('trTo').value));let j=await r.json();let ans=j.responseData&&j.responseData.translatedText;if(!ans)throw 0;$('trRes').style.display='block';$('trRes').textContent=ans}catch(e){toast('تعذرت الترجمة، تأكد من النت')}finally{$('trBtn').disabled=false;$('trBtn').textContent='ترجم'}}
-function countWords(){let v=$('wcIn').value;$('wcRes').textContent='الكلمات: '+(v.trim()?v.trim().split(/\s+/).length:0)+' • الحروف: '+v.length}
 function genPass(){let chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnpqrstuvwxyz23456789!@#$%&*',len=+$('passLen').value,out='',arr=new Uint32Array(len);crypto.getRandomValues(arr);for(let i=0;i<len;i++)out+=chars[arr[i]%chars.length];$('passRes').textContent=out}
 let recorder=null,recChunks=[];
 async function startRec(){try{let stream=await navigator.mediaDevices.getUserMedia({audio:true});recChunks=[];recorder=new MediaRecorder(stream);recorder.ondataavailable=e=>recChunks.push(e.data);recorder.onstop=()=>{stream.getTracks().forEach(t=>t.stop());let blob=new Blob(recChunks,{type:recorder.mimeType||'audio/webm'});let url=URL.createObjectURL(blob);$('recAudio').src=url;$('recAudio').style.display='block';$('recDownload').href=url;$('recDownload').style.display='block';$('recMsg').textContent='تم التسجيل ✓ اسمعه أو حمّله'};recorder.start();$('recBtn').disabled=true;$('stopBtn').disabled=false;$('recMsg').textContent='🔴 يسجل الحين... اضغط وقف إذا خلصت'}catch(e){$('recMsg').textContent='لازم تسمح بالمايك عشان تسجل'}}
