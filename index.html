@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>أدواتي</title>
-<meta name="description" content="أدواتي: كل أدواتك وألعابك في مكان واحد">
+<title>أدواتي | أدوات ذكية وألعاب ومحتوى مفيد</title>
+<meta name="description" content="أدواتي — منصة تجمع الأدوات الذكية والحاسبة والتحويلات والألعاب والمحتوى الديني في مكان واحد.">
 <meta name="theme-color" content="#0f172a">
-<meta property="og:title" content="أدواتي"><meta property="og:description" content="كل أدواتك وألعابك في مكان واحد"><meta property="og:type" content="website">
+<meta property="og:title" content="أدواتي"><meta property="og:description" content="أدوات ذكية وألعاب ومحتوى مفيد في مكان واحد"><meta property="og:type" content="website">
 <link rel="icon" href="IMG-20261227-WA0139.jpg">
 <style>
 *{box-sizing:border-box;font-family:system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
@@ -19,23 +19,27 @@ body.light input,body.light select,body.light textarea{background:rgba(255,255,2
 body.light #chat div{background:rgba(255,255,255,.94)}
 body.light #search{background:#fff}
 body.light .chatBar{background:rgba(255,255,255,.96)}
-header{padding:14px 14px 0;max-width:650px;margin:auto}
-.headRow{display:flex;align-items:center;gap:11px}
-.logo{width:52px;height:52px;flex:0 0 52px;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:28px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 8px 22px rgba(124,58,237,.5);border:1px solid rgba(255,255,255,.35)}
+header{padding:18px 14px 0;max-width:650px;margin:auto}
+.headRow{display:flex;align-items:center;gap:12px}
+.logo{width:58px;height:58px;flex:0 0 58px;border-radius:19px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:28px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 10px 28px rgba(56,189,248,.22),0 8px 22px rgba(124,58,237,.28);border:1px solid rgba(255,255,255,.35)}
 .logo img{width:100%;height:100%;object-fit:cover;display:block}
-h1{margin:0;font-size:27px;font-weight:900;line-height:1.2;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{margin:0;font-size:29px;font-weight:900;line-height:1.2;letter-spacing:-.5px;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:21px;font-weight:900;margin:4px 4px 10px;text-align:right}
 h3{margin:4px 0 8px;font-size:17px}
-.sub{opacity:.88;margin:1px 0 0;font-size:13px}
+.sub{opacity:.88;margin:1px 0 0;font-size:13px;color:rgba(226,232,240,.82)}
+body.light .sub{color:#475569}
 .headBtns{margin-right:auto;display:flex;gap:7px}
 .headBtns button,.headBtns select{width:44px;height:44px;min-height:44px;padding:0;margin:0;border-radius:13px;font-size:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);box-shadow:none;color:inherit}
 .headBtns select{width:64px;font-size:13px;padding:0 4px}
-.stats{margin-top:10px;font-size:14px;opacity:.95}
-#search{background:rgba(15,23,42,.96);width:calc(100% - 28px);max-width:622px;margin:12px auto 0;display:block;min-height:50px;padding:13px 15px;border-radius:15px;font-size:16px}
+.stats{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:13px 0 2px;font-size:13px;color:#dbeafe}
+body.light .stats{color:#334155}
+.stats b{font-weight:900;background:rgba(255,255,255,.11);padding:3px 8px;border-radius:99px}
+body.light .stats b{background:#e2e8f0}
+#search{background:rgba(15,23,42,.96);width:calc(100% - 28px);max-width:622px;margin:12px auto 0;display:block;min-height:50px;padding:13px 15px;border-radius:15px;font-size:16px;border:1px solid rgba(125,211,252,.25);box-shadow:0 10px 28px rgba(0,0,0,.18)}
 .page{display:none;padding:10px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
 @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 .card,.tool{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:14px;border-radius:19px;margin:8px 0;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.26)}
-.chalLine{display:flex;align-items:center;gap:9px;background:rgba(180,83,9,.28);border:1px solid rgba(245,158,11,.4);padding:9px 12px;border-radius:15px;margin:2px 0 4px;font-size:14px;text-align:right}
+.chalLine{display:flex;align-items:center;gap:9px;background:rgba(180,83,9,.28);border:1px solid rgba(245,158,11,.4);padding:9px 12px;border-radius:15px;margin:9px 0 4px;font-size:14px;text-align:right}
 .chalLine button{width:auto;min-height:36px;padding:6px 13px;margin:0;margin-right:auto;font-size:13px;flex:0 0 auto}
 .prayerCard{background:linear-gradient(150deg,#065f46,#047857 60%,#059669);color:#fff;padding:14px;border-radius:19px}
 .prayerTop{display:flex;align-items:center;justify-content:space-between;gap:10px}
@@ -47,7 +51,7 @@ h3{margin:4px 0 8px;font-size:17px}
 .times div{flex:1;background:rgba(2,44,34,.5);color:#fff;padding:8px 2px;border-radius:13px;font-size:13px;line-height:1.55;border:1px solid rgba(255,255,255,.12)}
 .times .next{background:#f59e0b;color:#000;font-weight:900;border-color:#fbbf24}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
-.tool{cursor:pointer;position:relative;font-size:17px;font-weight:800;min-height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;margin:0;padding:12px;transition:transform .15s ease}
+.tool{cursor:pointer;position:relative;font-size:17px;font-weight:800;min-height:94px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;margin:0;padding:12px;transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
 .tool:active{transform:scale(.96)}
 .tool.wide{grid-column:1/-1;min-height:72px;border:0;font-size:20px;font-weight:900;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff}
 .groupTitle{margin:16px 4px 8px;font-size:17px;font-weight:900;text-align:right;display:flex;align-items:center;gap:10px}
@@ -87,6 +91,8 @@ body.light .tasbihInner{background:rgba(255,255,255,.75)}
 .progress{height:7px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden;margin:7px 0}.progress div{height:100%;background:linear-gradient(90deg,#22c55e,#34d399);transition:width .3s ease}
 #topBtn{position:fixed;bottom:94px;left:12px;z-index:10;width:46px;height:46px;border-radius:50%;font-size:18px;padding:0;display:none;min-height:46px}
 ::selection{background:#7c3aed;color:#fff}
+@media(hover:hover){.tool:hover{transform:translateY(-2px);border-color:rgba(125,211,252,.45);box-shadow:0 12px 25px rgba(0,0,0,.2)}}
+@media(max-width:390px){.headBtns{gap:5px}.headBtns button{width:39px;height:42px}.headBtns select{width:58px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <header id="appHeader">
@@ -357,6 +363,46 @@ chatMsgs.forEach(m=>addChatMsg(m.role,m.text,false));
 function clearChat(){$('chat').innerHTML='';chatMsgs=[];save('chatMsgs',[])}
 $('msg').addEventListener('keydown',e=>{if(e.key=='Enter'&&!e.shiftKey){e.preventDefault();ask()}});
 function quickAsk(q){$('msg').value=q;ask()}
-async function ask(){let q=$('msg').value.trim();if(!q)return;addChatMsg('me',q);$('msg').value='';if(/من انت|من أنت|وش اسمك|ما اسمك|من صنعك|من طورك|نيموترون|nemotron/i.test(q)){let box=addChatMsg('bot','أنا مساعد أدواتي 🤖 اسألني أي شي وأساعدك');box.scrollIntoView({behavior:'smooth'});return}let wait=addChatMsg('bot','يفكر...',false);wait.scrollIntoView({behavior:'smooth'});let context=chatMsgs.slice(-10).map(m=>(m.role=='me'?'المستخدم: ':'المساعد: ')+m.text).join('\n');try{let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent('أنت مساعد أدواتي. إذا سألك أحد من أنت أو وش اسمك أو من صنعك، قل: أنا مساعد أدواتي، ولا تذكر أي نموذج أو شركة أو مطور. قبل ما تجاوب فكّر خطوة خطوة وراجع جوابك وتأكد منه. جاوب بالعربي السعودي البسيط. إذا السؤال حساب أو منطق احسب بدقة واعرض الخطوات باختصار ثم النتيجة. إذا السؤال غامض اسأل سؤال توضيحي واحد بدل ما تخمن. إذا ما تعرف أو المعلومة جديدة قل ما أعرف ولا تخترع. رتّب الجواب الطويل بنقاط واضحة، واختصر إذا السؤال بسيط. تذكّر سياق المحادثة وكمّل عليه. ذي محادثتنا:\n'+context+'\nالمساعد:')+'?model=openai');if(!r.ok)throw 0;let ans=await r.text();wait.remove();let box=addChatMsg('bot',ans);box.scrollIntoView({behavior:'smooth'});addPts(1)}catch(e){wait.textContent='صار خطأ، جرّب مرة ثانية'}}
+let aiBusy=false;
+async function ask(){
+ if(aiBusy)return;
+ let q=$('msg').value.trim();
+ if(!q)return;
+ addChatMsg('me',q);
+ $('msg').value='';
+ if(/من انت|من أنت|وش اسمك|ما اسمك|من صنعك|من طورك|نيموترون|nemotron/i.test(q)){
+  let box=addChatMsg('bot','أنا مساعد أدواتي 🤖 اسألني أي شي وأساعدك');
+  box.scrollIntoView({behavior:'smooth'});
+  return;
+ }
+ aiBusy=true;
+ let sendBtn=document.querySelector('#ai .chatBar button');
+ if(sendBtn)sendBtn.disabled=true;
+ let wait=addChatMsg('bot','يفكر...',false);
+ wait.scrollIntoView({behavior:'smooth'});
+ let context=chatMsgs.slice(-12).map(m=>(m.role=='me'?'المستخدم: ':'المساعد: ')+m.text).join('\n');
+ let prompt='أنت مساعد ذكي داخل موقع أدواتي. أجب عن سؤال المستخدم مباشرة وبالعربية السعودية الواضحة ما لم يطلب لغة أخرى.\n'+
+ 'قواعد الجودة: افهم المطلوب والسياق قبل الإجابة. تحقّق من الحسابات والمنطق داخلياً، ثم اعرض النتيجة والخطوات الضرورية فقط دون عرض تفكيرك الداخلي. لا تخترع أسماء أو أرقاماً أو مصادر. إذا كانت المعلومة غير مؤكدة فاذكر ذلك بوضوح. إذا كان السؤال عن معلومة حديثة لا تملك وسيلة تحقق مباشرة، نبّه أنها قد تحتاج إلى تحديث. إذا كان السؤال ناقصاً ولا يمكن حله بدقة، اسأل سؤالاً توضيحياً واحداً. ميّز بين الحقيقة والرأي والتقدير. اجعل الإجابة مختصرة في السؤال البسيط، ومنظمة بنقاط عند الحاجة. لا تكرر السؤال ولا تضف مقدمات طويلة.\n'+
+ 'هوية المساعد: إذا سُئلت من أنت فقل: أنا مساعد أدواتي 🤖.\n'+
+ 'سياق المحادثة الأخيرة:\n'+context+'\nأجب عن آخر رسالة للمستخدم فقط:';
+ let controller=new AbortController();
+ let timeout=setTimeout(()=>controller.abort(),45000);
+ try{
+  let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent(prompt)+'?model=openai',{signal:controller.signal});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  let ans=(await r.text()).trim();
+  if(!ans)throw new Error('Empty response');
+  wait.remove();
+  let box=addChatMsg('bot',ans);
+  box.scrollIntoView({behavior:'smooth'});
+  addPts(1);
+ }catch(e){
+  wait.textContent=e.name==='AbortError'?'تأخر الرد. جرّب مرة ثانية.':'تعذر الاتصال بالمساعد. تأكد من الإنترنت وحاول مرة ثانية.';
+ }finally{
+  clearTimeout(timeout);
+  aiBusy=false;
+  if(sendBtn)sendBtn.disabled=false;
+ }
+}
 addPts(0);
 </script></body></html>
