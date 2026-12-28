@@ -198,9 +198,9 @@ async function ask(){
  let controller=new AbortController();
  let timeout=setTimeout(()=>controller.abort(),45000);
  try{
-  let r=await fetch('https://text.pollinations.ai/'+encodeURIComponent(prompt)+'?model=openai',{signal:controller.signal});
+  let r=await fetch('https://adawaty-api.vercel.app/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:prompt}),signal:controller.signal});
   if(!r.ok)throw new Error('HTTP '+r.status);
-  let ans=(await r.text()).trim();
+  let ans=((await r.json()).reply||'').trim();
   if(!ans)throw new Error('Empty');
   wait.remove();addChatMsg('bot',ans);
  }catch(e){wait.textContent=e.name==='AbortError'?'تأخر الرد، جرّب مرة ثانية.':'تعذر الاتصال بالمساعد، تأكد من النت وحاول مرة ثانية.'}
