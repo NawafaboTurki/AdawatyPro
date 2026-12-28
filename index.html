@@ -10,7 +10,7 @@
 *{box-sizing:border-box;font-family:system-ui;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
 input,textarea{user-select:text;-webkit-user-select:text}
 html{scroll-behavior:smooth}::-webkit-scrollbar{width:0}
-body{margin:0;color:#fff;padding-bottom:96px;min-height:100vh;line-height:1.6;background:radial-gradient(600px 400px at 85% -5%,rgba(124,58,237,.45),transparent 60%),radial-gradient(600px 400px at 10% 0%,rgba(8,145,178,.4),transparent 60%),linear-gradient(160deg,#020617,#0f172a 55%,#042f2e);background-attachment:fixed}
+body{margin:0;color:#fff;padding-bottom:78px;min-height:100vh;line-height:1.5;font-size:15px;background:radial-gradient(600px 400px at 85% -5%,rgba(124,58,237,.45),transparent 60%),radial-gradient(600px 400px at 10% 0%,rgba(8,145,178,.4),transparent 60%),linear-gradient(160deg,#020617,#0f172a 55%,#042f2e);background-attachment:fixed}
 body.light{background:radial-gradient(600px 400px at 85% -5%,rgba(167,139,250,.35),transparent 60%),linear-gradient(160deg,#f8fafc,#e0f2fe,#ede9fe);color:#0f172a}
 body.light .card,body.light .tool{background:rgba(255,255,255,.92);color:#0f172a}
 body.light .tool.wide{background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff}
@@ -19,82 +19,82 @@ body.light input,body.light select,body.light textarea{background:rgba(255,255,2
 body.light #chat div{background:rgba(255,255,255,.94)}
 body.light #search{background:#fff}
 body.light .chatBar{background:rgba(255,255,255,.96)}
-header{padding:14px 16px 2px;max-width:650px;margin:auto}
-.headRow{display:flex;align-items:center;gap:12px}
-.logo{width:54px;height:54px;flex:0 0 54px;border-radius:17px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:30px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 10px 26px rgba(124,58,237,.5);border:1px solid rgba(255,255,255,.35)}
+header{padding:12px 14px 0;max-width:650px;margin:auto}
+.headRow{display:flex;align-items:center;gap:10px}
+.logo{width:46px;height:46px;flex:0 0 46px;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;font-size:26px;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);box-shadow:0 8px 22px rgba(124,58,237,.5);border:1px solid rgba(255,255,255,.35)}
 .logo img{width:100%;height:100%;object-fit:cover;display:block}
-h1{margin:0;font-size:30px;font-weight:900;letter-spacing:-1px;line-height:1.2;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:25px;font-weight:900;margin:6px 4px 12px;text-align:right}
-h3{margin:6px 0 10px}
-.sub{opacity:.88;margin:2px 0 0;font-size:13px}
-.badges{display:flex;gap:8px;margin-top:12px}
-.badge{flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:7px 6px;border-radius:99px;font-size:13px;white-space:nowrap;text-align:center;backdrop-filter:blur(6px)}
-.lvlBar{height:7px;margin:8px 0 0;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
+h1{margin:0;font-size:25px;font-weight:900;line-height:1.2;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:20px;font-weight:900;margin:4px 4px 10px;text-align:right}
+h3{margin:4px 0 8px;font-size:16px}
+.sub{opacity:.88;margin:1px 0 0;font-size:12px}
+.badges{display:flex;gap:8px;margin-top:10px}
+.badge{flex:1;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px;border-radius:99px;font-size:12px;white-space:nowrap;text-align:center}
+.lvlBar{height:6px;margin:7px 0 0;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden}
 #lvlFill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#a78bfa,#34d399);transition:width .5s ease}
-.topRow{display:flex;gap:8px;margin-top:10px}
-.topRow button,.topRow select{flex:1;min-width:0;margin:0;min-height:44px;padding:8px 4px;font-size:14px;white-space:nowrap}
-#search{background:rgba(15,23,42,.96);box-shadow:0 8px 22px rgba(0,0,0,.3);width:calc(100% - 28px);max-width:622px;margin:10px auto 2px;display:block;min-height:50px;border-radius:16px}
-.page{display:none;padding:12px 14px;max-width:650px;margin:auto;animation:fade .3s ease}.page.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.card,.tool{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:16px;border-radius:22px;margin:10px 0;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.26),inset 0 1px 0 rgba(255,255,255,.08)}
-.chalCard{padding:12px 14px;margin:4px 0 10px;border-radius:18px;text-align:right}
-.chalCard button{width:auto;min-height:42px;padding:8px 16px;margin:2px 0 0;font-size:14px}
-.prayerCard{background:linear-gradient(150deg,#065f46,#047857 60%,#059669);color:#fff;padding:14px;border-radius:22px}
+.topRow{display:flex;gap:8px;margin-top:8px}
+.topRow button,.topRow select{flex:1;min-width:0;margin:0;min-height:40px;padding:7px 4px;font-size:13px;white-space:nowrap}
+#search{background:rgba(15,23,42,.96);width:calc(100% - 28px);max-width:622px;margin:10px auto 0;display:block;min-height:44px;padding:11px 14px;border-radius:14px;font-size:15px}
+.page{display:none;padding:10px 14px;max-width:650px;margin:auto;animation:fade .25s ease}.page.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card,.tool{background:linear-gradient(160deg,rgba(51,65,85,.92),rgba(30,41,59,.92));border:1px solid rgba(255,255,255,.16);padding:13px;border-radius:18px;margin:8px 0;text-align:center;box-shadow:0 8px 22px rgba(0,0,0,.26)}
+.chalCard{padding:10px 12px;margin:2px 0 8px;border-radius:16px;text-align:right;font-size:14px}
+.chalCard button{width:auto;min-height:36px;padding:6px 14px;margin:0;font-size:13px}
+.prayerCard{background:linear-gradient(150deg,#065f46,#047857 60%,#059669);color:#fff;padding:12px;border-radius:18px}
 .prayerTop{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.prayerTop b{font-size:16px}
-.prayerTop select{width:128px;flex:0 0 128px;margin:0;min-height:42px;padding:8px 10px;font-size:15px;border-radius:12px;background:rgba(2,44,34,.55);color:#fff;border:1px solid rgba(255,255,255,.25)}
-#nextName{font-size:38px;font-weight:900;line-height:1.3;margin-top:4px}
-#leftTime{display:inline-block;background:rgba(2,44,34,.45);border:1px solid rgba(255,255,255,.2);padding:5px 16px;border-radius:99px;font-size:15px;margin:2px 0 12px}
-.times{display:flex;gap:6px}
-.times div{flex:1;background:rgba(2,44,34,.5);color:#fff;padding:9px 2px;border-radius:14px;font-size:13px;line-height:1.5;border:1px solid rgba(255,255,255,.12)}
-.times .next{background:#f59e0b;color:#000;font-weight:900;border-color:#fbbf24;box-shadow:0 8px 20px rgba(245,158,11,.45)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tool{cursor:pointer;position:relative;font-size:16px;font-weight:800;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;margin:0;padding:12px;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;will-change:transform}
-.tool:hover{border-color:rgba(56,189,248,.7);box-shadow:0 14px 34px rgba(56,189,248,.22)}.tool:active{transform:scale(.96)}
-.tool.wide{grid-column:1/-1;min-height:76px;border:0;font-size:21px;font-weight:900;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff;margin-top:2px;box-shadow:0 14px 34px rgba(124,58,237,.4)}
-.groupTitle{margin:16px 4px 8px;font-size:17px;font-weight:900;text-align:right;display:flex;align-items:center;gap:10px}
+.prayerTop b{font-size:15px}
+.prayerTop select{width:112px;flex:0 0 112px;margin:0;min-height:38px;padding:6px 10px;font-size:14px;border-radius:11px;background:rgba(2,44,34,.55);color:#fff;border:1px solid rgba(255,255,255,.25)}
+#nextName{font-size:31px;font-weight:900;line-height:1.3;margin-top:2px}
+#leftTime{display:inline-block;background:rgba(2,44,34,.45);border:1px solid rgba(255,255,255,.2);padding:4px 14px;border-radius:99px;font-size:14px;margin:2px 0 10px}
+.times{display:flex;gap:5px}
+.times div{flex:1;background:rgba(2,44,34,.5);color:#fff;padding:7px 2px;border-radius:12px;font-size:12px;line-height:1.5;border:1px solid rgba(255,255,255,.12)}
+.times .next{background:#f59e0b;color:#000;font-weight:900;border-color:#fbbf24}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.tool{cursor:pointer;position:relative;font-size:15px;font-weight:800;min-height:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;margin:0;padding:10px;transition:transform .15s ease}
+.tool:active{transform:scale(.96)}
+.tool.wide{grid-column:1/-1;min-height:64px;border:0;font-size:19px;font-weight:900;background:linear-gradient(135deg,#2563eb,#7c3aed,#0d9488);color:#fff}
+.groupTitle{margin:14px 4px 7px;font-size:16px;font-weight:900;text-align:right;display:flex;align-items:center;gap:10px}
 .groupTitle::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.35),transparent)}
-.star{position:absolute;top:4px;left:6px;background:none;border:0;font-size:18px;width:auto;padding:5px;box-shadow:none;min-height:0}
-button{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;border:0;padding:13px;border-radius:15px;font-size:16px;font-weight:700;width:100%;min-height:52px;margin:6px 0;transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 8px 20px rgba(37,99,235,.28)}button:active{transform:scale(.97)}
+.star{position:absolute;top:3px;left:5px;background:none;border:0;font-size:16px;width:auto;padding:4px;box-shadow:none;min-height:0}
+button{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;border:0;padding:11px;border-radius:13px;font-size:15px;font-weight:700;width:100%;min-height:46px;margin:5px 0;box-shadow:0 7px 18px rgba(37,99,235,.28)}button:active{transform:scale(.97)}
 button:disabled{opacity:.55;box-shadow:none}
-input,select,textarea{width:100%;padding:14px;border-radius:15px;border:1px solid rgba(148,163,184,.4);background:rgba(15,23,42,.55);color:inherit;margin:7px 0;font-size:16px;outline:none;min-height:52px}
+input,select,textarea{width:100%;padding:12px;border-radius:13px;border:1px solid rgba(148,163,184,.4);background:rgba(15,23,42,.55);color:inherit;margin:6px 0;font-size:15px;outline:none;min-height:46px}
 input:focus,textarea:focus,select:focus{border-color:#38bdf8;box-shadow:0 0 0 3px rgba(56,189,248,.25)}
-nav{position:fixed;bottom:10px;right:10px;left:10px;max-width:630px;margin:auto;z-index:9;display:flex;background:rgba(2,6,23,.95);border:1px solid rgba(255,255,255,.14);border-radius:22px;box-shadow:0 14px 36px rgba(0,0,0,.45);padding:6px;backdrop-filter:blur(10px)}
-nav button{background:none;border-radius:16px;font-size:13px;padding:8px 2px;margin:0;box-shadow:none;min-height:54px;transition:transform .15s ease}
-nav button.on{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;box-shadow:0 8px 22px rgba(37,99,235,.45);transform:translateY(-2px)}
-.panel{display:none}.big{font-size:36px;font-weight:900}
-.board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;direction:ltr}.board button{height:84px;font-size:36px;background:#334155}
-.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem button{height:68px;font-size:28px;background:#334155}
-canvas{background:#e2e8f0;border-radius:16px;max-width:100%;height:auto;touch-action:none}
-.quickRow{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px}
+nav{position:fixed;bottom:8px;right:8px;left:8px;max-width:630px;margin:auto;z-index:9;display:flex;background:rgba(2,6,23,.95);border:1px solid rgba(255,255,255,.14);border-radius:19px;box-shadow:0 12px 32px rgba(0,0,0,.45);padding:5px;backdrop-filter:blur(10px)}
+nav button{background:none;border-radius:14px;font-size:12px;padding:6px 2px;margin:0;box-shadow:none;min-height:48px;line-height:1.35}
+nav button.on{background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff}
+.panel{display:none}.big{font-size:30px;font-weight:900}
+.board{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;direction:ltr}.board button{height:76px;font-size:32px;background:#334155}
+.mem{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.mem button{height:62px;font-size:25px;background:#334155}
+canvas{background:#e2e8f0;border-radius:14px;max-width:100%;height:auto;touch-action:none}
+.quickRow{display:flex;gap:7px;overflow-x:auto;padding:2px 0 8px}
 .quickRow .chip{flex:0 0 auto;margin:0}
-#chat{display:flex;flex-direction:column;padding-bottom:86px}
-#chat div{background:rgba(30,41,59,.92);padding:12px 14px;border-radius:18px;margin:6px 0;white-space:pre-wrap;text-align:right;line-height:1.8;font-size:16px}
+#chat{display:flex;flex-direction:column;padding-bottom:76px}
+#chat div{background:rgba(30,41,59,.92);padding:11px 13px;border-radius:16px;margin:5px 0;white-space:pre-wrap;text-align:right;line-height:1.75;font-size:15px}
 #chat .me{align-self:flex-start;background:linear-gradient(135deg,#2563eb,#0891b2);color:#fff;max-width:84%}
 #chat .bot{align-self:flex-end;max-width:88%}
-.miniBtn{width:auto;min-height:0;padding:5px 12px;margin:8px 0 0 6px;font-size:13px;border-radius:99px;background:rgba(255,255,255,.14);box-shadow:none}
+.miniBtn{width:auto;min-height:0;padding:4px 11px;margin:7px 0 0 6px;font-size:12px;border-radius:99px;background:rgba(255,255,255,.14);box-shadow:none}
 .row{display:flex;gap:8px}.row button{flex:1}
-.zikr{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:14px;margin:12px 0;white-space:pre-wrap;line-height:1.95;font-size:17px}
+.zikr{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px;margin:10px 0;white-space:pre-wrap;line-height:1.9;font-size:16px}
 .zikr button.done{background:linear-gradient(135deg,#16a34a,#15803d)}
-.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:8px 0 2px}
-.chip{width:auto;padding:9px 14px;border-radius:99px;font-size:14px;min-height:42px}
-.cats .chip{width:100%;padding:9px 2px;margin:0;white-space:nowrap;min-height:44px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:8px 0 2px}
+.chip{width:auto;padding:8px 13px;border-radius:99px;font-size:13px;min-height:38px}
+.cats .chip{width:100%;padding:8px 2px;margin:0;white-space:nowrap;min-height:40px}
 .chip.on{background:linear-gradient(135deg,#7c3aed,#db2777)}
-.tasbih{width:200px;height:200px;margin:16px auto;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;background:conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg);box-shadow:0 14px 34px rgba(0,0,0,.35);transition:transform .12s ease}
+.tasbih{width:180px;height:180px;margin:14px auto;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;background:conic-gradient(#22c55e 0deg,rgba(255,255,255,.12) 0deg);box-shadow:0 12px 30px rgba(0,0,0,.35)}
 .tasbih:active{transform:scale(.96)}
-.tasbihInner{width:150px;height:150px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(2,6,23,.35)}
+.tasbihInner{width:134px;height:134px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:rgba(2,6,23,.35)}
 body.light .tasbihInner{background:rgba(255,255,255,.75)}
-.chatBar{display:flex;gap:8px;position:sticky;bottom:92px;z-index:8;background:rgba(2,6,23,.97);padding:8px;border-radius:18px;border:1px solid rgba(255,255,255,.14);box-shadow:0 12px 30px rgba(0,0,0,.4)}
-.chatBar textarea{flex:1;margin:0;resize:none;min-height:50px}.chatBar button{width:auto;padding:12px 20px;margin:0;min-height:50px}
-#toast{position:fixed;bottom:104px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:12px 22px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:15px;box-shadow:0 12px 30px rgba(22,163,74,.4)}
+.chatBar{display:flex;gap:7px;position:fixed;bottom:70px;right:14px;left:14px;max-width:622px;margin:auto;z-index:8;background:rgba(2,6,23,.97);padding:7px;border-radius:16px;border:1px solid rgba(255,255,255,.14);box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.chatBar textarea{flex:1;margin:0;resize:none;min-height:44px;padding:11px}.chatBar button{width:auto;padding:10px 18px;margin:0;min-height:44px}
+#toast{position:fixed;bottom:92px;right:50%;transform:translateX(50%) translateY(20px);z-index:20;background:#16a34a;color:#fff;padding:11px 20px;border-radius:99px;font-weight:700;opacity:0;pointer-events:none;transition:.25s ease;max-width:92%;text-align:center;font-size:14px}
 #toast.show{opacity:1;transform:translateX(50%) translateY(0)}
-#qiblaArrow{font-size:80px;display:inline-block;transition:transform .12s linear}
-.progress{height:8px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden;margin:8px 0}.progress div{height:100%;background:linear-gradient(90deg,#22c55e,#34d399);transition:width .3s ease}
-#topBtn{position:fixed;bottom:100px;left:12px;z-index:10;width:48px;height:48px;border-radius:50%;font-size:19px;padding:0;display:none;box-shadow:0 10px 24px rgba(0,0,0,.4);min-height:48px}
+#qiblaArrow{font-size:70px;display:inline-block;transition:transform .12s linear}
+.progress{height:7px;background:rgba(255,255,255,.14);border-radius:99px;overflow:hidden;margin:7px 0}.progress div{height:100%;background:linear-gradient(90deg,#22c55e,#34d399);transition:width .3s ease}
+#topBtn{position:fixed;bottom:88px;left:12px;z-index:10;width:44px;height:44px;border-radius:50%;font-size:17px;padding:0;display:none;min-height:44px}
 ::selection{background:#7c3aed;color:#fff}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
-<header>
+<header id="appHeader">
 <div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div><h1>أدواتي</h1><div class="sub" id="greet">كل أدواتك وألعابك في مكان واحد</div></div></div>
 <div class="badges"><div class="badge">⭐ المستوى <b id="lvl"></b> • <b id="pts"></b> نقطة</div><div class="badge">🔥 سلسلة <b id="streak">1</b> يوم</div></div><div class="lvlBar"><div id="lvlFill"></div></div>
 <div class="topRow"><button onclick="shareApp()">📤 مشاركة</button><button onclick="toggleTheme()">☀️ نهاري/ليلي</button><select id="fontSel" onchange="setFont(this.value)"><option value="85">الخط 85%</option><option value="90">الخط 90%</option><option value="95">الخط 95%</option><option value="100">الخط 100%</option><option value="105">الخط 105%</option><option value="110">الخط 110%</option><option value="115">الخط 115%</option><option value="120">الخط 120%</option><option value="125">الخط 125%</option></select></div>
@@ -112,7 +112,7 @@ body.light .tasbihInner{background:rgba(255,255,255,.75)}
 
 <section id="games" class="page"><div class="grid" id="gameGrid"></div>
 <div class="card panel" id="g-xo"><h3>❌⭕ XO ضد الذكاء</h3><select id="xoLvl"><option value="easy">سهل</option><option value="med">متوسط</option><option value="hard">صعب</option></select><div class="board" id="xoBoard"></div><h3 id="xoMsg"></h3><button onclick="xoStart()">لعبة جديدة</button></div>
-<div class="card panel" id="g-react"><h3>🟢 تحدي الأخضر</h3><button id="reactBtn" style="height:180px;background:#334155" onclick="reactClick()">اضغط للبدء</button><h3 id="reactMsg"></h3></div>
+<div class="card panel" id="g-react"><h3>🟢 تحدي الأخضر</h3><button id="reactBtn" style="height:160px;background:#334155" onclick="reactClick()">اضغط للبدء</button><h3 id="reactMsg"></h3></div>
 <div class="card panel" id="g-dino"><h3>🦖 الديناصور</h3><canvas id="dinoCv" width="560" height="220" onclick="dinoJump()"></canvas><h3 id="dinoScore">اضغط ابدأ، وبعدها اضغط الشاشة للقفز أو اسحب لتحت للتوطية</h3><div class="row"><button onclick="dinoJump()">⬆️ اقفز</button><button onclick="duckDown()">⬇️ وطّي</button></div><button onclick="dinoStart()">ابدأ</button></div>
 <div class="card panel" id="g-snake"><h3>🐍 الثعبان</h3><canvas id="snakeCv" width="360" height="360"></canvas><h3 id="snakeScore">0</h3><p style="opacity:.8">اسحب باصبعك على اللوحة أو استخدم الأسهم</p><button onclick="setDir(0,-1)">⬆️</button><div class="row" style="direction:ltr"><button onclick="setDir(-1,0)">⬅️</button><button onclick="setDir(1,0)">➡️</button></div><button onclick="setDir(0,1)">⬇️</button><button onclick="snakeStart()">ابدأ</button></div>
 <div class="card panel" id="g-mem"><h3>🃏 الذاكرة</h3><div class="mem" id="memBoard"></div><h3 id="memMsg"></h3><button onclick="memStart()">لعبة جديدة</button></div>
@@ -128,14 +128,14 @@ body.light .tasbihInner{background:rgba(255,255,255,.75)}
 <select id="citySel" onchange="localStorage.city=this.value;loadPrayers()">
 <option value="Riyadh">الرياض</option><option value="Jeddah">جدة</option><option value="Makkah">مكة</option><option value="Madinah">المدينة</option><option value="Dammam">الدمام</option><option value="Khobar">الخبر</option><option value="Abha">أبها</option><option value="Tabuk">تبوك</option></select></div>
 <div id="nextName">...</div><div><span id="leftTime"></span></div><div class="times" id="times"></div></div>
-<div class="card"><div>📖 آية اليوم</div><p style="font-size:20px;line-height:2" id="ayah"></p></div>
-<div class="card"><div>📜 حديث اليوم</div><p style="font-size:18px;line-height:2;white-space:pre-wrap" id="hadithToday"></p></div>
+<div class="card"><div>📖 آية اليوم</div><p style="font-size:18px;line-height:1.9;margin:6px 0" id="ayah"></p></div>
+<div class="card"><div>📜 حديث اليوم</div><p style="font-size:16px;line-height:1.9;white-space:pre-wrap;margin:6px 0" id="hadithToday"></p></div>
 <div class="card" id="hijri"></div>
 <div class="grid"><button onclick="showAzkar(true)">🌅 أذكار الصباح</button><button onclick="showAzkar(false)">🌙 أذكار المساء</button><button style="grid-column:1/-1" onclick="showText('dua')">🤲 أدعية</button></div>
-<div class="card panel" id="deenBox" style="text-align:right;line-height:2;white-space:pre-wrap"></div>
+<div class="card panel" id="deenBox" style="text-align:right;line-height:1.9;white-space:pre-wrap"></div>
 <div class="card" style="background:linear-gradient(135deg,#065f46,#047857);color:#fff"><h3 style="margin:2px">🎯 هدف اليوم</h3><div id="deenGoalText">سبّحت اليوم 0 من 100</div><div class="progress"><div id="deenGoalBar" style="width:0"></div></div></div>
-<div class="card"><h3>🧭 اتجاه القبلة</h3><div id="qiblaArrow">⬆️</div><h3 id="qiblaRes">اضغط الزر واسمح بالموقع والبوصلة</h3><p id="qiblaInfo" style="opacity:.85"></p><button onclick="startQibla()">ابدأ البوصلة</button><p style="opacity:.8;font-size:14px">امسك جوالك بشكل مسطح ولفّ فيه، السهم بيتحرك معك. للمعايرة حرّك الجوال على شكل رقم 8، وابعد عن الحديد والمغناطيس</p></div>
-<div class="card"><h3>📿 المسبحة</h3><div id="tasbihName" style="font-size:24px;font-weight:900;margin:8px">سبحان الله</div>
+<div class="card"><h3>🧭 اتجاه القبلة</h3><div id="qiblaArrow">⬆️</div><h3 id="qiblaRes">اضغط الزر واسمح بالموقع والبوصلة</h3><p id="qiblaInfo" style="opacity:.85"></p><button onclick="startQibla()">ابدأ البوصلة</button><p style="opacity:.8;font-size:13px">امسك جوالك بشكل مسطح ولفّ فيه، السهم بيتحرك معك. للمعايرة حرّك الجوال على شكل رقم 8، وابعد عن الحديد والمغناطيس</p></div>
+<div class="card"><h3>📿 المسبحة</h3><div id="tasbihName" style="font-size:21px;font-weight:900;margin:6px">سبحان الله</div>
 <div class="tasbih" id="tasbihCircle" onclick="tasbihTap()"><div class="tasbihInner"><div class="big" id="cnt">0</div><div>من <span id="tasbihMax">100</span></div></div></div><button onclick="tasbihReset()" style="background:#475569">تصفير</button><button id="dhikrBtn" onclick="nextDhikr()">🔄 غيّر الذكر (1 من 13)</button></div>
 </section>
 
@@ -183,13 +183,13 @@ if(dailyData.date!=todayKey)dailyData={date:todayKey,tasbih:0,games:0,tools:0,cl
 function updateChallenge(){save('dailyData',dailyData);let g=Math.min(dailyData.games,2),t=Math.min(dailyData.tools||0,3);$('chalText').textContent='العب لعبتين ('+g+'/2) واستخدم 3 أدوات ('+t+'/3)';$('chalBar').style.width=((g+t)/5*100)+'%';let done=g>=2&&t>=3;$('chalBtn').disabled=!done||dailyData.claimed;$('chalBtn').textContent=dailyData.claimed?'استلمت جائزة اليوم ✓':done?'استلم 50 نقطة 🎉':'كمّل التحدي أول';updateDeenGoal()}
 function updateDeenGoal(){let el=$('deenGoalText');if(!el)return;let n=Math.min(dailyData.tasbih,100);el.textContent=dailyData.tasbih>=100?'أتممت هدف اليوم، تقبل الله منك ✓':'سبّحت اليوم '+n+' من 100';$('deenGoalBar').style.width=n+'%'}
 function claimChallenge(){if(dailyData.claimed)return;dailyData.claimed=true;addPts(50);updateChallenge();toast('مبروك! +50 نقطة 🏆')}
-function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('search').style.display=(id=='tools'||id=='games')?'block':'none';window.scrollTo({top:0,behavior:'smooth'})}
+function go(id,b){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));$(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));if(b&&b.parentElement.tagName=='NAV')b.classList.add('on');$('search').style.display=(id=='tools'||id=='games')?'block':'none';$('appHeader').style.display=id=='tools'?'block':'none';window.scrollTo({top:0,behavior:'smooth'})}
 async function shareApp(){let data={title:'أدواتي',text:'جرّب تطبيقي أدواتي',url:location.href};if(navigator.share){try{await navigator.share(data)}catch(e){}}else{try{await navigator.clipboard.writeText(location.href);toast('تم نسخ رابط الموقع ✓')}catch(e){toast('ما قدرنا ننسخ الرابط')}}}
 function norm(s){return s.toLowerCase().replace(/[ً-ٰٟ]/g,'').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/إ|أ|آ/g,'ا')}
 function filterCards(){let q=norm($('search').value.trim());document.querySelectorAll('.tool').forEach(c=>c.style.display=norm(c.textContent).includes(q)?'flex':'none');document.querySelectorAll('.groupTitle').forEach(t=>t.style.display=q?'none':'flex');if(!q){let on=document.querySelector('.catChip.on');if(on)on.click()}}
 let favs=store('favs',[]).filter(x=>x!='2048'&&x!='اتجاه القبلة'&&x!='BMI'&&x!='حساب العمر'&&x!='عدّاد كلمات');
 function toggleFav(e,name){e.stopPropagation();favs=favs.includes(name)?favs.filter(x=>x!=name):[...favs,name];save('favs',favs);render();filterCards()}
-function card(name,icon,fn,cls){return `<div class="tool ${cls||''}" data-name="${name}" onclick="${fn}"><button class="star" onclick="toggleFav(event,'${name}')">${favs.includes(name)?'⭐':'☆'}</button><div style="font-size:28px;line-height:1.2">${icon}</div>${name}</div>`}
+function card(name,icon,fn,cls){return `<div class="tool ${cls||''}" data-name="${name}" onclick="${fn}"><button class="star" onclick="toggleFav(event,'${name}')">${favs.includes(name)?'⭐':'☆'}</button><div style="font-size:25px;line-height:1.2">${icon}</div>${name}</div>`}
 let tools=[["ذكاء اصطناعي","🤖"],["العملات","💱"],["الخصومات","🏷️"],["حساب الراتب","💰"],["حساب الزكاة","🕌"],["الحاسبة","🧮"],["النسبة","％"],["الوحدات","📏"],["هجري / ميلادي","📅"],["QR","🔳"],["ساعة إيقاف","⏱️"],["محسن الصور","🖼️"],["مؤشر كتلة الجسم","⚖️"],["كلمة سر","🔐"],["الحرارة","🌡️"],["مؤقت","⏲️"]];
 let groups=[["💰 الفلوس",1,5],["🧮 الحسابات والتحويلات",5,9],["⚡ أدوات سريعة",9,16]];
 let games=[["XO","❌","xo"],["تحدي الأخضر","🟢","react"],["الديناصور","🦖","dino"],["الثعبان","🐍","snake"],["الذاكرة","🃏","mem"],["خمّن الرقم","🔢","guess"],["تحدي الألوان","🎨","colors"]];
@@ -350,7 +350,7 @@ let duas=['1- ﴿رَبَّنَا آتِنَا فِي الدُّنْيَا حَ�
 let duaTargets=Array(30).fill(30),duaCounts=store('duaCounts3',null);
 if(!Array.isArray(duaCounts)||duaCounts.length!=30)duaCounts=[...duaTargets];
 duaCounts=duaCounts.map(x=>Math.min(Math.max(x,0),30));
-function showText(k){let box=$('deenBox');box.style.display='block';if(k=='dua'){box.innerHTML='<b>🤲 30 دعاء</b><div style="font-size:14px;opacity:.8">كل دعاء 30 مرة</div>'+duas.map((d,i)=>'<div class="zikr">'+d+'<button id="dua'+i+'" class="'+(duaCounts[i]==0?'done':'')+'" onclick="tapDua('+i+')">'+(duaCounts[i]==0?'تم ✓':'📿 المتبقي: '+duaCounts[i])+'</button><button onclick="resetDua('+i+')" style="background:#475569">تصفير</button></div>').join('')}box.scrollIntoView({behavior:'smooth'})}
+function showText(k){let box=$('deenBox');box.style.display='block';if(k=='dua'){box.innerHTML='<b>🤲 30 دعاء</b><div style="font-size:13px;opacity:.8">كل دعاء 30 مرة</div>'+duas.map((d,i)=>'<div class="zikr">'+d+'<button id="dua'+i+'" class="'+(duaCounts[i]==0?'done':'')+'" onclick="tapDua('+i+')">'+(duaCounts[i]==0?'تم ✓':'📿 المتبقي: '+duaCounts[i])+'</button><button onclick="resetDua('+i+')" style="background:#475569">تصفير</button></div>').join('')}box.scrollIntoView({behavior:'smooth'})}
 function tapDua(i){if(duaCounts[i]<=0)return;duaCounts[i]--;save('duaCounts3',duaCounts);let b=$('dua'+i);if(duaCounts[i]==0){b.textContent='تم ✓';b.classList.add('done')}else b.textContent='📿 المتبقي: '+duaCounts[i]}
 function resetDua(i){duaCounts[i]=duaTargets[i];save('duaCounts3',duaCounts);let b=$('dua'+i);b.textContent='📿 المتبقي: '+duaTargets[i];b.classList.remove('done')}
 function daily(){let day=Math.floor((Date.now()+3*3600000)/86400000);$('ayah').textContent=["﴿إِنَّ مَعَ الْعُسْرِ يُسْرًا﴾ [الشرح: 6]","﴿وَقُل رَّبِّ زِدْنِي عِلْمًا﴾ [طه: 114]","﴿إِنَّ اللَّهَ مَعَ الصَّابِرِينَ﴾ [البقرة: 153]","﴿فَاذْكُرُونِي أَذْكُرْكُمْ﴾ [البقرة: 152]"][day%4];$('hijri').textContent='📅 '+new Intl.DateTimeFormat('ar-SA-u-ca-islamic',{dateStyle:'full',timeZone:'Asia/Riyadh'}).format(new Date());$('hadithToday').textContent=['قال رسول الله ﷺ: «إنما الأعمال بالنيات»\nمتفق عليه','قال رسول الله ﷺ: «خيركم من تعلم القرآن وعلمه»\nرواه البخاري','قال رسول الله ﷺ: «الطهور شطر الإيمان»\nرواه مسلم'][day%3]}
