@@ -85,9 +85,9 @@ canvas{border-radius:15px;max-width:100%;height:auto}
 
 </style></head><body>
 <header>
-<div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div class="headText"><h1>أدواتي</h1><div class="tagline">كل أدواتك اليومية في مكان واحد</div><div class="nameLine"></div></div><button id="themeBtn" onclick="toggleTheme()" title="ليلي / نهاري">☀️</button></div>
+<div class="headRow"><div class="logo"><img src="IMG-20261227-WA0139.jpg" alt="أدواتي" onerror="this.outerHTML='🛠️'"></div><div class="headText"><h1>أدواتي</h1><div class="tagline">كل أدواتك اليومية في مكان واحد</div></div><button id="themeBtn" onclick="toggleTheme()" title="ليلي / نهاري">☀️</button></div>
 </header>
-<div class="searchWrap" id="searchWrap"><input id="search" placeholder="ابحث عن أداة... مثال: حاسبة، مترجم 🔍" oninput="filterCards()"><button id="filterBtn" onclick="document.getElementById('chips').scrollIntoView({behavior:'smooth'})" title="التصنيفات">🎛️</button></div>
+<div class="searchWrap" id="searchWrap"><input id="search" placeholder="ابحث عن أداة... 🔍" oninput="filterCards()"><button id="filterBtn" onclick="document.getElementById('chips').scrollIntoView({behavior:'smooth'})" title="التصنيفات">🎛️</button></div>
 <div id="chips">
 <button class="chipNav on" onclick="chipFilter('all',this)">▦ الكل</button>
 <button class="chipNav" onclick="chipFilter('تحويل',this)">⇄ تحويل</button>
@@ -98,7 +98,7 @@ canvas{border-radius:15px;max-width:100%;height:auto}
 
 <section id="home" class="page active">
 <div class="grid" id="homeGrid"></div>
-<div class="banner" id="banner"><div class="bannerText"><b>15 أداة مفيدة 🛠️</b><span>اكتشف جميع الأدوات ووفّر وقتك</span><br></div><div class="bannerArt">🛠️<br>🧮</div></div>
+
 <div id="panels"></div>
 </section>
 
