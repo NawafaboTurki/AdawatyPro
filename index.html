@@ -193,4 +193,8 @@ function bmiIt(){let w=+$('weight').value,h=+$('height').value;if(!w||!h){$('bmi
 let userImg;function loadImg(e){if(!e.target.files[0])return;userImg=new Image();userImg.onload=drawImg;userImg.src=URL.createObjectURL(e.target.files[0])}
 function drawImg(){if(!userImg)return;$('imgCv').style.display='block';let c=$('imgCv').getContext('2d');c.clearRect(0,0,400,300);c.filter=`brightness(${$('bright').value}%) contrast(${$('contrast').value}%) saturate(120%)`;let s=Math.min(400/userImg.width,300/userImg.height),w=userImg.width*s,h=userImg.height*s;c.drawImage(userImg,(400-w)/2,(300-h)/2,w,h)}
 function downloadImg(){if(!userImg){toast('اختر صورة أول');return}let a=document.createElement('a');a.download='image.png';a.href=$('imgCv').toDataURL();a.click()}
+</script><script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js');
+}
 </script></body></html>
